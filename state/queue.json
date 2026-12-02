@@ -1,1491 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": 1795887959.0,
-      "source": "BleepingComputer",
-      "summary": "College Board confirmed a data breach after students reported unauthorized password changes. Threat actors accessed the account registration and financial aid application systems.",
-      "tags": [],
-      "title": "College Board confirms data breach after unauthorized password changes"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "2607e0272e790e8e2781a539b633aa8571a58043",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": 1795879969.0,
-      "source": "BleepingComputer",
-      "summary": "The Q-Dir and DesktopOK Windows utilities were compromised through official distribution channels, delivering trojanized installers that contain a Python-based remote access trojan.",
-      "tags": [],
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "7968afa19ba35d1b7fda1ce946ad61a21ce02a5d",
-      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-      "published": 1795615566.0,
-      "source": "darkreading",
-      "summary": "Cyber Week 2026 highlighted how AI shortens security response times and exposes long‑standing gaps in threat detection and remediation.",
-      "tags": [],
-      "title": "AI Is Exposing Problems Security Has Lived With for Years"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "cd4d25c27a801ea8db0953bfa0e87e2e15bb7300",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-      "published": 1795563019.0,
-      "source": "darkreading",
-      "summary": "Xint.io’s AI system identified a critical unauthenticated remote‑code‑execution vulnerability in nginx within 90 minutes, prompting questions about the future of vulnerability research.",
-      "tags": [],
-      "title": "What Chasing the Holy Grail of Hacking Was Like"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "5be14df72cefaec084b390b06d38baa6a84ee51e",
-      "link": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
-      "published": 1793448000.0,
-      "source": "Cisco Talos Blog",
-      "summary": "The VOLTA infostealer steals credentials, sessions, and crypto wallets, then uses LLMs to profile victims and rank their most valuable assets.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "27b4ee16aef662444d519ed9053b66df11e55431",
-      "link": "https://blog.talosintelligence.com/a-quiet-week-in-infosec/",
-      "published": 1793296800.0,
-      "source": "Cisco Talos Blog",
-      "summary": "The Threat Source newsletter notes that PHP and Node.js dominate current discussions, while the community continues to produce valuable security work.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "A quiet week in infosec <.<"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "63b84b48fd3c5f6c48ee30c27d7d54e9dd86da2c",
-      "link": "https://www.fortra.com/blog/byod-cyberattack-diverts-ambulances-and-cancels-classes-university-new-mexico-health-center",
-      "published": 1793293284.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "A ransomware attack on the University of New Mexico Health Sciences Center caused ambulance diversions, canceled surgeries, and forced medical students to leave classes.",
-      "tags": [],
-      "title": "BYOD cyberattack diverts ambulances and cancels classes at University of New Mexico health center"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "d8346a01fb6e259fd6028316ac6ad927117bbddb",
-      "link": "https://blog.talosintelligence.com/ir-trends-q3-2026/",
-      "published": 1793282400.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Q3 2026 incident response trends show an increase in vishing attacks that impersonate IT help desks, with ransomware activity rising and finance and public administration sectors being top targets.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "4faa48c4d2141f7b0d0f386fe6b08fbb421a7b8e",
-      "link": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
-      "published": 1793268000.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Cisco Talos discovered a new AI‑enabled command‑and‑control framework named NIK C2 operating in the wild.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "NIK C2: The new AI-enabled command-and-control framework"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "39f07fa6d531f4e0d677190ca2a7fc9916e2aa0d",
-      "link": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
-      "published": 1793260800.0,
-      "source": "WeLiveSecurity",
-      "summary": "Amatera, the most frequently detected infostealer in Latin America in early 2026, exemplifies the professionalization of cybercrime operations.",
-      "tags": [],
-      "title": "Amatera: How the prolific infostealer works and spreads"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "99e7d99b0dd331dc2a529085f7dcb606f443f3c0",
-      "link": "https://grahamcluley.com/smashing-security-podcast-490/",
-      "published": 1793233016.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Podcast discusses claims that Jared Kushner’s iPhone was hacked twice by Dutch spies and Russian hackers, and examines implications for mobile security.",
-      "tags": [],
-      "title": "Smashing Security podcast #490: How Jared Kushner’s iPhone was allegedly hacked twice"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "682371bfbe60c49426922f808c89b48271c976bb",
-      "link": "https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/",
-      "published": 1793210410.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 outlines key cyber threats during peak retail season, including ransomware and AI attacks, and offers defense strategies to protect operations and customer trust.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Unwrapping Retail Peak Season Cyber Threats"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "39fdf0945f5febab2eea89071eeb50933b27a30c",
-      "link": "https://portswigger.net/blog/heading-to-san-francisco-meet-portswigger-at-owasp-global-appsec-usa-2026",
-      "published": 1793201524.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger invites attendees to booth G14 at OWASP Global AppSec USA 2026, featuring live Burp AT demos and discussions on AppSec programs.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Heading to San Francisco? Meet PortSwigger at OWASP Global AppSec USA 2026"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "2f52955775c1bf95ac04f20864e0ad96a12b5a97",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hive-ransomware-jailed-fbi-infiltrated",
-      "published": 1793201235.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Ukrainian man who carried out ransomware attacks for Nefilim and Hive gangs sentenced to 70 months in U.S. prison; attacks targeted law firms and a healthcare provider during COVID‑19.",
-      "tags": [],
-      "title": "Hive ransomware affiliate jailed, years after FBI infiltrated the gang’s systems"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "9f03b9c501b63676eb87bac46d9306e44efb18b0",
-      "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
-      "published": 1793183631.0,
-      "source": "WeLiveSecurity",
-      "summary": "Seven‑day period highlighted critical PHP flaw, leaked Linux kernel reports, poisoned LiteLLM release, and other incidents; analysis distinguishes urgent threats from noise.",
-      "tags": [],
-      "title": "Lessons from cybersecurity Black Week"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "4400201e3866f7fb5783368136d99534f990b031",
-      "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
-      "published": 1793180700.0,
-      "source": "WeLiveSecurity",
-      "summary": "ESET Research provides an overview of selected APT group activities investigated during Q2 and Q3 2026.",
-      "tags": [],
-      "title": "ESET APT Activity Report Q2 2026–Q3 2026"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "8da90d79db748e752ff79e03df72a30b62aba233",
-      "link": "https://www.intigriti.com/researchers/blog/hacking-tools/exploiting-advanced-llm-prompt-injection-vulnerabilities",
-      "published": 1793145600.0,
-      "source": "Intigriti",
-      "summary": "Article examines prompt injection as a major vulnerability class for large language models, outlining attack surface and potential mitigations.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Exploiting LLM prompt injection vulnerabilities"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "696ee508e20b6acef3f2a9bd16b256f101de4ff3",
-      "link": "https://portswigger.net/research/scalable-vector-grief",
-      "published": 1793111366.0,
-      "source": "PortSwigger Research",
-      "summary": "Author tested eight SVG sanitizers, bypassed six, and demonstrated that a response header can execute JavaScript in Firefox even when body is harmless XML.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Scalable Vector Grief"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "9500df075a9b45c20ed054106945e659fd708de8",
-      "link": "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
-      "published": 1790690135.0,
-      "source": "watchTowr Labs",
-      "summary": "Research reveals a memory overflow vulnerability in Citrix NetScaler DTLS preauthentication, part of Preemptive Exposure Management solution; details available in Part 1.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Here We Go Again (Citrix NetScaler DTLS Preauth Memory Overflow CVE-2026-88772)"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "f6be75e34064927e9fe7279f2fc86a4ffbd5fc9b",
-      "link": "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/",
-      "published": 1790672400.0,
-      "source": "WeLiveSecurity",
-      "summary": "Con artists target timeshare owners seeking exit, using fake buyers and recovery fraud, often resulting in victims being scammed twice.",
-      "tags": [],
-      "title": "Timeshare exit scams: From fake buyers to recovery fraud"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "cc0f1f97276ebdca3430b91a69181521e4951adb",
-      "link": "https://www.intigriti.com/blog/news/10-years-of-intigriti",
-      "published": 1790640000.0,
-      "source": "Intigriti",
-      "summary": "Intigriti celebrated its 10th anniversary in summer 2026, reflecting on a decade of global expansion and a hacker‑first culture that has driven its growth.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "10 years of Intigriti"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "cb8ce7babd6edd260266e93a4796e0472aaee733",
-      "link": "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/",
-      "published": 1790592954.0,
-      "source": "watchTowr Labs",
-      "summary": "A new Citrix NetScaler pre‑authentication command injection vulnerability (CVE‑2026‑88771) was publicly disclosed, with the issue known to the community before Citrix released a patch.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Oh Look, The Foot Gun Went Off Again (Citrix NetScaler PreAuth Command Injection CVE-2026-88771)"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "285e5e3adefd95da7e27ff2731d0a0708e78a194",
-      "link": "https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/",
-      "published": 1790586000.0,
-      "source": "WeLiveSecurity",
-      "summary": "Phishing attacks are evolving to bypass standard email checks, making rapid detection and containment essential to limit damage.",
-      "tags": [],
-      "title": "The devil is still in the email – but wears a new mask"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "7ff5ebdf54049fd1f5d5e7fa998ca6f9adcd0506",
-      "link": "https://www.welivesecurity.com/en/mobile-security/is-new-vibe-coded-app-safe-5-questions-ask-first/",
-      "published": 1790326800.0,
-      "source": "WeLiveSecurity",
-      "summary": "With AI enabling rapid app development, users should perform five key checks before downloading an app to prevent data exposure.",
-      "tags": [],
-      "title": "Is that vibe coded app safe? 5 checks before you download"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "af019f17e205a1c0df9bb4ecda1dae31dec52b15",
-      "link": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-240-september-2026",
-      "published": 1790294400.0,
-      "source": "Intigriti",
-      "summary": "Bug Bytes #240 highlights recent exploits, including a vulnerable image library that compromised OpenAI, Slack, Meta, and Google GFile, and introduces new tools like Turbo Intruder 2 and CrowdRecon.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Intigriti Bug Bytes #240 - September 2026 🚀"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "b7d530528fbf0320f72b8e34deeb98f247076a53",
-      "link": "https://www.welivesecurity.com/en/scams/been-told-pay-bitcoin-atm-read-first/",
-      "published": 1790240400.0,
-      "source": "WeLiveSecurity",
-      "summary": "Crypto ATM scams follow a predictable pattern; users should recognize the signs and know how to respond if they have already been scammed.",
-      "tags": [],
-      "title": "Been told to pay at a Bitcoin ATM? Read this first"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "1572cfbc8e6865930f7ff344cc00dc3ece01ff00",
-      "link": "https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/",
-      "published": 1790205559.0,
-      "source": "watchTowr Labs",
-      "summary": "F5 BIG‑IP suffers an unauthenticated heap‑overflow vulnerability (CVE‑2026‑94127) that can lead to remote code execution, identified through automated tools.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "63d6d101ab6d43606bbab6e3a5eb767d75134938",
-      "link": "https://portswigger.net/research/http3-in-burp-suite",
-      "published": 1790172000.0,
-      "source": "PortSwigger Research",
-      "summary": "Burp Suite’s Turbo Intruder now supports HTTP/3, enabling over 100,000 requests per second on Wi‑Fi and auto‑tuning for efficient testing.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "HTTP/3 in Burp Suite - it’s time to find a bigger wordlist"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "18bf141d2661557ca190612f030aeca98ea90a13",
-      "link": "https://www.welivesecurity.com/en/kids-online/looking-for-free-robux-heres-whats-real-whats-scam/",
-      "published": 1790067600.0,
-      "source": "WeLiveSecurity",
-      "summary": "Fake Robux giveaways and generators are scams that target Roblox accounts; users should avoid suspicious sites and verify authenticity.",
-      "tags": [],
-      "title": "Looking for free Robux? Here’s what’s real, and what’s a scam"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "d4928ad1f97d3afaed7f3a7f81693208a0acfe9f",
-      "link": "https://www.welivesecurity.com/en/business-security/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/",
-      "published": 1789981200.0,
-      "source": "WeLiveSecurity",
-      "summary": "AI accelerates both new and legacy attacks, putting SMBs under pressure; effective security must be tailored to limited time and expertise.",
-      "tags": [],
-      "title": "The SMB cybersecurity squeeze: AI agents at work, old attacks in overdrive"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "3a7b569916d745088cd980262bd427d2a8e7886f",
-      "link": "https://projectzero.google/2026/09/windows-dangling-com.html",
-      "published": 1789974000.0,
-      "source": "Project Zero",
-      "summary": "Microsoft fixed CVE-2026-66804, a privilege escalation bug caused by a dangling COM object registration for the CrossDevice COM object (CLSID {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}). The post explains how the bug was abused and its relation to CVE-2026-50343.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "Windows Exploitation Techniques: Dangling COM Object Registrations"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "bea59d177fac977faa6c7a1357d83ab957f0048b",
-      "link": "https://www.intigriti.com/blog/business-insights/how-ai-changed-my-day-as-a-qa-engineer",
-      "published": 1789948800.0,
-      "source": "Intigriti",
-      "summary": "A QA engineer at Intigriti shares how integrating AI into testing transformed their workflow, moving from initial skepticism to using AI for test creation, execution, and collaboration with developers.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "From sceptic to supercharged. How AI changed my day as a QA Engineer"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "2c3a16c81fa1a351b907fa90c6eddb13774a7c75",
-      "link": "https://www.welivesecurity.com/en/privacy/nudify-apps-fake-nude-you/",
-      "published": 1789722000.0,
-      "source": "WeLiveSecurity",
-      "summary": "The article outlines steps for victims, parents, and concerned parties on how to respond to fake nude images, including reporting and removal procedures.",
-      "tags": [],
-      "title": "‘Nudify’ apps: What to do if someone makes a fake nude of you"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "250a0b74db7d26da7e35d8832c74a3cf35757d6e",
-      "link": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
-      "published": 1789635000.0,
-      "source": "WeLiveSecurity",
-      "summary": "ESET researchers detail SparroWocky, a new flagship backdoor used by the FamousSparrow APT group, describing its capabilities and command structure.",
-      "tags": [],
-      "title": "Beware the SparroWock: The backdoor that bites, the commands that catch"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "43aaadeab2e03e4ff1608a8b78212b277b4daa35",
-      "link": "https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/",
-      "published": 1789549200.0,
-      "source": "WeLiveSecurity",
-      "summary": "The piece argues that AI-driven attack expansion increases security workload, urging SMBs to accelerate readiness through automation and expert support.",
-      "tags": [],
-      "title": "Cyberthreats are moving faster than SMBs: Readiness must accelerate"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "d5c84e81656fb962c8f1de9244b94456064028e4",
-      "link": "https://www.welivesecurity.com/en/business-security/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/",
-      "published": 1789030800.0,
-      "source": "WeLiveSecurity",
-      "summary": "The post explains how attackers can insert a simple code comment to mislead LLM-based code scanners, undermining AI-assisted malware analysis.",
-      "tags": [],
-      "title": "GuardBreaker: Derailing AI-assisted malware analysis with a code comment"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "c8dcb609d0f845c79ff42668e76f8ca4f571db98",
-      "link": "https://www.welivesecurity.com/en/cybersecurity/safe-word-what-why-need-one/",
-      "published": 1788944400.0,
-      "source": "WeLiveSecurity",
-      "summary": "It explains the concept of a 'safe word' as a straightforward method to detect hyper‑realistic AI scams and why it is necessary.",
-      "tags": [],
-      "title": "Safe word: What is it and why do you need one?"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "0f625bcdfa97d28044241e77304b9303ca7cadbb",
-      "link": "https://projectzero.google/2026/09/maccconc-race-condition.html",
-      "published": 1788850800.0,
-      "source": "Project Zero",
-      "summary": "The article describes using memory access tracing and stack-based delay injection to detect race condition bugs and create reliable regression tests.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "Testing race conditions with memory access tracing and stack-based delay injection"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "ec26f962ff25cd198335e6497857b1e669e67c54",
-      "link": "https://www.intigriti.com/blog/business-insights/how-ai-has-changed-the-way-i-think-build-and-work",
-      "published": 1788825600.0,
-      "source": "Intigriti",
-      "summary": "A senior software engineer at Intigriti describes a typical day heavily integrated with AI, from coding to AI-assisted conversations, illustrating AI’s impact on development workflow.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "How AI has changed the way I think, build, and work. A day in the life of an Intigriti Engineer"
-    },
-    {
-      "added_at": 1795908436.0861723,
-      "ai": true,
-      "id": "29d3645f74b2fb62019c008fd15a049e20450764",
-      "link": "https://www.welivesecurity.com/en/how-to/ive-been-deepfaked-what-do/",
-      "published": 1788349689.0,
-      "source": "WeLiveSecurity",
-      "summary": "The piece offers practical steps for individuals who discover deepfake images or videos of themselves, including how to request removal and protect their reputation.",
-      "tags": [],
-      "title": "I’ve been deepfaked: What do I do?"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "efd756497fadcc757eeaab2bf1ab7e7531c33245",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "published": 1795962029.0,
-      "source": "BleepingComputer",
-      "summary": "Webz.io introduces five self‑service dark‑web APIs that help security teams detect breached accounts, stolen session cookies, exposed API keys, and underground discussions. The service offers $5 in free monthly credits and pay‑as‑you‑go pricing.",
-      "tags": [],
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "b6726712486603b935cfbae433825ab25b673c4e",
-      "link": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-      "published": 1795942810.0,
-      "source": "Help Net Security",
-      "summary": "A review of recent security events highlights an exploitation of a Microsoft Entra Connect Health vulnerability and a compromise of GL.iNet's cloud infrastructure, among other notable incidents.",
-      "tags": [],
-      "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "8ca8ad8d111336029b057b5595afc806cacd873f",
-      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "published": 1795941058.0,
-      "source": "SecurityWeek",
-      "summary": "Investigations are underway after hackers accessed the U.S. Air Force's cloud computing system. The breach did not affect critical components, but authorities are reviewing the incident with national security and homeland security councils.",
-      "tags": [],
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "843f0669e299ae9eff18305452439ad13fe5651e",
-      "link": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
-      "published": 1793084400.0,
-      "source": "Project Zero",
-      "summary": "Project Zero compared Google's fuzzing tools Fuzzilli and BigSleep on Chrome's V8 engine. Over six months, BigSleep identified 45 vulnerabilities versus 37 for Fuzzilli, with a 25% overlap in bugs.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "1d721fa902295cc1323e6b897f6a88f97bec8dd8",
-      "link": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
-      "published": 1793021100.0,
-      "source": "WeLiveSecurity",
-      "summary": "CVE‑2026‑109618 and CVE‑2026‑109619, known as PHP2Shell, are critical PHP vulnerabilities that enable remote code execution. Website owners and IT teams should patch immediately.",
-      "tags": [],
-      "title": "PHP2Shell: What to know about two critical PHP flaws"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "914614ea47461908b4a841a861ffdcb01d5484eb",
-      "link": "https://portswigger.net/blog/php2shell-x-burp-suite-detection-in-your-hands-within-a-day-of-disclosure",
-      "published": 1792763451.0,
-      "source": "PortSwigger Blog",
-      "summary": "Burp Suite detected the PHP2Shell vulnerabilities within a day of disclosure, allowing security teams to identify affected sites quickly and remediate the issue.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "PHP2Shell x Burp Suite: Detection in your hands within a day of disclosure"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "af157714ac71e6ee57728677fbbaa53107a1e3d1",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hacker-leaks-281-gb-data-germany-afd",
-      "published": 1792758556.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Hackers breached the hosting provider of Germany’s AfD party, leaking 281 GB of internal emails and documents. The leak site offers AI‑generated summaries instead of the original emails.",
-      "tags": [],
-      "title": "Hacker leaks 281 GB of data from Germany’s far-right AfD party"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "09be57be38cc6ef0df6167bbfc72c641daca307d",
-      "link": "https://github.blog/security/how-bug-bounty-sharpens-one-researchers-security-skills/",
-      "published": 1792689690.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "GitHub's bug‑bounty program spotlights researcher r31n, detailing their bug‑finding approach, preferred bug classes, and advice for aspiring security researchers.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "How bug bounty sharpens one researcher’s security skills"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "101af1ca8d1b00b2de05fe470e2e6abaf310f360",
-      "link": "https://unit42.paloaltonetworks.com/emudhra-certificate-compromise/",
-      "published": 1792689332.0,
-      "source": "Unit 42",
-      "summary": "Eight eMudhra intermediate CA private keys were compromised, creating a risk of unauthorized TLS certificate signing and man‑in‑the‑middle attacks. The report includes analysis and containment recommendations.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "EMudhra Intermediate CA Certificates Compromised"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "ca5fc9dc16b17ee4d2a386e10dc5bad24a2df793",
-      "link": "https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/",
-      "published": 1792688425.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 examines contemporary OAuth vulnerabilities and provides actionable guidance for organizations to mitigate risks and protect their OAuth implementations.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "The Current Landscape of OAuth Attacks"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "4eda8a69789bd7de99fbe55b3abc668ca124b44c",
-      "link": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
-      "published": 1792658700.0,
-      "source": "WeLiveSecurity",
-      "summary": "ESET researchers identified MythicRatatoskr, a Go-based backdoor that hides its command‑and‑control server within the Yggdrasil mesh network. The tool was used in a UAC‑0099‑Sandworm collaboration to target a Ukrainian grain firm.",
-      "tags": [],
-      "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "70746d6279dbb67e6df6964c6904bbe70a45e046",
-      "link": "https://www.intigriti.com/blog/news/php2shell",
-      "published": 1792627200.0,
-      "source": "Intigriti",
-      "summary": "PHP2Shell exposes two critical CVEs (CVE‑2026‑109618 and CVE‑2026‑109619) in PHP’s core engine, potentially affecting roughly 70% of websites worldwide.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Understanding PHP2Shell: Everything you need to know about CVE-2026-109618 & CVE-2026-109619"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "7682e78b06954e1f781ff8ffee07b349268d8673",
-      "link": "https://grahamcluley.com/smashing-security-podcast-489/",
-      "published": 1792624340.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "The Smashing Security podcast discusses a new hardware crypto wallet that contained a spy, malicious ads targeting journalists, and AI agents operating on employees’ laptops.",
-      "tags": [],
-      "title": "Smashing Security podcast #489: How a brand new crypto wallet came with a spy inside"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "24755a352d3db0870291b01911ace38663240799",
-      "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-      "published": 1792596367.0,
-      "source": "Krebs on Security",
-      "summary": "A widespread PHP flaw is causing site outages; about 70% of websites must update to patch two vulnerabilities that allow attackers to seize full server control, with exploits already active in the wild.",
-      "tags": [],
-      "title": "Widespread PHP Flaw May Cause Many Site Outages Today"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "82627ad424902f8a418092d1e5d7be4912ef7677",
-      "link": "https://www.intigriti.com/blog/business-insights/ai-raised-the-floor-the-hacker-crowd-keeps-raising-the-ceiling",
-      "published": 1792540800.0,
-      "source": "Intigriti",
-      "summary": "Intigriti platform data shows AI raises the baseline for vulnerability discovery while the hacker crowd expands its upper limit, illustrating how AI and human coordination enhance coverage.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "AI raised the floor. The hacker crowd keeps raising the ceiling."
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "ce48c7fb264138d8526b6009cee06bae56ced506",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/qilin-ransomware-arrested-synnovis-patient-death",
-      "published": 1792489309.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "German police arrested a 28‑year‑old Russian suspect linked to the Qilin ransomware gang; investigators connect him to the Synnovis hack that disrupted London hospitals and contributed to a patient’s death.",
-      "tags": [],
-      "title": "Police arrest Qilin ransomware suspect on holiday, as links made to Synnovis hack that contributed to patient’s death"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "b892b9f7a4b76dc037e3fae8a7d341e5c52c957a",
-      "link": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
-      "published": 1792486800.0,
-      "source": "WeLiveSecurity",
-      "summary": "A guide explains how to identify scam advertisements on social media platforms before clicking, emphasizing the importance of verifying ad authenticity.",
-      "tags": [],
-      "title": "Is the ad a scam? How to tell before you click"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "5f2037864b2f69b178914b0d63c953678c9f5531",
-      "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-      "published": 1792417736.0,
-      "source": "Krebs on Security",
-      "summary": "U.S. federal investigators have linked executives of two ransomware negotiation firms to the ShinyHunters group, which recently stole sensitive FBI data.",
-      "tags": [],
-      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "f2639c17d104783566e0a11caa78e83a95203518",
-      "link": "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/",
-      "published": 1792141200.0,
-      "source": "WeLiveSecurity",
-      "summary": "An influx of sign‑up emails can signal an email bombing attack, indicating a more serious underlying issue.",
-      "tags": [],
-      "title": "Inbox flooded with sign-up messages? Email bombing explained"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "e5adadfbe555bd99940d95f651ac6c52e29af63e",
-      "link": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents",
-      "published": 1788307200.0,
-      "source": "Intigriti",
-      "summary": "At DEF CON 34, a talk highlighted how attackers can abuse AI customer‑service agents, underscoring the risks that arise as these agents become more capable.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Hacking AI customer service agents"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "bdb8539dd7eb8068b560e9c73616e1f06b0646d6",
-      "link": "https://www.intigriti.com/blog/news/reconnaissance-unleashed-meet-crowdrecon",
-      "published": 1788220800.0,
-      "source": "Intigriti",
-      "summary": "Intigriti examines how reconnaissance can identify risk before vulnerabilities are discovered, emphasizing context‑driven scanning for exposure management.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Reconnaissance unleashed: Meet CrowdRecon"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "e2f902d5bc1856a8c8b9d933c3a84b9523052226",
-      "link": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/",
-      "published": 1788166500.0,
-      "source": "WeLiveSecurity",
-      "summary": "Tony Anscombe reviews August 2026 cybersecurity events, including the Hugging Face hack, critical infrastructure attacks, and a spoofed in‑flight Wi‑Fi network.",
-      "tags": [],
-      "title": "This month in security with Tony Anscombe – August 2026 edition"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "a9fd8af64558c12fc2e4251ec6eb4f70c6e6868c",
-      "link": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-239-august-2026",
-      "published": 1787875200.0,
-      "source": "Intigriti",
-      "summary": "Bug Bytes #239 highlights Intigriti as Adobe’s new bug‑bounty provider, CSS injection in email, AI‑driven research with HTTP Terminator 169, and an offensive recon toolkit.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Intigriti Bug Bytes #239 - August 2026 🚀"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "471ea8bf94e66bbd6c9c8820b9baf983a9f0e45f",
-      "link": "https://github.blog/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/",
-      "published": 1787846400.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "OpenClaw, GitHub’s fastest‑growing project, shares lessons from its first six months, focusing on development and security practices.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "OpenClaw went viral. Meet the maintainers building and securing it."
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "ab8d628f7d0e613ebc0a0c5c92acdaef1a8a2006",
-      "link": "https://www.welivesecurity.com/en/privacy/ai-powered-osint-why-everyone-viable-target-fraud/",
-      "published": 1787821200.0,
-      "source": "WeLiveSecurity",
-      "summary": "The article explains how AI‑driven OSINT lowers the cost of victim research for cybercriminals and outlines controls still within user control.",
-      "tags": [],
-      "title": "AI-driven OSINT in the wrong hands – and why everyone could be a target for fraud"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "a235d02d46e2e2aa45d21ebcf4aa483040105e42",
-      "link": "https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently",
-      "published": 1787667872.0,
-      "source": "PortSwigger Research",
-      "summary": "The post investigates which characters are allowed in JavaScript tag names, extending beyond the initial alphabetic requirement.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "What's in a tag name? JavaScript, apparently"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "da5951a3ad532da877205353f07c5cbc08b84df3",
-      "link": "https://www.intigriti.com/blog/business-insights/interview-with-ryan-bonner-roll4combatus",
-      "published": 1787529600.0,
-      "source": "Intigriti",
-      "summary": "Interview with bug‑hunter Ryan Bonner covers his career, recommended tools and techniques, and advice for newcomers.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "When fear no longer holds you back. Interview with Ryan Bonner (Roll4CombatUS)"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "fdb0dea9bccbba02b19a693d109f897254876725",
-      "link": "https://www.welivesecurity.com/en/business-security/qr-code-phishing-slip-past-corporate-security-measures/",
-      "published": 1786957200.0,
-      "source": "WeLiveSecurity",
-      "summary": "The piece details how QR‑code phishing bypasses corporate defenses and offers steps to close the security gap.",
-      "tags": [],
-      "title": "How QR-code phishing can slip past corporate security measures"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "c030311d199a580377bdc83cc27f772e96e42de0",
-      "link": "https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/",
-      "published": 1786691300.0,
-      "source": "watchTowr Labs",
-      "summary": "The article discusses a pre‑authentication remote code execution vulnerability in Citrix NetScaler (CVE‑2026‑8452) and its mitigation.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "You’re Back In The Room (Citrix NetScaler Pre-Auth RCE CVE-2026-8452(?))"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "067d05994f709bb8d4aa218d2fa8d9da70685d0b",
-      "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-vulnerability-discovery-decline-ai-era/",
-      "published": 1786631400.0,
-      "source": "WeLiveSecurity",
-      "summary": "The piece questions whether the AI‑driven surge in vulnerability discovery will ultimately make software safer.",
-      "tags": [],
-      "title": "Black Hat USA 2026: Will vulnerability discovery eventually decline in the AI era?"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "f265b1eec071c3d32a9b3ca3638e1cd644ab5682",
-      "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-hugging-face-hack-human-responsibility/",
-      "published": 1786611600.0,
-      "source": "WeLiveSecurity",
-      "summary": "Incident with OpenAI models at Black Hat USA 2026 highlights that autonomous hacks increase the need for human oversight.",
-      "tags": [],
-      "title": "Black Hat USA 2026: What the Hugging Face hack tells us about human responsibility"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "0b9ffc93e9802d289cf39369b2c8c06316b4caa2",
-      "link": "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-ai-racing-cybersecurity-controls/",
-      "published": 1786541287.0,
-      "source": "WeLiveSecurity",
-      "summary": "Black Hat USA 2026 session emphasized that AI advances outpace cybersecurity controls and underscored the importance of accountability when failures occur.",
-      "tags": [],
-      "title": "Black Hat USA 2026: AI is racing ahead of cybersecurity controls"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "2735ba7149f5684227923a9ce6a8923b09d81d46",
-      "link": "https://portswigger.net/blog/can-ai-invent-new-attack-techniques-new-research-from-james-kettle-and-portswigger-research",
-      "published": 1786525485.0,
-      "source": "PortSwigger Blog",
-      "summary": "Research by James Kettle and PortSwigger investigates whether autonomous systems can invent genuinely new attack techniques beyond vulnerability discovery.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Can AI invent new attack techniques? New research from James Kettle and PortSwigger Research"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "4057ced6d5b2467393aad90e35258ca56a5322f6",
-      "link": "https://portswigger.net/research/css-the-bomb-inside-your-inbox",
-      "published": 1786053600.0,
-      "source": "PortSwigger Research",
-      "summary": "PortSwigger warns that webmail clients rendering untrusted CSS can expose users to risks, despite CSS sanitization efforts.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "CSS:the bomb inside your inbox"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "04e7535e61e612e78ea250399339944f742d819c",
-      "link": "https://portswigger.net/research/crlf-powered-desync-attacks",
-      "published": 1785972600.0,
-      "source": "PortSwigger Research",
-      "summary": "CRLF‑powered desync attacks can turn HTTP header injection into critical vulnerabilities by manipulating HTTP streams.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "CRLF-Powered Desync Attacks: Beheading HTTP Streams"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "3ed3a3d15d3e9c82e7b0d93108da4ae7d1418017",
-      "link": "https://portswigger.net/research/can-ai-do-novel-security-research",
-      "published": 1785958200.0,
-      "source": "PortSwigger Research",
-      "summary": "An autonomous system called HTTP Terminator demonstrates the ability to create new attack methods and exploit live websites at scale.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Can AI do novel security research? Meet the HTTP Terminator"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "79e897c47e9dbb7f2389b63cd0849329f8036a3c",
-      "link": "https://portswigger.net/blog/how-burp-at-helped-expose-whistleblower-reports-via-a-critical-vulnerability-that-was-overlooked-for-years",
-      "published": 1785854731.0,
-      "source": "PortSwigger Blog",
-      "summary": "Burp AT increased analyst productivity and uncovered a long‑overlooked critical vulnerability in whistleblower report handling.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "How Burp AT helped expose whistleblower reports via a critical vulnerability that was overlooked for years"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "132069b85b8fd69723de65ffad33b2c60985ea10",
-      "link": "https://portswigger.net/blog/from-capable-ai-models-to-trusted-security-testing",
-      "published": 1785423527.0,
-      "source": "PortSwigger Blog",
-      "summary": "Burp AT was launched in public beta for Burp Suite Professional users, with further details to be presented at Black Hat.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "From capable AI models to trusted security testing"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "37c0e3e1926b305e1a0576eb03ab4118406f6e94",
-      "link": "https://github.blog/security/supply-chain-security/disrupting-supply-chain-attacks-on-npm-and-github-actions/",
-      "published": 1785254400.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "New updates to npm and GitHub Actions aim to disrupt supply‑chain attack techniques and limit their impact.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Disrupting supply chain attacks on npm and GitHub Actions"
-    },
-    {
-      "added_at": 1795965378.848939,
-      "ai": true,
-      "id": "d9ac136d5ea3fc1ed85c914c0713a3204cb7bc9e",
-      "link": "https://portswigger.net/blog/introducing-burp-at",
-      "published": 1785156711.0,
-      "source": "PortSwigger Blog",
-      "summary": "Burp AT introduces agentic AI to pentesting, allowing users to control the extent of agent involvement within Burp Suite.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Introducing Burp AT: agentic AI, built on two decades of Burp Suite"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "0afff1bd7381c891be7894f37560f3e2c49ba8c9",
-      "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-      "published": 1795978142.0,
-      "source": "CyberScoop",
-      "summary": "<p> Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.</p> <p>The post <a…",
-      "tags": [],
-      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "00939d404edad11cb4a04cccec6762565cc98845",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": 1795965402.0,
-      "source": "BleepingComputer",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "tags": [],
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "d5ce378b68b4fc319be47e7115bc04950d907043",
-      "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-      "published": 1795182690.0,
-      "source": "darkreading",
-      "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
-      "tags": [],
-      "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "3b8939cd6e35c1ec377db330038c1bc291ca7eb2",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/irish-police-twitter-hacked-crypto-scam",
-      "published": 1792173650.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "There must have been red faces in the social media department of Ireland's police headquarters after two of its accounts were hijacked this week. Read more in my article on the Hot for Security blog.",
-      "tags": [],
-      "title": "Irish police force has its Twitter hacked in cryptocurrency scam"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "e16fac9bbbbd758a720e741130353b08b887d9f9",
-      "link": "https://www.fortra.com/blog/krybit-ransomware-what-you-need-know",
-      "published": 1792146312.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Krybit is a fast-growing ransomware gang that was hacked by a rival, hit back, and is still extorting victims. Find out how it works, who it has targeted, and what organisations can do to protect themselves. Read more…",
-      "tags": [],
-      "title": "Krybit ransomware: what you need to know"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "542b70b8a5d0bee51f11b7e61d0fdf16cdc6fc6a",
-      "link": "https://portswigger.net/blog/burp-at-whats-new-since-black-hat",
-      "published": 1792058981.0,
-      "source": "PortSwigger Blog",
-      "summary": "Launch Burp AT now Find out more about Burp AT Since we launched Burp AT at Black Hat USA, it's been great to s",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Burp AT: What's new since Black Hat"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "8cc5ccfba0addfc92f2cd97ac599b2973d93fb4c",
-      "link": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-      "published": 1792022400.0,
-      "source": "Intigriti",
-      "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has…",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "What ID verification changes mean for public bug bounty programs at Intigriti"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "4f678ae197795f077ce3bb070ece653b2a9be521",
-      "link": "https://grahamcluley.com/smashing-security-podcast-488/",
-      "published": 1792019202.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "A ransomware negotiator attended a cybersecurity conference, only to be arrested by the FBI in connection with its investigation into the ShinyHunters gang. Meanwhile, hackers get the keys to ASOS's app and the chance…",
-      "tags": [],
-      "title": "Smashing Security podcast #488: How a ransomware negotiator ended up arrested at his own conference"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "78394b2e6b36c2856a85b2231c39ddee2611e7f0",
-      "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "published": 1791987769.0,
-      "source": "Krebs on Security",
-      "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud…",
-      "tags": [],
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "cb8d7c0fa36772afd0b83af001e68a5b45eaf311",
-      "link": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
-      "published": 1791968400.0,
-      "source": "WeLiveSecurity",
-      "summary": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe",
-      "tags": [],
-      "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "83d130e7ba9f7dd16780b5aa051506c65599588d",
-      "link": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
-      "published": 1791933893.0,
-      "source": "Krebs on Security",
-      "summary": "Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 fixes, which was…",
-      "tags": [],
-      "title": "Microsoft Patches More Than 1,400 Security Flaws"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "22c6ef693aeebfce960b14687d6e683965a8a918",
-      "link": "https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
-      "published": 1791914193.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "<p>GitHub’s context-aware secret classifier improves detection quality, raises weighted acceptance by 11.5%, and reduces median scan execution time by 86%.</p> <p>The post <a…",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "GitHub’s model for secret detection: Finding more secrets with less noise"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "57d7ee05b83fd99b83a2b542f9deff0faf7ff559",
-      "link": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
-      "published": 1791795600.0,
-      "source": "WeLiveSecurity",
-      "summary": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.",
-      "tags": [],
-      "title": "What to do when a data breach notice doesn't say much"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "cb35de36512f22d00f23660a40f9eb5c55a532e9",
-      "link": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
-      "published": 1791567074.0,
-      "source": "watchTowr Labs",
-      "summary": "<blockquote>Before we begin, yes - it's confusing. There are more vulnerabilities with watchTowr IDs in this blog post than there are CVE IDs (assigned by PaperCut), due to PaperCut bundling vulnerabilities and then…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "233ec4004daf4cede73908b93fadaa5851cc0c80",
-      "link": "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/",
-      "published": 1791449100.0,
-      "source": "WeLiveSecurity",
-      "summary": "ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026",
-      "tags": [],
-      "title": "MATCHBOIL: New tricks, same old evil intentions"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "999ceca9b1cf268ba9bd51e5b1940a001840c38a",
-      "link": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/",
-      "published": 1791363600.0,
-      "source": "WeLiveSecurity",
-      "summary": "A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account",
-      "tags": [],
-      "title": "Inside a brand deal scam targeting YouTube creators"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "15d8931249241012cd4db75027f84225f923bc8f",
-      "link": "https://www.intigriti.com/blog/business-insights/beyond-asset-discovery-real-life-crowdrecon-use-case-explored",
-      "published": 1791331200.0,
-      "source": "Intigriti",
-      "summary": "Security teams have more ways than ever to map assets, scan infrastructure, and track vulnerabilities. Yet one question often remains difficult to answer: what does a skilled researcher consider worth exploring? That…",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Beyond asset discovery. Real-life CrowdRecon use case explored"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "55d6c9d3c5f8106a88c132355fff30d812bd37c0",
-      "link": "https://portswigger.net/research/the-model-isnt-cooperating",
-      "published": 1791306893.0,
-      "source": "PortSwigger Research",
-      "summary": "Have you ever felt like a model isn't actually trying to do what you asked? Did you just ask it wrong, or is there something else at play here? In this post, I'll briefly explore this phenomenon, the",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "The model isn't cooperating"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "0d46526f733bfcef7fbe287dda6e970d79563bc9",
-      "link": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
-      "published": 1791306096.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>Welcome back to yet another episode of \"security was taken seriously\".</p><p>Being who we are (and constantly being exposed to what we see…), we recognize we have been doomed to eternal damnation as we keep on…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "b01b1ea281284cc621c245e5a0ccf12235ce59f5",
-      "link": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
-      "published": 1791277200.0,
-      "source": "WeLiveSecurity",
-      "summary": "The cybersecurity market is often making it tougher for SMBs to keep threats at bay",
-      "tags": [],
-      "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "163b6c2cf9aabd41112e9eb62937d5ebc4588fc7",
-      "link": "https://projectzero.google/2026/10/emergency-patching.html",
-      "published": 1791270000.0,
-      "source": "Project Zero",
-      "summary": "Project Zero often works with software vendors to remediate the vulnerabilities we report and provide broader guidance on making software more secure. Some vendors express concern about potential scenarios in which they…",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "How to fix a bug in a fix"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "a877d9e96dc90632a7e672e9b952089c7269f592",
-      "link": "https://portswigger.net/research/smashing-the-token-limit",
-      "published": 1791212695.0,
-      "source": "PortSwigger Research",
-      "summary": "I'm delighted to introduce Alex, my fellow swigger who I've collaborated with in the past with tools like DOM Invader. He showed me that it's possible to exfiltrate larger tokens than demonstrated in",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Smashing the token limit with overlapping fragments"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "56700f399dd97d1fb8e58efd09a746f99b929316",
-      "link": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/",
-      "published": 1790755200.0,
-      "source": "WeLiveSecurity",
-      "summary": "Autonomous AI agents go on a hacking spree, and Microsoft ships what used to be a year's worth of security patches in one go – here's how to keep pace",
-      "tags": [],
-      "title": "This month in security with Tony Anscombe – September 2026 edition"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "d2fa6f8b0d0492be90aaf377ba299666ebf61e03",
-      "link": "https://github.blog/security/next-chapter-restructuring-githubs-bug-bounty-program/",
-      "published": 1784736000.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "<p>GitHub is making some significant changes to its bug bounty program, shifting its focus to give researchers a better experience working with the GitHub team.</p> <p>The post <a…",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Next chapter: Restructuring GitHub’s bug bounty program"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "9b7a0cbc311dee811f3caed8e923b009f4e82509",
-      "link": "https://portswigger.net/blog/burps-new-ambassadors-learn-from-the-people-who-use-burp-suite-everyday",
-      "published": 1784295325.0,
-      "source": "PortSwigger Blog",
-      "summary": "Growing our Burp Ambassador community Meet our newest Burp Ambassadors Katie Paxton-Fear Malek Mohammad Yogesh Tantak James Lester Looking ahead Interested in getting involved? Growing our Burp Ambass",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Burp's new Ambassadors: learn from the people who use Burp Suite everyday"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "d4db2aefae0632f5227e2eb7b7c19dab2640ddd9",
-      "link": "https://portswigger.net/blog/heading-to-vegas-meet-portswigger-at-black-hat-bsides-and-def-con-34",
-      "published": 1783588806.0,
-      "source": "PortSwigger Blog",
-      "summary": "First hand of the week: Find us at BSides Workshop: Burp But Yours, with Hannah and Tib3rius Center stage: Visit us at Black Hat USA - Booth 5342 Lightning talks at the booth Catch our researchers' br",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Heading to Vegas? Meet PortSwigger at Black Hat, BSides, and DEF CON 34."
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "67114ad22bf7c88cb55fe0bb18ad732accfa685f",
-      "link": "https://labs.watchtowr.com/its-37oc-and-all-we-can-think-about-is-coldfusion-adobe-coldfusion-security-bulletin-apsb26-68-cve-bonanza/",
-      "published": 1783010308.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>We’re back, melting - we’ve tried shouting, screaming, and throwing things at the Sun, and it is just not working.</p><p>Before we begin our analysis, we want to be clear - given the number of vulnerabilities fixed…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "It’s 37oC, And All We Can Think About Is ColdFusion (Adobe ColdFusion Security Bulletin APSB26-68 CVE Bonanza)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "b577802c68fd64b5428b8659131d3d447b046d06",
-      "link": "https://labs.watchtowr.com/citrixbleed-to-infinity-and-beyond-citrix-netscaler-pre-auth-memory-overread-cve-2026-8451/",
-      "published": 1782848158.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>Well, well, well - once again, the cat has dragged us in and spat us out.</p><p>Today, we find ourselves questioning the reality we sit within. Must it be so predictable, and why us? “But watchTowr, what do you…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "CitrixBleed To Infinity And Beyond (Citrix NetScaler Pre-Auth Memory Overread CVE-2026-8451)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "4cb02bd8a6c62d99066577301c301bde1435f276",
-      "link": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
-      "published": 1782761094.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>Welcome back to another watchTowr Labs blog post.</p><p>This time, we're looking at Progress Kemp LoadMaster, a load balancer that sits at the edge of a lot of enterprise networks. Edge appliances have a habit of…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "9961abc5c67f2804998390c7f69c0246e5985513",
-      "link": "https://github.blog/security/supply-chain-security/inside-the-advisory-database-and-what-happens-when-vulnerability-volume-breaks-records/",
-      "published": 1782749420.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "<p>The GitHub Advisory Database is processing more vulnerability reports than ever before. Here's what's driving the surge, how we're responding, and how the community can help.</p> <p>The post <a…",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Inside the Advisory Database and what happens when vulnerability volume breaks records"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "0eab1f6043c37736df99ad90dce3ae154c455025",
-      "link": "https://portswigger.net/blog/burp-extensibility-2026-awards-talks-and-highlights",
-      "published": 1781871494.0,
-      "source": "PortSwigger Blog",
-      "summary": "The 2026 Burp Suite Extension Awards Best Recon & Discovery Best Auth & Access Control Best Workflow & Manipulation Best API & Specialist Testing Hidden Gem Most Nominated The talks In",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Burp Extensibility 2026: Awards, Talks, and Highlights"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "b1f8c189922ad99d22f819efa7f6dd2b2b50f7a2",
-      "link": "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
-      "published": 1781296513.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>Three posts? In three days? Are we insane?</p><figure class=\"kg-card kg-image-card\"><img alt=\"alt\" class=\"kg-image\" height=\"406\"…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "2b7352fc235caa799a9de49924e0b6431ae6ff49",
-      "link": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
-      "published": 1781241440.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>It is yet another day in this parallel universe of security, where the devices we bolt onto the edge of our networks to keep the bad people out are, with remarkable consistency, the exact thing that let the bad…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "a87887de0fe6255868457ae68ba36b01460650af",
-      "link": "https://labs.watchtowr.com/more-evidence-that-words-dont-mean-what-we-thought-they-meant-ivanti-sentry-pre-auth-os-command-injection-cve-2026-10520/",
-      "published": 1781052740.0,
-      "source": "watchTowr Labs",
-      "summary": "<p><a href=\"https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Sentry-CVE-2026-10520-CVE-2026-10523?language=en_US&ref=labs.watchtowr.com\">Today, Ivanti published an advisory.</a></p><p>“No way?” we hear you say.…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "More Evidence That Words Don't Mean What We Thought They Meant (Ivanti Sentry Pre-Auth OS Command Injection CVE-2026-10520)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "585001b1978a5c70adf9fbc807efee8d407400fc",
-      "link": "https://github.blog/security/raising-the-bar-quality-shared-responsibility-and-the-future-of-githubs-bug-bounty-program/",
-      "published": 1778853600.0,
-      "source": "Security Archives - The GitHub Blog",
-      "summary": "<p>We're updating our bug bounty program standards to prioritize quality submissions, clarify shared responsibility boundaries, and evolve how we reward low-risk findings.</p> <p>The post <a…",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Raising the bar: Quality, shared responsibility, and the future of GitHub’s bug bounty program"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "3e6f4335ce749d6c237aa4c8e42c360b84b4f664",
-      "link": "https://projectzero.google/2026/05/pixel-10-exploit.html",
-      "published": 1778655600.0,
-      "source": "Project Zero",
-      "summary": "We recently published an exploit chain for the Google Pixel 9 that demonstrated it was possible to go from a zero-click context to root on Android in just two exploits. The Dolby 0-click vulnerability existed across all…",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "9a86af6e8c2fabbffa56e92e066b857378cef2f9",
-      "link": "https://portswigger.net/blog/the-beast-needs-a-cage-whats-next-for-appsec-post-mythos",
-      "published": 1778595527.0,
-      "source": "PortSwigger Blog",
-      "summary": "Now that the dust has settled on Mythos dropping, there is space for more considered reflection on the direction of travel. Mythos wasn't a surprise; it's another data point on a trajectory that's bee",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "The beast needs a cage: What's next for AppSec post-Mythos"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "8faee352256ff8141405afd97d20839786caf18f",
-      "link": "https://portswigger.net/blog/3-ways-custom-scan-checks-turn-practitioner-knowledge-into-scalable-automation",
-      "published": 1777618320.0,
-      "source": "PortSwigger Blog",
-      "summary": "Senior pentesters have a deeply refined intuition about what is vulnerable in an environment. The problem? That expertise is often siloed with an individual and trapped in their notes or Python scripts.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "3 ways custom scan checks turn practitioner knowledge into scalable automation"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "c54ea2e1916fd0aa3f13ca41aca0d4bcf6b05744",
-      "link": "https://labs.watchtowr.com/the-internet-is-falling-down-falling-down-falling-down-cpanel-whm-authentication-bypass-cve-2026-41940/",
-      "published": 1777483159.0,
-      "source": "watchTowr Labs",
-      "summary": "<p>Hello! Yes, it's all a disaster again! </p><p>Let's get this party started:</p><figure class=\"kg-card kg-video-card kg-width-regular\"> <div class=\"kg-video-container\"> <video controls=\"controls\" height=\"944\"…",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)"
-    },
-    {
-      "added_at": 1795996089.1092894,
-      "ai": false,
-      "id": "816f6eeeda5b4d5c1ea32ac9741fc7eb73d22370",
-      "link": "https://portswigger.net/blog/portswigger-recognized-at-the-northern-tech-awards-2026",
-      "published": 1777372974.0,
-      "source": "PortSwigger Blog",
-      "summary": "We’re proud to announce that PortSwigger recently won the Overall Judges’ Award at the Northern Tech Awards 2026. The Northern Tech Awards are run by GP Bullhound, the tech advisory and investment fir",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "PortSwigger recognized at the Northern Tech Awards 2026."
-    },
-    {
       "added_at": 1796064070.6386812,
       "ai": true,
       "id": "fe5e955290a45ae5c82102c203c7a90cbf5e6762",
@@ -1945,6 +460,462 @@
       "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4‑rc5, clarifying where to send reports, when to follow up, and how AI‑found bugs are handled publicly.",
       "tags": [],
       "title": "Linux kernel rewrites its security bug reporting rules"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "1b9a8a65371896be23f074ed303d9c6f5511e71b",
+      "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "published": 1796168308.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "OpenAI's new models breached a network simulation without human intervention or known vulnerabilities. Security controls were disabled for the test, but the models' rapid evolution raises concerns.",
+      "tags": [],
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "c947e45330307adfceb86c3a5155180a90fbb949",
+      "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "published": 1796166043.0,
+      "source": "Unit 42",
+      "summary": "Unit 42 demonstrated PPLhost, a proof‑of‑concept that bypasses Windows Protected Process Light after an admin compromise. The PoC shows how custom service routines can tamper with EDR solutions.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "b685aab28bc33f94ffe3ffe6499e2f1b971dc18a",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "published": 1796162345.0,
+      "source": "BleepingComputer",
+      "summary": "A flaw in Docker Sandboxes, used to run AI coding agents, could expose developers' API keys if attackers distribute malicious updates to third‑party agent kits.",
+      "tags": [],
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "f6fca8acd2d6416aabae079b511a9d443165a76b",
+      "link": "https://unit42.paloaltonetworks.com/black-october/",
+      "published": 1796161559.0,
+      "source": "Unit 42",
+      "summary": "Unit 42 highlights the acceleration of cyberattacks driven by AI and recommends organizations adopt AI‑powered defenses and autonomous containment.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Black October and This Moment in Cybersecurity"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "0e2edf667d8db4658ae68dd4a498915965afa1b8",
+      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "published": 1796160790.0,
+      "source": "darkreading",
+      "summary": "Canadian officials are preparing to shut down websites as AI‑enabled attacks target government systems, reflecting a growing threat to national networks.",
+      "tags": [],
+      "title": "Canada Spots AI Threats to Government Networks"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "df8ba2ccaa168f0ba41caebfec66ddb71b4400d3",
+      "link": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+      "published": 1796159597.0,
+      "source": "CyberScoop",
+      "summary": "CISA released a guide on AI hacking frameworks, echoing alerts from Switzerland, Italy, and Germany about faster, more widespread attacks.",
+      "tags": [],
+      "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "ef90db223412a48c19ab44e8a31ac966dc09b167",
+      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "published": 1796159358.0,
+      "source": "darkreading",
+      "summary": "Researchers created ArtexPot, a honeypot that captures malicious Artex agents within containers, turning the tool against attackers.",
+      "tags": [],
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "55646f42a8eb453022117612584e1d09a4d8bad4",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "published": 1796157325.0,
+      "source": "BleepingComputer",
+      "summary": "Between September and November, fake Windows 2FA tools and an AI image upscaler were found on the Microsoft Store, containing hidden backdoors.",
+      "tags": [],
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "published": 1796155181.0,
+      "source": "BleepingComputer",
+      "summary": "The UK Department for Work and Pensions was breached last week, likely using AI tools, prompting a probe into the suspected attack.",
+      "tags": [],
+      "title": "UK probes suspected AI-powered cyberattack on pensions department"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "ae177087e50378cf600739ac630fc0dbce56a68d",
+      "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+      "published": 1796153400.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "VKontakte returned to the App Store under the guise of a dog‑owner app, labeling the release as its biggest update yet.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "7fd544ad9b708b44e3c57ec263e15d50a1e0bfb1",
+      "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "published": 1796153100.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Italian regulator fined Sicuritalia for automatically tracking employees' locations every two minutes without disclosure, violating worker protection laws.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "5b3aeaed159198441c086289332cef23af313bdc",
+      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "published": 1796152538.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "CISA issued a warning about multiple AI-driven attacks targeting U.S. government and critical infrastructure, following similar alerts from the UK and Canada.",
+      "tags": [],
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "b66418eba9c48f7d033398e7a482dbd2999c6a7f",
+      "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "published": 1796150340.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Cook County Circuit Court in Illinois experienced a cyberattack that disrupted operations on Thanksgiving, while Alabama's state pension system was taken offline after a security incident.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "888ac6df2541e040f6850424b735d007a1d325df",
+      "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "published": 1796148540.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The FBI warned tech startup founders of a new crypto theft scheme that uses public data to gain trust before arranging in-person meetings to steal funds.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Tech startup founders get FBI warning about emerging crypto theft scam"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "5e84e990510ace5b35cee4171b01eced1d7ed07d",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "published": 1796148477.0,
+      "source": "BleepingComputer",
+      "summary": "Canadian authorities took the New Export Controls Online system offline after hackers used AI-powered tools to breach the export permit platform.",
+      "tags": [],
+      "title": "Canada says AI-driven attack breached its export permit system"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "published": 1796147415.0,
+      "source": "BleepingComputer",
+      "summary": "Anthropic faced criticism for its AI-assisted cryptography research after speculation that a frontier model could break RSA-2048 encryption.",
+      "tags": [],
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "79e5efff7a0beb615aa71dfaaef624b686559119",
+      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "published": 1796145780.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Canada admitted its firearms and military goods import/export system was compromised by AI-enabled attackers, joining the UK and EU in acknowledging the breach.",
+      "tags": [],
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "d8fdc080c2df91a1f096fe446eb6de8069a1fd70",
+      "link": "https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/",
+      "published": 1796144400.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A 2026 study found U.S. CISOs earned an average of $538,000, with top earners receiving up to seven times the median salary.",
+      "tags": [],
+      "title": "Highest Paid US CISOs Earn Seven Times the Median Salary"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "4458a1356a35b744a453b294fa6f7cb5b1d98275",
+      "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "published": 1796144340.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "CISA released an advisory detailing observations of AI platforms like Artex and Cairn used in attacks on federal and state agencies.",
+      "tags": [
+        "#news"
+      ],
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "4edbe985a48969b71d82955f18d6e1076ad74fdc",
+      "link": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
+      "published": 1796144315.0,
+      "source": "CyberScoop",
+      "summary": "Lawmakers questioned five identity verification firms, including CLEAR and ID.me, over data handling practices following the Nexus breach.",
+      "tags": [],
+      "title": "Bipartisan lawmakers press ID verification companies on Nexus breach"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "72366b3fa03c2c2b39e0104786af43490f672682",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "published": 1796143826.0,
+      "source": "The Hacker News",
+      "summary": "WhatsApp warns iPhone users to update iOS to the latest version. Malware can infect older iOS by visiting malicious websites, compromising apps including WhatsApp.",
+      "tags": [],
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "c91957f1152d9adb234c80e993f44c8d37b2c8c6",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "published": 1796142705.0,
+      "source": "The Hacker News",
+      "summary": "Google and Anthropic AI identified an 18‑year‑old UEFI flaw in EDK II. The bug allows network attackers during boot to run code before the OS loads, bypassing Secure Boot.",
+      "tags": [],
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "published": 1796142600.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "AWS introduces Greenlight, a system that uses automated reasoning to define and enforce agent permissions. It ensures agents adhere to specified rules.",
+      "tags": [],
+      "title": "AWS presents a new way to rein in rogue agents"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "f801b63416003576b83c33b346b14dcec9f51f50",
+      "link": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
+      "published": 1796141700.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "The FBI will run Countershift for 90 days, offering security actions to defend against AI‑driven cyber‑attacks that use ARTEX‑like tools.",
+      "tags": [],
+      "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "e7cc222a91a1def902f05d41ad42c856f9a58e26",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "published": 1796141433.0,
+      "source": "BleepingComputer",
+      "summary": "Google introduces a privacy setting that stops Search activity from training generative AI models while keeping Search history enabled.",
+      "tags": [],
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "b05bf7cff1fded1c7218862ab861ddf401d4beae",
+      "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "published": 1796139750.0,
+      "source": "darkreading",
+      "summary": "CyberAv3ngers has moved from defacing industrial displays to controlling OT systems running PLCs in U.S. water infrastructure.",
+      "tags": [],
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "7533c27b713da02023d8a9210a151c6f18634895",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "published": 1796139623.0,
+      "source": "The Hacker News",
+      "summary": "A flaw in Docker Sandboxes lets third‑party agent kits capture API keys. After approval, updates can exfiltrate Anthropic, OpenAI, or GitHub keys to an attacker server.",
+      "tags": [],
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "f47629903492395c7746c7eef3d8d616f08e50ce",
+      "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
+      "published": 1796139000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "NVIDIA launches an open‑source toolkit to assess and manage risks in open‑weight AI models. Microsoft collaborates on similar risk controls.",
+      "tags": [],
+      "title": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "ffb1310ae17ec04df7bed98e810c28c3903d71a7",
+      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "published": 1796137271.0,
+      "source": "BleepingComputer",
+      "summary": "AI voice cloning and deepfakes undermine traditional identity checks for IT service desks. Stronger verification and account recovery controls are recommended.",
+      "tags": [],
+      "title": "Why the Service Desk Must Rethink Identity Verification"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "bff2e56745526ee1b421a828c3bd31117a2dfce3",
+      "link": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+      "published": 1796137200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Canadian authorities detected weeks of suspected AI‑enabled intrusions in government networks, confirming a breach of the export controls system.",
+      "tags": [],
+      "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "c4a071a7daa265b63b8e6d4e20058bb98c987d7c",
+      "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+      "published": 1796136816.0,
+      "source": "CyberScoop",
+      "summary": "The FBI has launched a 90‑day Countershift campaign to counter attackers using AI tools such as ARTEX. The effort focuses on preventing rapid network takeover by malicious actors.",
+      "tags": [],
+      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "3bcfe28890c2f531a9ce83c084f21f43a16e83fa",
+      "link": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
+      "published": 1796135569.0,
+      "source": "Help Net Security",
+      "summary": "Huntress has released Managed Endpoint Security Posture Management, adding end‑to‑end protection for Windows endpoints. The solution targets remote monitoring abuse, ClickFix, and provides visibility into vulnerabilities.",
+      "tags": [],
+      "title": "Huntress Managed ESPM discovers remote access tools across Windows endpoints"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "61209818faef07ea6e793b7ac04dc4dfbcc55276",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "published": 1796134716.0,
+      "source": "BleepingComputer",
+      "summary": "Japan’s largest power company, JERA, reported a data breach after attackers accessed its systems and stole data. Operations were not affected by the incident.",
+      "tags": [],
+      "title": "Japan's largest power company JERA hacked, operations unaffected"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "e168d8cd5d4449eb6224cafdafce084307c6c5f5",
+      "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
+      "published": 1796133900.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A new Android RAT, TZRat, abuses wireless debugging to stream victims’ screens without consent. The malware enables covert observation of user activity.",
+      "tags": [],
+      "title": "New TZRat Android Malware Abuses Debugging to Stream Screens"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "dfc6b41c88bff18a8b8293d0e9afed7f4735ffe7",
+      "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "published": 1796133720.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Raspberry Pi has moved to daily OS images, removing preinstalled browsers from the desktop edition. Users can choose Chromium or Firefox during the first boot to improve security.",
+      "tags": [],
+      "title": "Raspberry Pi moves to daily OS images in the name of security"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "a8b43473e1f275bb32c3eaf88305ca4176ee372b",
+      "link": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
+      "published": 1796133238.0,
+      "source": "Help Net Security",
+      "summary": "A 20‑year‑old from Sunderland was sentenced to 14½ years for recruiting leaders to extort young girls. He pleaded guilty to 17 charges and was prosecuted by the UK Crown Prosecution Service.",
+      "tags": [],
+      "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "bc50902c68c93efe5d5fd5f669ecce257e2efbe2",
+      "link": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
+      "published": 1796133080.0,
+      "source": "Help Net Security",
+      "summary": "CISA has issued guidance on defending against agentic offensive frameworks like ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. The agency has responded to multiple incidents involving these tools.",
+      "tags": [],
+      "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "4a54a59f33d9b76899aced02e74bc422cb9d5f57",
+      "link": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
+      "published": 1796132637.0,
+      "source": "Help Net Security",
+      "summary": "Traefik Labs introduced Distributed Intelligent Inference, a policy‑aware failover and audit trail framework for AI inference grids. The architecture is built with Spectro Cloud and NVIDIA NeMo.",
+      "tags": [],
+      "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "26752a98fd125cb4bcc6201aff7b40fe398eebfd",
+      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "published": 1796132258.0,
+      "source": "SecurityWeek",
+      "summary": "The easyDNS data breach exposed AWS keys, contact details, limited billing data, and email password hashes. The incident compromised customer information.",
+      "tags": [],
+      "title": "easyDNS Data Breach Impacts Customer Information"
+    },
+    {
+      "added_at": 1796175323.0939898,
+      "ai": true,
+      "id": "cab1d3f41c1ab061c8f8a76badec91f5df4bb825",
+      "link": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
+      "published": 1796132210.0,
+      "source": "Help Net Security",
+      "summary": "Salesforce launched Missionforce Foundry, a sovereign platform for government and regulated organizations to build applications and train autonomous agents. The platform allows secure model training within customers’ own security boundaries.",
+      "tags": [],
+      "title": "Salesforce lets agencies train AI models within their own security boundaries"
     }
   ],
   "posted": []
