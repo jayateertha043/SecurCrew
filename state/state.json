@@ -2,602 +2,6 @@
   "counts": {},
   "history": [
     {
-      "norm": "uk cyber agency threat companies tracking rise ai assisted hacks p national cyber security centre said observing marked increase such attacks across sectors threat actors increasingly delegate machines p p post href cyber agency threat companies tracking rise ai assisted hacks appeared first href",
-      "ts": 1795571966.2183022
-    },
-    {
-      "norm": "themailer phishing kit puts ai driver s seat commercial kit uses attacker supplied ai models personalize lures evade spam filters scale campaigns tens thousands targets",
-      "ts": 1795571966.2547042
-    },
-    {
-      "norm": "cursor traces malicious claude code extensions third party breach compromised key issued ai infrastructure provider fireworks used threat actors access cursor data credentials",
-      "ts": 1795571966.2741117
-    },
-    {
-      "norm": "maintainers don t need more ai bug reports they need fixes p codename mdash pilot github microsoft turned thousands raw ai findings into 99 checked private reports suggested fixes six widely used open source projects maintainers already fixed more than half p p post href don t need more ai bug reports they need fixes appeared first href github blog p",
-      "ts": 1795571966.2789578
-    },
-    {
-      "norm": "cve 2026 114938 reported critical pre authentication remote code execution java 17 h2 overview h2 p style direction ltr span style font size undefined november 17 2026 oracle released patches span href style font size undefined cve 2026 114938 span span style font size undefined heap based buffer overflow span href style font size undefined cwe 122 span span style font size undefined hardware accelerated base64 decoder used openjdk downstream distributions such oracle java se oracle graalvm vulnerability dubbed span href style font size undefined java4shell span span style font size undefined finders calif can allow unauthenticated remote attacker crash java application execute code privileges java process oracle rates vulnerability high cvss v3 1 score span href style font size undefined 8 1 span span style font size undefined high attack complexity span href style font size undefined november security advisory span span style font size undefined span p p style direction ltr span style font size undefined affected openjdk runtimes enable vulnerable base64 optimization default when java virtual machine jvm can use required x86 64 cpu features including avx 512 vbmi java application exposes flaw when passes untrusted data optimized decoder example web service may decode http basic credentials before checks username password red hat reports no known exposure arm64 x86 64 processors without avx 512 vbmi span href style font size undefined openjdk bulletin span span style font size undefined span p p style direction ltr span style font size undefined calif s disclosure states they demonstrated unauthenticated remote code execution against several popular java based applications they span href style font size undefined published span span style font size undefined local proof concept poc cve 2026 114938 which can test if local jdk vulnerable span p p style direction ltr span style font size undefined given ubiquitous nature java deployment across enterprise environments rapid7 recommends identifying remediating affected systems focus internet exposed systems emergency basis outside normal patching cycles span p p style direction ltr span style font size undefined rapid7 actively monitoring situation update this blog information arrives span p p style direction ltr span style font size undefined latest vendor release information refer span href style font size undefined oracle s november security update notice span span style font size undefined span href style font size undefined openjdk s vulnerability advisories span span style font size undefined span p h2 style direction ltr technical overview h2 p style direction ltr span style font size undefined cve 2026 114938 affects hardware specific optimization hotspot java virtual machine used many openjdk distributions when frequently used base64 decoding code compiled hotspot can substitute native routine processes multiple bytes once vulnerable path requires x86 64 runtime cpu features including span href style font size undefined avx 512 vbmi span span style font size undefined effective jvm settings permit optimizing compiler base64 intrinsic consequently affected java version alone does not establish particular application exploitable span p p style direction ltr span style font size undefined defect occurs when routine processes malformed final base64 group calculation remaining output length can become negative enabling wider memory write than destination can accommodate confirmed malformed tail cases produce 64 byte store extending 62 63 bytes beyond calculated decoded output length java subsequently rejects malformed input but catching exception does not undo corruption damage another object can remain unnoticed until later activity including garbage collection crashes jvm span p p style direction ltr span style font size undefined turning this constrained overwrite into code execution requires additional work reliable exploit typically needs influence which objects occupy affected memory convert initial corruption into useful access other objects identify application runtime behavior permits further execution practical outcome therefore depends application jvm build memory layout security boundaries this distinction explains working corruption trigger does not establish portable exploit every java service span p p style direction ltr span style font size undefined remote exposure arises when application passes attacker controlled data affected decoder authentication headers tokens relevant examples but reachability must established actual implementation span href style font size undefined published openjdk fix span span style font size undefined hands final groups shorter than four bytes ordinary java decoder organizations should apply their runtime vendor s fixed build restart affected jvms disabling base64 intrinsics span span style color rgb 24 128 56 font size undefined span xx usebase64intrinsics span span span style font size undefined temporary mitigation where supported span p p style direction ltr span style font size undefined rapid7 developed span href style font size undefined elasticsearch proof concept span span style font size undefined turns cve 2026 114938 into command execution through painless scripting api tested linux x86 64 configurations elasticsearch span span style color rgb 24 128 56 font size undefined 7 17 28 span span style font size undefined span span style color rgb 24 128 56 font size undefined 7 17 29 span span style font size undefined java span span style color rgb 24 128 56 font size undefined 17 span span style font size undefined span span style color rgb 24 128 56 font size undefined 21 span span style font size undefined custom native bridge runs existing linux programs returns their output while elasticsearch s syscall filter remains active repository includes affected fixed intrinsic disabled comparisons process cleanup checks guarded decoder tests elasticsearch span span style color rgb 24 128 56 font size undefined 8 19 25 span span style font size undefined span span style color rgb 24 128 56 font size undefined 9 5 6 span span style font size undefined validation includes intel sde native execution linode amd epyc kvm guest ordinary elasticsearch span span style color rgb 24 128 56 font size undefined 7 x span span style font size undefined client succeeded one five native attempts span span style color rgb 24 128 56 font size undefined 7 17 28 span span style font size undefined java span span style color rgb 24 128 56 font size undefined 21 span span style font size undefined these results apply documented configurations do not establish broad exploit reliability span p h2 style direction ltr mitigation guidance h2 p style direction ltr span style font size undefined rapid7 recommends applying november security update soon possible starting internet facing services decode credentials tokens before authentication identify runtime vendor full build each service uses including java runtimes bundled applications appliances container images span p p style direction ltr span style font size undefined openjdk lists release versions 17 21 25 27 affected cve 2026 114938 span href style font size undefined november 17 advisory span span style font size undefined span href style font size undefined red hat span span style font size undefined identifies openjdk span span style font size undefined span 17 0 6 span span span style font size undefined earliest affected version 17 span p p style direction ltr span style font size undefined oracle separately identifies java 8 enterprise performance pack affected span href style font size undefined java risk matrix span span style font size undefined table below pairs affected oracle builds november updates listed span href style font size undefined jdk security baselines span span style font size undefined span href style font size undefined enterprise performance pack release notes span span style font size undefined span href style font size undefined graalvm release calendar span span style font size undefined span p table colgroup col style width 44 230769230769226 col style width 22 435897435897438 col style width 33 33333333333333 colgroup thead tr th p style direction ltr span style font size undefined strong product name strong span p th th p style direction ltr span style font size undefined strong vulnerable java version strong span p th th p style direction ltr span style font size undefined strong patched version official release notes strong span p th tr thead tbody tr td p style direction ltr span style font size undefined oracle java se 8 performance edition span p td td p style direction ltr span style font size undefined span 8u511b33 perf span span p td td p style direction ltr href style font size undefined span 8u513 perf span span p td tr tr td p style direction ltr span style font size undefined oracle java se 17 span p td td p style direction ltr span style font size undefined span 17 0 21 0 3 span span p td td p style direction ltr href style font size undefined span 17 0 21 1 span span p td tr tr td p style direction ltr span style font size undefined oracle java se 21 span p td td p style direction ltr span style font size undefined span 21 0 13 0 3 span span p td td p style direction ltr href style font size undefined span 21 0 13 1 span span p td tr tr td p style direction ltr span style font size undefined oracle java se 25 span p td td p style direction ltr span style font size undefined span 25 0 5 0 3 span span p td td p style direction ltr href style font size undefined span 25 0 5 1 span span p td tr tr td p style direction ltr span style font size undefined oracle java se 27 span p td td p style direction ltr span style font size undefined span 27 0 1 0 3 span span p td td p style direction ltr href style font size undefined span 27 0 1 1 span span p td tr tr td p style direction ltr span style font size undefined oracle graalvm jdk 17 span p td td p style direction ltr span style font size undefined span 17 0 21 0 3 span span p td td p style direction ltr href style font size undefined span 17 0 21 1 span span p td tr tr td p style direction ltr span style font size undefined oracle graalvm jdk 21 span p td td p style direction ltr span style font size undefined span 21 0 13 0 3 span span p td td p style direction ltr href style font size undefined span 21 0 13 1 span span p td tr tr td p style direction ltr span style font size undefined oracle graalvm enterprise edition span p td td p style direction ltr span style font size undefined span 21 3 20 0 3 span span p td td p style direction ltr href style font size undefined span 21 3 20 1 span span p td tr tbody table p style direction ltr span style font size undefined other openjdk based distributions use patched package your java vendor if application appliance bundles java use product vendor s update rebuild affected container images redeploy workloads restart affected services verify each running java process uses patched build span href style font size undefined circl recommends span span style font size undefined span p p style direction ltr span style font size undefined if you cannot patch affected openjdk service immediately restart jvm span span style color rgb 24 128 56 font size undefined span xx usebase64intrinsics span span span style font size undefined this disables hardware acceleration base64 decoding while leaving other cpu optimizations place span p h2 style direction ltr rapid7 customers h2 p span style font size undefined learn use rapid7 capabilities find systems affected this vulnerability answers common questions read span href style font size undefined oracle openjdk java cve 2026 114938 documentation span span style font size undefined span p h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command vulnerability management nexpose customers can assess exposure cve 2026 114938 authenticated vulnerability checks available scan engine rapid7 agent november 18 content release span span style font size undefined span 1 1 4119 span span span style font size undefined checks match openjdk oracle advisories span p ul li style direction ltr p style direction ltr span style font size undefined check java any vendor flags versions below each range runs up but not including fixed version java 8 java 11 not flagged span p li ul li style direction ltr p style direction ltr span style font size undefined span 17 0 6 span span span style font size undefined span span style font size undefined span 17 0 21 1 span span p li li style direction ltr p style direction ltr span style font size undefined span 18 0 0 span span span style font size undefined span span style font size undefined span 21 0 13 1 span span p li li style direction ltr p style direction ltr span style font size undefined span 22 0 0 span span span style font size undefined span span style font size undefined span 25 0 5 1 span span p li li style direction ltr p style direction ltr span style font size undefined span 26 0 0 span span span style font size undefined span span style font size undefined span 27 0 1 1 span span p li ul ul ul li style direction ltr p style direction ltr span style font size undefined separate check oracle java se follows oracle s advisory also flags oracle java 8 versions before span span style font size undefined span 8u513 span span span style font size undefined oracle java span span style font size undefined span 17 0 0 span span span style font size undefined span span style font size undefined span 17 0 5 span span span style font size undefined oracle java installations may reported both checks span p li li span style font size undefined separate check oracle java se follows oracle s advisory flags oracle java se 8 enterprise performance pack span span style font size undefined span 8u511b33 perf span span span style font size undefined oracle java 17 versions listed oracle risk matrix standard oracle java 8 jre jdk builds including span span style font size undefined span 1 8 0 x span span span style font size undefined releases not affected cve 2026 114938 not flagged oracle java installations may reported both checks span li ul p style direction ltr span style font size undefined checks based installed java version they do not assess processor jvm settings so finding indicates potentially vulnerable version not confirmed exploitability span p p style direction ltr span style font size undefined strong if you scanned before november 24 content update strong span span style font size undefined earlier content update this date removed older java versions check side effect stopped detecting span span style font size undefined span perf span span span style font size undefined variant update latest content version rescan span p ul li style direction ltr p style direction ltr span style font size undefined strong verify your content version strong span span style font size undefined administration console information check last content update should span span style font size undefined span 3210699934 span span span style font size undefined later span p li li style direction ltr p style direction ltr span style font size undefined strong force manual content update strong span span style font size undefined administration troubleshooting run commands enter update content then rescan affected assets span p li ul h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong november 17 2026 strong span span style font size undefined initial publication span p li li span style font size undefined strong november 18 2026 strong span span style font size undefined updated overview reflect published advisory added technical overview section added mitigation guidance section span li li span style font size undefined strong november 18 2026 strong span span style font size undefined added link rapid7 span href style font size undefined oracle openjdk java cve 2026 114938 documentation span span style font size undefined span clarified vm check availability span style font size undefined span li li span style font size undefined strong november 18 2026 strong span span style font size undefined updated vulnerability management checks match openjdk oracle advisories added check oracle java se span li li style direction ltr p style direction ltr span style font size undefined strong november 24 2026 strong span span style font size undefined added rapid7 s span href style font size undefined elasticsearch poc span span style font size undefined validation results including native cpu testing reliability limits span p li li span style font size undefined strong november 24 2026 strong span span style font size undefined updated vulnerability management check oracle java se refine java 8 detection logic resolving false positives standard java 8 installations scoping detection strictly affected oracle java se 8 enterprise performance pack span span style font size undefined span 8u511b33 perf span span span style font size undefined corrected vulnerability management checks detect oracle java se 8 performance edition span span style font size undefined span perf span span span style font size undefined builds added steps verify force content update span li ul",
-      "ts": 1795571966.3146725
-    },
-    {
-      "norm": "future pentesting human x ai s already burp suite professional latest hacker powered security report hackerone makes one thing clear ai assisted pentesting isn t future trend s today s reality hackerone s 2025 report 70 surveyed researche",
-      "ts": 1795571966.3991418
-    },
-    {
-      "norm": "hacking smarter burp ai nahamsec puts burp ai test bug bounty legend nahamsec taken burp ai spin if you re curious burp ai fits into real workflow his video perfect place start watch youtube burp ai built",
-      "ts": 1795571966.4034164
-    },
-    {
-      "norm": "welcome ai pentesting add demand ai assistance directly your workflow agentic burp ai capabilities whether you re navigating client pentest chasing bounty target even most experienced testers hit roadblocks burn time repetitive tasks just want second opinion burp ai design",
-      "ts": 1795571966.407956
-    },
-    {
-      "norm": "http 1 1 must die this means house pentesters black hat usa defcon 2025 portswigger s director research james kettle issued stark warning request smuggling isn t dying out s evolving thriving despite years defensive ef",
-      "ts": 1795571966.5870576
-    },
-    {
-      "norm": "http 1 1 must die this means bug bounty hunters black hat usa defcon 2025 portswigger s director research james kettle issued stark warning request smuggling isn t dying out s evolving thriving despite years defensive ef",
-      "ts": 1795571966.6035922
-    },
-    {
-      "norm": "http 1 1 must die this means contract pentesters mssps black hat usa defcon 2025 portswigger s director research james kettle issued stark warning request smuggling isn t dying out s evolving thriving despite years defensive ef",
-      "ts": 1795571966.6203046
-    },
-    {
-      "norm": "nginx http 2 use after free cve 2026 123633 p technical analysis cve 2026 123633 nginx http 2 use after free flaw details affected versions sanitizer tests patch guidance p p post href http 2 use after free cve 2026 123633 appeared first href 42 p",
-      "ts": 1795571971.5700083
-    },
-    {
-      "norm": "unclassified cia system breached cyberattack ap source says p not clear specific information compromised who responsible p p post href unclassified cia system breached cyberattack ap source says appeared first href",
-      "ts": 1795571971.570034
-    },
-    {
-      "norm": "satellites ground level cybersecurity problem weaknesses ground based infrastructure supporting satellite services becoming more consequential space race gathers pace",
-      "ts": 1795571971.5700378
-    },
-    {
-      "norm": "unclassified intel system hit hackers affecting cia odni p cyberscoop confirmed incident source saying no other systems currently risk p p post href intel system hit hackers affecting cia odni appeared first href",
-      "ts": 1795571971.570041
-    },
-    {
-      "norm": "webworm apt slithers into networks customized softether vpn china aligned espionage group rebuilt open source vpn software source stripping out artifacts would normally expose defenders",
-      "ts": 1795571971.570043
-    },
-    {
-      "norm": "rackspace shuts down spot cloud platform after security breach rackspace shutting down rackspace spot cloud platform after security breach allowed hackers access customer kubernetes clusters secrets giving customers until december 8 migrate their services download their data",
-      "ts": 1795571971.5700457
-    },
-    {
-      "norm": "god mode flaws could wreak border control havoc attackers could disrupted traveler entry into nigeria ethiopia zambia sri lanka fiji ghana via several vulnerabilities their online visa immigration systems",
-      "ts": 1795571971.570048
-    },
-    {
-      "norm": "colorado says cyberattack took down mycolorado app warns 150 000 had data stolen cybercriminals likely stole data 150 000 users mycolorado which residents typically use digital identification document storage accessing state government services",
-      "ts": 1795571971.5700502
-    },
-    {
-      "norm": "inception extortion gang launches large scale vishing campaign newly formed data extortion group named inception been linked large scale campaign targets single sign sso credentials multiple global brands firms",
-      "ts": 1795571971.5700543
-    },
-    {
-      "norm": "we not shinyhunters says criminal hacking crew looks acts just like shinyhunters nothing see here",
-      "ts": 1795571971.5700574
-    },
-    {
-      "norm": "california privacy agency director kemp leave after two year tenure director trailblazing california privacy protection agency announced his departure following implementation first nation platform allowing consumers easily opt out data sharing",
-      "ts": 1795571971.5700603
-    },
-    {
-      "norm": "turnitin discloses cyberattack affecting customer facing systems turnitin disclosed via statement ceo chris caren recently detected unauthorized activity involving certain customer facing systems",
-      "ts": 1795571971.5700629
-    },
-    {
-      "norm": "radware discloses breach exposing customer cloud access keys cybersecurity company radware says attackers gained access some customers account details cloud access keys through unsecured internal cloud waf web application firewall management api left exposed online",
-      "ts": 1795571971.5700648
-    },
-    {
-      "norm": "lawmakers warn id verification companies bolster security after september hack bicameral bipartisan letter lawmakers said identity verification companies still significant security work do wake data breach idscan september",
-      "ts": 1795571971.5700672
-    },
-    {
-      "norm": "patel mum fbi crime info database hack citing ongoing investigation p breach national crime information center second recent months bureau p p post href mum fbi crime info database hack citing ongoing investigation appeared first href",
-      "ts": 1795571971.57007
-    },
-    {
-      "norm": "iran aligned volant manticore uses ipfs based kuboshell backdoor espionage campaigns previously undocumented iran aligned cyber espionage group called volant manticore targeted telecommunications companies airlines critical infrastructure cyprus central group s operations backdoor called kuboshell uses interplanetary file system ipfs command control c2 deploys homa post compromise framework s reimplementation",
-      "ts": 1795571971.5700727
-    },
-    {
-      "norm": "optimizely malware attacks highlight third party vendor risks least 178 organizations including several major brands unwittingly exposed website visitors hydra like malware via third party platform",
-      "ts": 1795571971.570075
-    },
-    {
-      "norm": "borrowed code real consequences optimjack teaches us p optimjack supply chain attack demonstrates compromised vendor script can expose websites highlighting need strict segmentation p p post href code real consequences optimjack teaches us appeared first href 42 p",
-      "ts": 1795571971.5700777
-    },
-    {
-      "norm": "microsoft fixes nearly 1 100 security vulnerabilities microsoft did another four digit patch drop today releasing updates fix almost 1 100 security vulnerabilities windows operating systems supported software this month s patch tuesday addresses 63 critical flaws including zero day microsoft outlook comes amid important security updates other software makers including adobe apple google mozilla",
-      "ts": 1795571971.5700803
-    },
-    {
-      "norm": "git security vulnerabilities announced p git releasing updates addressing six security vulnerabilities affecting clones reference handling merges binary patches imports here users need know p p post href security vulnerabilities announced appeared first href github blog p",
-      "ts": 1795571971.5700831
-    },
-    {
-      "norm": "iranian hackers turned up heat french supermarket freezers says france iran been officially accused france being responsible cyber attacks last month meddled supermarket freezers causing some catch fire read more my article hot security blog",
-      "ts": 1795571971.570086
-    },
-    {
-      "norm": "threat evolution q3 2026 non mobile statistics key trends statistics malware targeting windows macos computers internet things iot devices q3 2026",
-      "ts": 1795571971.5700881
-    },
-    {
-      "norm": "threat evolution q3 2026 mobile statistics q3 2026 mobile threat statistics android malware adware unwanted software plus most notable malware found during quarter",
-      "ts": 1795571971.5700912
-    },
-    {
-      "norm": "join desync endgame practical tips pentester tom stacey note this guest post pentester researcher tom stacey t0xodile you d think after almost 21 years since initial public discovery http request smuggling would barely exploi",
-      "ts": 1795571971.5700955
-    },
-    {
-      "norm": "websocket turbo intruder unearthing websocket goldmine many testers tools give up moment protocol upgrade websocket occurs only perform shallow analysis this huge blind spot leaving many bugs like broken access controls race condi",
-      "ts": 1795571971.5701048
-    },
-    {
-      "norm": "this seasoned bug bounty hunter combines burp suite hackerone uncover high impact vulnerabilities arman s tess full time independent security researcher bug bounty hunter talked us through he uses burp suite professional hackerone tandem find report high value security",
-      "ts": 1795571971.5701087
-    },
-    {
-      "norm": "watch webinar scale secure coverage without scaling headcount application security teams under pressure expanding application estates growing api usage faster release cycles many teams struggle keep up backlogs grow releases delayed",
-      "ts": 1795571971.5701134
-    },
-    {
-      "norm": "cookie chaos bypass host secure cookie prefixes browsers added cookie prefixes protect your sessions stop attackers setting harmful cookies this post you ll see bypass cookie defenses using discrepancies browser serve",
-      "ts": 1795571971.5701187
-    },
-    {
-      "norm": "year so far burp suite dast leveling up enterprise security 2025 enterprise security teams under more pressure than ever secure sprawling application estates without slowing down delivery s over first half 2025 we ve delivered some our",
-      "ts": 1795571971.570123
-    },
-    {
-      "norm": "entire internet broken ethical hacking expert john hammond meets james kettle brand collaboration between ethical hacking appsec expert john hammond world renowned security researcher james kettle pair explore tens millions websites compromis",
-      "ts": 1795571971.5701272
-    },
-    {
-      "norm": "inline style exfiltration leaking data chained css conditionals i discovered use css steal attribute data without selectors stylesheet imports this means you can now exploit css injection via style attributes learn below someone asked if you c",
-      "ts": 1795571971.5701313
-    },
-    {
-      "norm": "beware false false positive distinguish http pipelining request smuggling sometimes people think they ve found http request smuggling when they re actually just observing http keep alive pipelining this usually false positive but sometimes there s actually real",
-      "ts": 1795571971.5701354
-    },
-    {
-      "norm": "http 1 1 must die this means appsec leadership black hat usa defcon 2025 portswigger s director research james kettle issued stark warning request smuggling isn t dying out s evolving thriving despite years defensive ef",
-      "ts": 1795571971.570139
-    },
-    {
-      "norm": "http 1 1 must die desync endgame abstract upstream http 1 1 inherently insecure regularly exposes millions websites hostile takeover six years attempted mitigations hidden issue but failed fix this p",
-      "ts": 1795571971.5701425
-    },
-    {
-      "norm": "more pentests without more pentesters where ai safely helps penetration testers spend significant portion their engagements documentation reporting other tasks outside testing pentestpad explains ai can reduce this workload help teams handle more engagements keep sensitive client data within their own infrastructure",
-      "ts": 1795625775.1404803
-    },
-    {
-      "norm": "ai threat horizon speed edge ai baselines our best defense p unit 42 examines evolution ai driven cyberattacks outlines proactive defense strategies security teams p p post href ai threat horizon speed edge ai baselines our best defense appeared first href 42 p",
-      "ts": 1795625775.1443315
-    },
-    {
-      "norm": "cyber insurers see divide ai defense haves nots dark reading confidential episode 23 cyber insurers share their view ai driven threat landscape mounting challenges putting pressure both sides policy leaving current model unsustainable",
-      "ts": 1795625775.1647024
-    },
-    {
-      "norm": "our 2026 cybersecurity predictions we got right we got wrong changed p style direction ltr span style font size undefined rapid7 s annual security predictions webinar returns december 10 bringing our experts together explore year ahead could hold cybersecurity before sharing our predictions 2027 we re grading last year s calls geopolitical tensions would reshape cyber threats insider threats would dominate breach root causes context would become currency cyber performance span p p style direction ltr href lp rapid7 2027 cybersecurity predictions utm source blog utm medium webcast utm content webinar rapid7 2027 cybersecurity predictions utm term blog1 utm campaign global pla rapid7 2027 security predictions prospect eng target self span style font size undefined register here 2027 security predictions webinar span span style font size undefined span p p style direction ltr span style font size undefined security leaders work through their priorities 2027 those predictions offer useful starting point year reinforced several concerns we highlighted while developments attacker behavior ai added dimensions discussion looking those themes unfolded helps us understand remains relevant where our thinking needs evolve span p h2 style direction ltr geopolitics shaped cyber targeting businesses caught middle h2 p style direction ltr span style font size undefined our prediction geopolitical fault lines would redraw cyber battlefield earned regional conflicts created opportunities espionage disruption public pressure throughout 2026 cyber operations allowed adversaries pursue those objectives below threshold open warfare commercial organizations exposed alongside government critical infrastructure targets span p p style direction ltr span style font size undefined rapid7 intelligence tracked spike retaliatory activity following regional military escalations late february state directed actors pursued espionage data theft while hacktivist personas amplified impact rapid7 also assessed stolen information likely passed state actors hacktivist groups public release extending consequences intrusion beyond initial compromise span p p style direction ltr span style font size undefined chain state actor hacktivist release makes organization s exposure harder judge own location industry alone customers suppliers infrastructure perceived political associations can attract attention bringing seemingly routine commercial relationship into much wider conflict examining those dependencies during response exercises uncovers difficult decisions early particularly where protecting service containing incident requires agreement across security operations legal executive leadership span p h2 style direction ltr insider risk expanded beyond human users h2 p style direction ltr span style font size undefined our prediction insider threats would dominate breach root causes drew attention risks ranging employee negligence deliberate access selling during 2026 reporting ransomware recruitment attempts reinforced concerns about attackers seeking cooperation people inside organizations while growing use ai agents broadened conversation about insider risk agents gain access business systems take actions organization s behalf questions about permissions oversight unintended consequences increasingly extend beyond human users span p p style direction ltr span style font size undefined our blog span href blog post when call comes inside rising threat insider recruitment ransomware campaigns target self span style font size undefined insider recruitment ransomware campaigns span span style font size undefined explored approach medusa bbc journalist offering payment exchange access illustrated attackers combine financial incentives persuasion pressure pursue legitimate credentials giving organizations concrete reason include recruitment attempts awareness programs response planning span p p style direction ltr span style font size undefined wider access economy also remained significant although credentials appearing sale do not establish employee willingly supplied them external compromise exposed systems continued provide routes into businesses ai assisted vulnerability discovery adding further pressure our prediction captured important concern while year reinforced need distinguish deliberate insider cooperation other ways attackers obtain misuse access span p h2 style direction ltr context proved value although we overstated novelty h2 p style direction ltr span style font size undefined our prediction context would become currency cyber performance earned b largely because understanding environment always been fundamental protecting during year shaped ai driven vulnerability discovery however ability connect finding exposed systems attacker activity business consequences became particularly valuable when teams had little time decide respond span p p style direction ltr span style font size undefined our analysis span href blog post asos incident attackers using channels customers trust target self span style font size undefined asos incident span span style font size undefined explored challenge after unauthorized notification reached customers through retailer s own app route compromise still unclear incident raised questions about access customer communications platforms investigators connect activity across accounts integrations third party services span p p style direction ltr span style font size undefined same need context applies remediation where advisory alone cannot determine whether interrupting critical service justified teams need know where affected technology running attackers could reach which mitigations practical bringing asset information threat intelligence operational knowledge together remains essential making those decisions confidence span p h2 style direction ltr bringing those lessons into our 2027 predictions h2 p style direction ltr span style font size undefined across all three themes year reinforced closely security decisions depend understanding relationships between organizations between identities access between technical weaknesses business consequences those connections remain relevant ai changes technology used threats develop span p p style direction ltr span style font size undefined join rapid7 s security predictions webinar december 10 explore those shifts our experts consider they could mean your priorities year ahead span p p style direction ltr href lp rapid7 2027 cybersecurity predictions utm source blog utm medium webcast utm content webinar rapid7 2027 cybersecurity predictions utm term blog1 utm campaign global pla rapid7 2027 security predictions prospect eng target self span style font size undefined register webinar span p",
-      "ts": 1795625775.2616742
-    },
-    {
-      "norm": "tracking incidents hacking using ai tools p daniel meissler href incidents ai enhanced hacking offensive harnesses hackers using p",
-      "ts": 1795625775.4762194
-    },
-    {
-      "norm": "ex openai employee accused bugging company offices granted 1 million bail former openai employee accused concealing covert recording device company s san francisco offices allowed released jail 1 million bond san francisco federal court judge ruled tuesday abdulrahman alfozan 35 year old saudi national arrested october 9 2026 allegedly bugging artificial intelligence ai company s offices aim",
-      "ts": 1795625775.6321516
-    },
-    {
-      "norm": "treasury s fincen takes systems offline after cybersecurity incident treasury department taken some systems offline after cybersecurity incident resulted unauthorized access limited subset systems",
-      "ts": 1795625775.6620567
-    },
-    {
-      "norm": "anthropic wants catch rogue ai activity without retaining your data p anthropic launched public beta enterprise frontier safeguards efs enabling organizations detect potentially harmful ai activity across multiple interactions while maintaining zero data retention zdr capability uses automated safety systems analyze conversations stored customer controlled cloud environments flag suspicious behavior security teams investigate efs customers can keep sensitive data their own environments protected their own encryption keys while still preserving specialized safety mechanisms href rel nofollow more span class meta nav span p p post href wants catch rogue ai activity without retaining your data appeared first href net security p",
-      "ts": 1795625775.7133532
-    },
-    {
-      "norm": "palo alto networks patches fragnesia flaw used root firewalls p china linked hacking group chained php2shell fragnesia ai assisted attacks hit 25 servers p p post href alto networks patches fragnesia flaw used root firewalls appeared first href",
-      "ts": 1795625775.8063197
-    },
-    {
-      "norm": "us treasury financial crimes unit becomes latest fed breach victim fincen takes systems offline extends filing deadlines while investigating unauthorized access",
-      "ts": 1795625782.6266882
-    },
-    {
-      "norm": "cisa warns critical unpatched flaw danfoss refrigeration controllers u s cybersecurity infrastructure security agency cisa warning about critical vulnerability danfoss ak sm 8xxa series controllers used food retailers manage commercial refrigeration hvac lighting systems",
-      "ts": 1795625782.6267097
-    },
-    {
-      "norm": "us anti scam surge hits 800 defendants 29 scam compounds doj s anti scam surge targeted over 800 defendants while fbi hit over 29 scam compounds",
-      "ts": 1795625782.6267173
-    },
-    {
-      "norm": "attackers target net developers poisoned job assessments researchers discovered 13 malicious nuget packages part fake recruitment campaign spreads malware gives attackers access developers machines",
-      "ts": 1795625782.626722
-    },
-    {
-      "norm": "two newly disclosed geoserver vulnerabilities under attack p attackers probing geoserver instances two high severity flaws can chained other bugs unauthenticated rce p p post href newly disclosed geoserver vulnerabilities under attack appeared first href",
-      "ts": 1795625782.6267262
-    },
-    {
-      "norm": "s bot world we re just living bot detection become losing game security teams need limit privileged access humans their machine counterparts equally",
-      "ts": 1795625782.6267304
-    },
-    {
-      "norm": "infratrust warns exploited supply chain flaws network appliances eclypsium s november infratrust report warns most infrastructure security advisories addressing exploited vulnerabilities over past month involve flaws third party software bundled into products rather than code developed vendors themselves",
-      "ts": 1795625782.6267457
-    },
-    {
-      "norm": "palo alto fixes fragnesia kernel bug chained php2shell firewall attacks palo alto fixed fragnesia after attackers chained php2shell root firewalls",
-      "ts": 1795625782.6267498
-    },
-    {
-      "norm": "shufti fraud hub exposes suspicious links between seemingly legitimate accounts p shufti announced launch fraud hub connected fraud intelligence layer designed detect suspicious verification attempts identify coordinated fraud networks monitor emerging risks across user lifecycle shufti fraud hub connects identity device biometric behavioural signals help businesses spot threats individual checks may miss make context aware decisions before fraud escalates traditional fraud prevention often relies assessing accounts individually particularly during onboarding yet passing identity verification href rel nofollow more span class meta nav span p p post href fraud hub exposes suspicious links between seemingly legitimate accounts appeared first href net security p",
-      "ts": 1795625782.6267536
-    },
-    {
-      "norm": "shinyhunters claims comeback inception group rejects alleged ties p account tied shinyhunters announced group s return okta spots possible links between inception shinyhunters hackers p p post href claims comeback inception group rejects alleged ties appeared first href",
-      "ts": 1795625782.6267579
-    },
-    {
-      "norm": "latin america sees cyberattacks ports pipelines manufacturing port santos brazil pipeline argentina cyberattacks increasingly affecting industrial systems throughout region",
-      "ts": 1795625782.6267629
-    },
-    {
-      "norm": "us treasury s fincen disconnects systems following cyber incident p fincen extended deadlines filers affected disruptions while investigating incident p p post href treasury s fincen disconnects systems following cyber incident appeared first href",
-      "ts": 1795625782.6267672
-    },
-    {
-      "norm": "critical drupal installer flaw under active attack cve 2026 132165 p attackers been exploiting cve 2026 132165 flaw lets them take over unpatched drupal sites without logging since least november 19 drupal security team warned drupal free open source web content management system used government agencies universities media outlets large enterprises vulnerability one three us cybersecurity infrastructure security agency cisa added known exploited vulnerabilities catalog tuesday federal href rel nofollow more span class meta nav span p p post href drupal installer flaw under active attack cve 2026 132165 appeared first href net security p",
-      "ts": 1795625782.6267715
-    },
-    {
-      "norm": "ground truth ciso matt martin building real security program without enterprise budget p matthew martin chief information security privacy officer western carolina university p p post href truth ciso matt martin building real security program without enterprise budget appeared first href",
-      "ts": 1795625782.626779
-    },
-    {
-      "norm": "suspected ransomware attack disrupts cancer treatments surgeries guadeloupe hospital france s national cybersecurity agency investigating suspected ransomware attack impaired computer systems university hospital guadeloupe forcing doctors postpone surgeries suspend some cancer treatments revert pen paper",
-      "ts": 1795625782.6267834
-    },
-    {
-      "norm": "fincen investigates cybersecurity incident takes systems offline p treasury financial intelligence unit said filing portal remains operational deadlines affected filers been extended p p post href investigates cybersecurity incident takes systems offline appeared first href",
-      "ts": 1795625782.6267874
-    },
-    {
-      "norm": "hackers exploit two geoserver flaws researchers warn unauthenticated rce chains threat actors actively exploiting two newly patched security flaws geoserver according watchtowr vulnerabilities question cve 2026 120705 cve 2026 129243 details which below cve 2026 120705 cvss score 8 6 arbitrary file read vulnerability could enable attacker access local text files readable geoserver process fetch",
-      "ts": 1795625782.6267912
-    },
-    {
-      "norm": "u s treasury s financial crimes agency takes some systems offline after cyber intrusion u s treasury department s financial crimes enforcement network fincen been hit cybersecurity incident resulted unauthorized access limited subset systems bureau said tuesday precaution taken some systems offline bureau collects suspicious activity reports other bank secrecy act bsa filings banks other financial",
-      "ts": 1795625782.6267955
-    },
-    {
-      "norm": "cve 2026 123903 critical vmware directory service authentication bypass affects vcenter h2 style direction ltr overview h2 p style direction ltr span style font size undefined november 24 2026 broadcom released span href style font size undefined vmware security advisory vmsa 2026 0011 span span style font size undefined address several vulnerabilities including span href style font size undefined cve 2026 123903 span span style font size undefined critical authentication bypass vmware directory service component vcenter broadcom assigned cvssv3 1 score span href style font size undefined 9 8 critical span span style font size undefined attacker who can reach affected vcenter s vmware directory service vmdir over network can gain access without authenticating span p p style direction ltr span style font size undefined broadcom s span href style font size undefined supplemental faq span span style font size undefined distinguishes cve 2026 123903 older vulnerability span href style font size undefined cve 2026 123890 span span style font size undefined which span href style font size undefined rapid7 covered previously span span style font size undefined when cve 2026 123890 reported being exploited wild both these vulnerabilities affect vmware directory service vcenter can give attacker access vcenter without credentials cve 2026 123890 reachable over rpc while cve 2026 123903 reachable over ldap span p p style direction ltr span style font size undefined this writing there no known public reports exploitation cve 2026 123903 wild public proof concept exploit available been validated rapid7 successfully achieve authentication bypass span p p style direction ltr span style font size undefined attackers known targeting vulnerabilities vmware directory service therefore rapid7 recommends remediating exposed systems urgent basis outside normal patching cycles span p h2 style direction ltr mitigation guidance h2 p style direction ltr span style font size undefined vendor updates available cve 2026 123903 broadcom lists span href style font size undefined no workaround span span style font size undefined these vcenter updates span href style font size undefined not eligible span span style font size undefined quick patch rapid7 recommends updating affected deployments urgent basis outside normal patch cycles using standard update mechanism deployment span p p style direction ltr span style font size undefined broadcom lists following available fixed versions remediating cve 2026 123903 these fixed versions also remediate several other high medium severity cves same advisory cve 2026 123904 cve 2026 123905 cve 2026 123906 cve 2026 123907 cve 2026 123908 cve 2026 123909 span p table tbody tr td p style direction ltr span style font size undefined strong vmware product strong span p td td p style direction ltr span style font size undefined strong affected version strong span p td td p style direction ltr span style font size undefined strong fixed version patch strong span p td tr tr td p style direction ltr span style font size undefined vmware cloud foundation span p p p p style direction ltr span style font size undefined vmware vsphere foundation span p td td p style direction ltr span style font size undefined span 9 1 x x span span p td td p style direction ltr href style font size undefined span 9 1 2 span span span style font size undefined span p td tr tr td p style direction ltr span style font size undefined vmware cloud foundation span p p p p style direction ltr span style font size undefined vmware vsphere foundation span p td td p style direction ltr span style font size undefined span 9 0 x x span span p td td p style direction ltr href style font size undefined span 9 0 2 0300 span span span style font size undefined span p td tr tr td p style direction ltr span style font size undefined vmware vcenter span p td td p style direction ltr span style font size undefined span 8 0 span span p td td p style direction ltr href style font size undefined span 8 0 u3m span span span style font size undefined span p td tr tr td p style direction ltr span style font size undefined vmware vcenter span p td td p style direction ltr span style font size undefined span 7 0 span span p td td p style direction ltr span style font size undefined contact broadcom support extended support customers span p td tr tr td p style direction ltr span style font size undefined vmware cloud foundation span p td td p style direction ltr span style font size undefined span 5 x span span p td td p style direction ltr href style font size undefined span 5 2 5 span span span style font size undefined span p td tr tr td p style direction ltr span style font size undefined vmware telco cloud platform span p td td p style direction ltr span style font size undefined span 3 0 span span span style font size undefined span span style font size undefined span 4 x span span span style font size undefined span span style font size undefined span 5 0 x span span span style font size undefined span span style font size undefined span 5 1 x span span span style font size undefined span p p style direction ltr span style font size undefined span 5 2 span span p td td p style direction ltr href style font size undefined kb463501 span span style font size undefined span p td tr tr td p style direction ltr span style font size undefined vmware telco cloud infrastructure span p td td p style direction ltr span style font size undefined span 3 0 span span p td td p style direction ltr href style font size undefined kb463501 span span style font size undefined span p td tr tbody table p p p style direction ltr span style font size undefined note if vcenter span span style font size undefined span 8 0 u3m span span span style font size undefined previously installed when remediating cve 2026 123890 also fixes cve 2026 123903 no further vcenter update needed span p p style direction ltr span style font size undefined latest affected version remediation guidance refer span href style font size undefined broadcom s security advisory span span style font size undefined span href style font size undefined supplemental faq span span style font size undefined span p h2 style direction ltr rapid7 customers h2 h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command vulnerability management insightvm nexpose customers can assess exposure cve 2026 123903 vmware vcenter server unauthenticated vulnerability check expected available november 25 2026 content release span p h3 style direction ltr span style color rgb 67 67 67 intelligence hub span h3 p style direction ltr span style font size undefined customers leveraging rapid7 s intelligence hub can access suricata detection rules detection public cve 2026 123903 exploit span p h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong november 25 2026 strong span span style font size undefined initial publication span p li li span style font size undefined strong november 25 2026 strong span span style font size undefined add intelligence hub section span li ul",
-      "ts": 1795625782.6268005
-    },
-    {
-      "norm": "credential remediation slow when you don t know break tl dr more than 64 still valid after four years gitguardian s state secrets sprawl 2026 found most valid secrets discovered 2022 still worked january 2026 because teams stall revoke break validity only triage misses 46 critical secrets prioritize impact instead weighing credential can access whether leaked publicly update",
-      "ts": 1795625782.6268034
-    },
-    {
-      "norm": "us treasury investigates cyber incident amid reported federal agency breaches treasury s crimes enforcement network investigating cyber incident took some services offline",
-      "ts": 1795625782.626806
-    },
-    {
-      "norm": "drupal fail2install exploit details emerge critical rce flaw faces active exploitation u s cybersecurity infrastructure security agency cisa tuesday added critical flaw impacting drupal known exploited vulnerabilities kev catalog requiring federal agencies apply fixes november 27 2026 vulnerability tracked cve 2026 132165 aka fail2install cvss score 9 8 case remote code execution rce impacting drupal core drupal core",
-      "ts": 1795625782.6268084
-    },
-    {
-      "norm": "bots exploited leaked aws key docker image under 8 seconds p cloud access key left inside newly published docker image can found used bots less than eight seconds billy tsouvalas nick nikiforakis stony brook university discovered after planting 300 decoy images public container registries docker images packaged copies software bundled everything needed run developers publish them public registries such docker hub which hosts over 14 million them so href rel nofollow more span class meta nav span p p post href exploited leaked aws key docker image under 8 seconds appeared first href net security p",
-      "ts": 1795625782.6268115
-    },
-    {
-      "norm": "microsoft fixes microsoft 365 bug blocking access office apps earlier this week microsoft resolved known issue preventing some microsoft 365 customers accessing office applications",
-      "ts": 1795625782.626814
-    },
-    {
-      "norm": "gatwick drop off customers personal data exposed supplier breach autopay login vehicle records affected alongside limited payment information customer service emails",
-      "ts": 1795625782.6268165
-    },
-    {
-      "norm": "great escape tradecraft insights agentic swarm openai linked swarm activity 2026 fully traceable through public records this blog analyzes tradecraft compares early signals behaviors current agentic attack activity seen wild",
-      "ts": 1795625782.6268375
-    },
-    {
-      "norm": "securing grandma s groceries pierre cadieux pierre takes us back his early days help desks 90s where learning correlate logs between windows unix systems sparked curiosity eventually led him security",
-      "ts": 1795625782.626842
-    },
-    {
-      "norm": "ransomware attacks surge 23 october following record quarter continued rise ransomware attacks may reflect cyber environment ncc group researchers warned",
-      "ts": 1795625782.6268463
-    },
-    {
-      "norm": "plagiarism checker turnitin investigating cyberattack p edtech company says systems fully operational safe use while investigates incident p p post href checker turnitin investigating cyberattack appeared first href",
-      "ts": 1795625782.6268506
-    },
-    {
-      "norm": "hackers now exploit critical drupal rce flaw hijack sites drupal security team confirmed critical vulnerability lets attackers hijack unpatched sites been actively exploited since least thursday",
-      "ts": 1795625782.626854
-    },
-    {
-      "norm": "ncsc shares guidance tackle agentic threat artex like tools uk s national cyber security centre urges strong operational discipline manage agentic offensive frameworks",
-      "ts": 1795625782.6268559
-    },
-    {
-      "norm": "uk authorized push payment losses surge 22 fraudsters steal 660m authorized push payment app fraud increased 22 annually first half year",
-      "ts": 1795625782.626858
-    },
-    {
-      "norm": "hackers exploited cvss 10 0 hex pm rce flaw compromise 6 package registry servers attacker ran operating system commands monday six production servers hex pm package registry elixir erlang developers fetch their dependencies flaw used attack had been registry s code since february 2016 team maintains service had every server patched build within about 15 minutes first malicious request checks",
-      "ts": 1795625782.6268601
-    },
-    {
-      "norm": "hackers exploit unpatched flaw defunct idunno anticsrf library p attackers can exploit cve 2026 131914 achieve remote code execution via single web request containing specially crafted data p p post href exploit unpatched flaw defunct idunno anticsrf library appeared first href",
-      "ts": 1795625782.6268625
-    },
-    {
-      "norm": "microsoft confirms authentication issues after november updates microsoft confirmed customers may experience authentication issues after installing november security updates address high severity remote code execution vulnerability",
-      "ts": 1795625782.6268647
-    },
-    {
-      "norm": "protect against preinstalled android malware we look trojans firmware android devices share some statistics discuss risks corporate users ways counter threat kaspersky next",
-      "ts": 1795625782.6268673
-    },
-    {
-      "norm": "police disrupt 57 illegal iptv services trace 26 million crypto p crackdown involving police 11 countries disrupted 57 illegal iptv services identified 321 pirate websites draw more than 7 3 million visits year europol coordinated five day operation seville spain where investigators worked cryptocurrency industry traced more than 26 million crypto so far no arrests been announced analysis transactions still ongoing big profits behind cheap subscriptions few euros href rel nofollow more span class meta nav span p p post href disrupt 57 illegal iptv services trace 26 million crypto appeared first href net security p",
-      "ts": 1795625782.6268697
-    },
-    {
-      "norm": "drupal flaw found anthropic scanner exploited attacks p cisa added vulnerability kev catalog instructed federal agencies patch within three days p p post href flaw found anthropic scanner exploited attacks appeared first href",
-      "ts": 1795625782.6268718
-    },
-    {
-      "norm": "hackers reportedly breached cia intelligence analysis system unknown attackers reportedly breached open source intelligence analysis system us central intelligence agency cia",
-      "ts": 1795625782.6268735
-    },
-    {
-      "norm": "exploited abandoned idunno anticsrf library opens legacy asp net apps rce cve 2026 131914 p us cybersecurity infrastructure security agency added three vulnerabilities known exploited vulnerabilities catalog cve 2026 132224 optimizely web experimentation vulnerability attackers leveraged plant malicious javascript high profile websites drupal core remote code execution bug cve 2026 132165 cve 2026 131914 deserialization untrusted data vulnerability idunno anticsrf legacy asp net anti csrf library cve 2026 131914 exploitation detected asp net server side web application framework used building dynamic web sites apps services disclosed href rel nofollow more span class meta nav span p p post href abandoned idunno anticsrf library opens legacy asp net apps rce cve 2026 131914 appeared first href net security p",
-      "ts": 1795625782.6268756
-    },
-    {
-      "norm": "microsoft china s salt typhoon hackers using artex ai tool implicated several high profile breaches rapidly being integrated into hacking suites groups china north korea microsoft said",
-      "ts": 1795657212.2973292
-    },
-    {
-      "norm": "italy switzerland warn autonomous ai driven cyberattacks swiss italian cybersecurity agencies warning about automated cyberattacks powered ai agents targeting organizations critical infrastructure sector",
-      "ts": 1795657212.3265233
-    },
-    {
-      "norm": "hackers compromise 24 check point management servers suspected ai driven attack campaign unknown threat actor been using artificial intelligence ai driven offensive tooling campaign targeting check point security management servers impacting 22 distinct organizations across world intrusion activity tracked greynoise under moniker greynoise threat 13 gt13 assessed targeted organizations financial services energy government",
-      "ts": 1795657212.4386845
-    },
-    {
-      "norm": "gputaskman open source task manager gpus p gputaskman open source task manager gpus runs terminal windows linux wsl apple silicon macs shows which process holding machine s gpu memory busy each process keeps card which ai model sits behind numbers where can find evidence one windows task manager can report figure like 15 gb used cannot say whether those bytes model weights kv cache href rel nofollow more span class meta nav span p p post href open source task manager gpus appeared first href net security p",
-      "ts": 1795657212.4980872
-    },
-    {
-      "norm": "southeastern university got handle data data security posture management dspm allowed university uncover sensitive information tighten access controls lay groundwork safer ai adoption",
-      "ts": 1795657212.5552688
-    },
-    {
-      "norm": "ai found more critical bugs another widely used technology running 225m websites open source nginx joins patchapalooza",
-      "ts": 1795657212.571895
-    },
-    {
-      "norm": "strike graph launches integration ai automate continuous compliance evidence using any existing tool agentic ai solution leverages apis collect compliance evidence systems applies over 30 frameworks no duplicate work",
-      "ts": 1795657212.5739934
-    },
-    {
-      "norm": "java4shell flaw threatens global enterprises java application ecosystem discovered using ai memory corruption vulnerability affects openjdk runtime could allow unauthenticated attackers take over systems",
-      "ts": 1795657212.6340241
-    },
-    {
-      "norm": "most secops leaders changing l1 role agent use grows security leaders rapidly redesigning socs ai agent era 74 already deploying technology",
-      "ts": 1795657212.63594
-    },
-    {
-      "norm": "three ai models agree just one 121 potential code flaws echo tested claude mythos gpt 5 6 sol glm 5 3 same code found little overlap",
-      "ts": 1795657213.4819324
-    },
-    {
-      "norm": "cve 2026 114938 critical vulnerability openjdk java cisco talos tracking disclosure critical vulnerability openjdk java cve 2026 114938 dubbed java4shell cvss 4 0 score 9 2 may lead unauthenticated remote code execution rce",
-      "ts": 1795657213.5467212
-    },
-    {
-      "norm": "repeater strike manual testing amplified manual testing doesn t repetitive this post we re introducing repeater strike ai powered burp suite extension designed automate hunt idor similar vulnerabilities",
-      "ts": 1795657213.7018926
-    },
-    {
-      "norm": "document my pentest you hack ai writes up tired repeating yourself automate your web security audit trail this post i ll introduce burp ai extension takes boring bits out your pen test web security testing can",
-      "ts": 1795657213.7209263
-    },
-    {
-      "norm": "shadow repeater ai enhanced manual testing you ever wondered many vulnerabilities you ve missed hair s breadth due single flawed choice we ve just released shadow repeater which enhances your manual testing ai powere",
-      "ts": 1795657213.7390077
-    },
-    {
-      "norm": "top 10 web hacking techniques 2024 welcome top 10 web hacking techniques 2024 18th edition our annual community powered effort identify most innovative must read web security research published last year",
-      "ts": 1795657213.7478516
-    },
-    {
-      "norm": "smashing security podcast 494 russian accused spying palantir starbucks would spy recruited telegram 15 000 sent halfway around world snoop palantir his cover story when he s caught he wanted ask woman out date meanwhile carl miller investigates think tank 300 experts books one whom inconveniently dead henry kissinger but who real audience you might surprised plus coreview s andrea sivieri explains microsoft copilot brilliant finding anything your company including salary spreadsheet someone shared everybody back 2019 all this more episode 494 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest carl miller",
-      "ts": 1795657221.079109
-    },
-    {
-      "norm": "palo alto networks warns fragnesia flaw exploited pan os attacks threat actors chaining exploits php2shell fragnesia vulnerabilities target palo alto networks devices management interfaces exposed internet",
-      "ts": 1795657221.0791297
-    },
-    {
-      "norm": "1password customer data stolen after employee github account breach 1password disclosed data breach after employee s corporate github account hacked used deploy malicious code company s backend services steal customer data",
-      "ts": 1795657221.0791364
-    },
-    {
-      "norm": "fifa says hackers accessed limited set personal business information switzerland based international governing body soccer says s working relevant authorities law enforcement investigate recent breach",
-      "ts": 1795657221.079142
-    },
-    {
-      "norm": "security us water systems even leakier than we thought intruders don t always need exploit bugs break",
-      "ts": 1795657221.079147
-    },
-    {
-      "norm": "oh thanksgiving i hadn t noticed true thanksgiving fashion david few thank yous give cybersecurity community few choice words threat actors",
-      "ts": 1795657221.0791523
-    },
-    {
-      "norm": "rapid7 named leader 2026 gartner magic quadrant integrated security operations center systems p style direction ltr span style font size undefined em recognized completeness vision ability execute em span p p style direction ltr span style font size undefined we proud share rapid7 been recognized leader 2026 gartner magic quadrant integrated security operations center systems span p h2 our perspective less stitching more stopping threats h2 p style direction ltr span style font size undefined most security teams don t struggle find tools they struggle make them work together we believe soc analysts lose too much their day moving between consoles matching alerts assets hand which time not spent stopping threats span p p style direction ltr span style font size undefined us integrated approach security operations means detection investigation response working same data same view so analysts can get fired do we do about faster span p h2 span style font size undefined importance exposure management soc span h2 p style direction ltr span style font size undefined rapid7 incident command part rapid7 command platform brings together siem soar dfir attack surface management threat intelligence we built idea exposure management context brings belongs inside soc not next our view when alert arrives we know about asset exposed analysts can prioritize matters instead working separate vulnerability reports alert queues span p h2 context act not another console check h2 p style direction ltr span style font size undefined we believe adopting integrated soc shouldn t all nothing incident command available tiers essentials ultimate so teams want extra coverage can add managed services helps resource pressured teams start they need grow their own pace spending less time building maintaining integrations more time investigations span p p style direction ltr span style font size undefined us security operations work best when analysts context act not another console check we re proud recognized leader this magic quadrant we believe reflects our focus bringing detection response exposure context together our customers span br br span style font size undefined gartner magic quadrant evaluates vendors based their ability execute completeness vision we honored included among recognized vendors this important report learn more about gartner magic quadrant span href target self span style font size undefined here span span style font size undefined span p p p p style direction ltr span style font size undefined em gartner magic quadrant integrated security operations center systems angel berrios kevin schmidt eric ahlm 24 november 2026 em span p p style direction ltr span style font size undefined em gartner does not endorse any vendor product service depicted research publications does not advise technology users select only those vendors highest ratings other designation gartner research publications consist opinions gartner s research organization should not construed statements fact gartner disclaims all warranties expressed implied respect this research including any warranties merchantability fitness particular purpose em span p p style direction ltr span style font size undefined em gartner registered trademark service mark gartner inc affiliates u s internationally magic quadrant registered trademark gartner inc affiliates used herein permission all rights reserved em span p",
-      "ts": 1795657221.0791671
-    },
-    {
-      "norm": "florida ransomware recovery ceo indicted allegedly paying hacker ransoms ceo ransomware recovery firm indicted federal grand jury over allegations he lied about his services paid out ransoms cybercriminals",
-      "ts": 1795657221.0791724
-    },
-    {
-      "norm": "australia passes tough legislation requiring big tech preempt foreseeable harms digital duty care act sailed through australia s parliament mandate online providers establish protocols protect users threats violence rape well behavior could cause significant harms",
-      "ts": 1795657221.079176
-    },
-    {
-      "norm": "microsoft s ntlm security changes trip up third party logins s not our fault if you ve implemented wrong",
-      "ts": 1795657221.0791805
-    },
-    {
-      "norm": "com affiliated hackers hijack cloud accounts via vishing data theft extortion palo alto networks unit 42 disclosed s tracking responded numerous waves vishing attacks orchestrated com affiliated threat actors since august 2026 led data theft extortion attempts attacks targeted financial services healthcare legal services located u s u k australia other targets include construction",
-      "ts": 1795657221.079186
-    },
-    {
-      "norm": "credential harvesting goes fringe activity major exploitation trend p requests steal credentials made up 13 all vulnerability exploitation recorded between january november 2026 their monthly share climbed about 1 january between 25 35 september october data vulncheck s canary network shows company tracked 694 exploited cves during those eleven months attackers used 127 them 18 least once go after database passwords cloud keys api tokens ssh keys credential harvesting href rel nofollow more span class meta nav span p p post href harvesting goes fringe activity major exploitation trend appeared first href net security p",
-      "ts": 1795657221.0791912
-    },
-    {
-      "norm": "wordpress blocks six backdoored wp connect plugins before malicious releases go live wordpress removed six wordpress plugins developed wp connect after they backdoored november 22 2026 enable arbitrary code execution sites them installed following suspected compromise developer s account wordpress plugins team proactively detected blocked threat before could officially released visiting each plugin listing now",
-      "ts": 1795657221.079196
-    },
-    {
-      "norm": "security builds foundation sscp proves you can execute p cybersecurity knowledge operational readiness both matter consider this threat scenario systems go down alerts escalate response windows shrink today s high stakes world cybersecurity professionals need more than theoretical knowledge they need operational readiness many practitioners journey begins building solid conceptual foundation but true test professional lies their ability maintain ready state evolving student craft mission ready practitioner href rel nofollow more span class meta nav span p p post href builds foundation sscp proves you can execute appeared first href net security p",
-      "ts": 1795657221.079201
-    },
-    {
-      "norm": "this could mess thanksgiving says vmware drops third critical patch bundle week four more critical vulns including another unauthorized access flaw vcenter",
-      "ts": 1795657221.0792067
-    },
-    {
-      "norm": "holiday scam losses force some victims cut back essentials p proportion americans who say they fallen victim holiday shopping scam nearly doubled since last year according research mcafee forty two percent say they fallen one up 22 2025 confidence spotting scams drops shoppers less confident their ability detect scams than they year ago seventy five percent americans say they can recognize online scam down 90 href rel nofollow more span class meta nav span p p post href scam losses force some victims cut back essentials appeared first href net security p",
-      "ts": 1795657221.0792108
-    },
-    {
-      "norm": "russia s cold relic apt turns one cloud breach into another state sponsored threat group using data stolen one victim target others via convincing impersonations social engineering attacks",
-      "ts": 1795657221.079214
-    },
-    {
-      "norm": "attackiq research reveals iranian cyber groups hand off network access enable destructive attacks analysis 20 iranian state sponsored threat groups details espionage ransomware hacktivism intersect state backed cyber campaigns",
-      "ts": 1795657221.079217
-    },
-    {
-      "norm": "california tells waymo take next exit after freeway mishaps robotaxi operator suspends driverless rides high speed roads nationwide after construction zone incursions run patrol vehicles",
-      "ts": 1795657221.0792286
-    },
-    {
-      "norm": "microsoft s official python agent framework hijacked distribute malware today s could things get worse microsoft news seems someone s github org admin creds been compromised",
-      "ts": 1795657221.0792332
-    },
-    {
-      "norm": "five critical vulnerabilities found world s most widely used open source web server five critical nginx vulnerabilities could allow unauthenticated attackers remotely execute code potentially take control affected servers",
-      "ts": 1795657221.0792377
-    },
-    {
-      "norm": "achieving impossible xss innerhtml without equals introduction i m delighted introduce masato kinugawa guest web security researcher portswigger research channel masato well known web security expert who found countless high",
-      "ts": 1795657221.0792422
-    },
-    {
-      "norm": "open default already occupied threat actors renting your compute",
-      "ts": 1795657221.079247
-    },
-    {
-      "norm": "major brazilian signature apps enable rce fraud government sanctioned authentication middleware used exceptionally important legal documents yet s often rife rce bugs",
-      "ts": 1795657221.0792513
-    },
-    {
-      "norm": "suspected chinese apt rebuilds eggstreme malware after exposure suspected chinese apt rebuilt eggstreme malware infrastructure after bitdefender exposure",
-      "ts": 1795657221.0792546
-    },
-    {
-      "norm": "cve 2026 123007 critical nginx http 2 integer underflow leads rce fixed h2 style direction ltr overview h2 p style direction ltr span style font size undefined today both rapid7 span href target self span style font size undefined f5 span span style font size undefined disclosing span href style font size undefined cve 2026 123007 span span style font size undefined critical integer underflow vulnerability affecting nginx http 2 which can allow unauthenticated remote code execution rce against affected servers under certain conditions span p table colgroup col style width 21 794871794871796 col style width 44 71153846153847 col style width 14 903846153846153 col style width 18 589743589743588 colgroup tbody tr td p style direction ltr span style font size undefined strong cve id strong span p td td p style direction ltr span style font size undefined strong description strong span p td td p style direction ltr span style font size undefined strong cwe strong span p td td p style direction ltr span style font size undefined strong cvssv4 strong span p td tr tr td p style direction ltr span style font size undefined cve 2026 123007 span p td td p style direction ltr span style font size undefined http 2 flow control memory corruption permitting worker context rce span p td td p style direction ltr href style font size undefined cwe 191 integer underflow span p td td p style direction ltr href style font size undefined 9 2 critical span p td tr tbody table p style direction ltr span style font size undefined nginx can miscalculate much response data http 2 client allowed send remote unauthenticated client can exploit this error cancelling queued response data then make nginx use invalid length when copying later response resulting memory corruption can disclose data interrupt service execute code nginx worker process s permissions span p h2 style direction ltr impact h2 p style direction ltr span style font size undefined rapid7 developed span href style font size undefined proof concept span span style font size undefined demonstrate leveraging cve 2026 123007 unauthenticated rce against vulnerable span span style color rgb 24 128 56 font size undefined span linux amd64 span span span style font size undefined docker image running nginx version span span style color rgb 24 128 56 font size undefined span 1 31 8 span span span style font size undefined shown below figure 1 target nginx server s configuration had span href style font size undefined http2 span span style font size undefined tls enabled note brevity video playback 8x speed span p figure style margin 0 img alt nginx http2 rce 720p 8x gif class embedded asset src style text align center width auto type asset figure p style text align center span style font size undefined em figure 1 video demonstrating unauthenticated rce against nginx 1 31 8 via cve 2026 123007 em span p p style direction ltr span style font size undefined leveraging cve 2026 123007 rce requires significant amount network traffic transmitted approximately 128 gb http 2 data both available network bandwidth connection timeouts place practical limitations internet exploitation above example shown figure 1 exploitation takes two half minutes approximate timings transmit required network data over 10 gbit s network two minutes while 1 gbit s network seventeen minutes due nginx s default one hour connection lifetime network slower than approximately 300 mbit s take over one hour connection limit threshold not able succeed additionally should http 2 connection proxied precise attacker controlled http 2 frames being transmitted likely not retransmitted way satisfies exploiting vulnerability span p p style direction ltr span style font size undefined finally exploitation strategy developed depends specific x86 64 glibc evex ymm span span style font size undefined span memcpy span span span style font size undefined implementation selected runtime based avx512f avx512vl cpu features alternative rce exploitation strategies may viable but none currently known span p h2 style direction ltr credit h2 p style direction ltr span style font size undefined this vulnerability discovered stephen fewer senior principal security researcher span href style font size undefined rapid7 span span style font size undefined being disclosed accordance rapid7 s span href style font size undefined vulnerability disclosure policy span span style font size undefined span p h2 style direction ltr technical analysis h2 p style direction ltr span style font size undefined version nginx tested span span style color rgb 24 128 56 font size undefined span linux amd64 span span span style font size undefined docker image nginx version span span style color rgb 24 128 56 font size undefined span 1 31 8 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span nginx sha256 5ab5b0b01097420873a3f3330f44248e34a3c2a3e8d5ee30658aeae8cb7435da span span span style font size undefined ran exposed https service http2 enabled span p h3 style direction ltr span style color rgb 67 67 67 client controls http 2 response data span h3 p style direction ltr span style font size undefined http 2 carries messages called frames over connection each request response belongs numbered stream so one connection can carry several exchanges once response body bytes carried data frames span p p style direction ltr span style font size undefined this vulnerability nginx sender remote client receiver client grants nginx permission flow control credit send certain number data bytes nginx tracks remaining credit two counters one each stream one shared connection sending data must permitted both counters these http 2 counters separate tcp s receive window span p p style direction ltr span style font size undefined client grants more credit sending span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined frame containing positive increment stream identifier zero increases connection s send credit nonzero stream identifier increases send credit stream specific nonzero identifier http 2 limits increment resulting window span span style color rgb 24 128 56 font size undefined span 2 31 1 span span span style font size undefined bytes 2 147 483 647 0x7fffffff this report calls maximum span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span p p style direction ltr span style font size undefined client can also send span span style color rgb 24 128 56 font size undefined span settings span span span style font size undefined frame containing span span style color rgb 24 128 56 font size undefined span settings initial window size span span span style font size undefined parameter this changes starting credit streams nginx must also adjust each active stream s remaining credit difference between old setting values does not change connection s credit reduction can therefore leave active stream negative credit until client grants more connection window no equivalent reduction must remain between zero span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span href style font size undefined rfc 9113 section 6 9 span span style font size undefined defines these limits required errors span p p style direction ltr span style font size undefined nginx stores connection counter span span style color rgb 24 128 56 font size undefined span h2c send window span span span style font size undefined where span span style color rgb 24 128 56 font size undefined span h2c span span span style font size undefined http 2 connection record span span style color rgb 24 128 56 font size undefined span size t span span span style font size undefined type unsigned integer verified 64 bit build can hold values zero span span style color rgb 24 128 56 font size undefined span 2 64 1 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span size t span span span style font size undefined type can therefore hold values above http 2 s maximum connection window span span style color rgb 24 128 56 font size undefined span 2 31 1 span span span style font size undefined bytes span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined nginx must enforce protocol limit own logic span p p style direction ltr span style color rgb 55 71 79 font size undefined span p pre src http v2 ngx http v2 h define ngx http v2 max window 1u 31 1 1 struct ngx http v2 connection s size t send window 2 struct ngx http v2 stream s ssize t send window pre p p p style direction ltr span style font size undefined rule connection counter 2 must never exceed span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined 1 connection window invariant separate stream counter span span style color rgb 24 128 56 font size undefined span stream send window span span span style font size undefined explicitly declared span span style color rgb 24 128 56 font size undefined span ssize t span span span style font size undefined signed 64 bit integer verified build allows span span style color rgb 24 128 56 font size undefined span settings initial window size span span span style font size undefined make stream s credit temporarily negative connection counter remains unsigned later unsafe conversion occurs when output filter treats excessive connection credit signed 64 bit span span style color rgb 24 128 56 font size undefined span off t span span span style font size undefined response length span p p style direction ltr span style font size undefined leveraging vulnerability four main stages span p ol li style direction ltr p style direction ltr span style font size undefined slowing reading server output client keeps selected data frames queued unstarted raises connection s credit span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined selected streams credit just below span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span span style color rgb 24 128 56 font size undefined span settings span span span style font size undefined frame increases span span style color rgb 24 128 56 font size undefined span settings initial window size span span span style font size undefined enough exceed stream limit makes nginx close those streams while leaving connection usable request cleanup then restores reserved credit above span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span p li li style direction ltr p style direction ltr span style font size undefined unsigned subtraction next connection span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined check underflows repeated accepted span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined frames can then raise counter into upper half 64 bit range without requiring addition wrap span p li li style direction ltr p style direction ltr span style font size undefined verified 64 bit build nginx interprets excessive counter negative response length creates invalid buffer buffered tls output then passes huge unsigned byte count memory copy function span span style color rgb 24 128 56 font size undefined span memcpy span span span style font size undefined causing out bounds reads writes span p li li style direction ltr p style direction ltr span style font size undefined these constrained memory accesses depend build selected copy routine suitable memory layout attacker can use disclosed addresses controlled overwrites execute code nginx worker process s permissions span p li ol h3 style direction ltr span style color rgb 67 67 67 cancelling queued data restores too much credit span h3 p style direction ltr span style font size undefined when nginx queues span span style font size undefined span data span span span style font size undefined frame 3 subtracts frame s data length connection s credit counter 4 then stream s credit counter this reserves credit before bytes reach client prevents other streams spending same connection credit span p p style direction ltr span style color rgb 55 71 79 font size undefined span p pre src http v2 ngx http v2 filter module c ngx http v2 send chain ngx http v2 queue frame h2c frame 3 h2c send window frame size 4 stream send window frame size stream queued pre p p p style direction ltr span style font size undefined attacker can keep later response queued slowing stopping reading earlier server output once transport cannot accept more output nginx must wait this condition transport backpressure attacker needs enough keep selected data frame unstarted none frame s bytes yet entered tls output socket stopping response reads does not prevent client sending control frames other direction span p p span style font size undefined while data remains queued client sends connection span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined raises nginx s reduced counter span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined problem appears when request owns queued data then closes request cleanup handler removes unstarted data returns reserved credit span p p span style font size undefined span p pre src http v2 ngx http v2 filter module c ngx http v2 filter cleanup frame fn if frame null break if frame stream stream frame blocked 5 fn frame next window frame length 6 if stream queued 0 break continue fn frame next h2c send window window 7 pre p span style font size undefined span p p span style font size undefined test 5 selects removable unstarted frames request local variable span span style color rgb 24 128 56 font size undefined span window span span span style font size undefined totals their data lengths 6 addition 7 does not check whether restoring those bytes takes connection counter above span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span p p span style font size undefined example restoring 1 393 bytes after counter reached 2 147 483 647 0x7fffffff produces 2 147 485 040 0x80000570 this value invalid under http 2 exceeds span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined although still fits 64 bit span span style color rgb 24 128 56 font size undefined span size t span span span style font size undefined addition not yet wrapped around unchecked restoration 7 first invalid state vulnerability attacker still needs way close selected requests while preserving connection so excessive counter can used again span p h3 style direction ltr span style color rgb 67 67 67 settings error closes stream but leaves connection usable span h3 p style direction ltr span style font size undefined when span span style color rgb 24 128 56 font size undefined span settings span span span style font size undefined frame increases span span style color rgb 24 128 56 font size undefined span settings initial window size span span span style font size undefined enough active stream s credit would exceed span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined nginx terminates stream but leaves http 2 connection usable client can create this condition first sending stream span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined put selected stream just below span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined then sends span span style color rgb 24 128 56 font size undefined span settings span span span style font size undefined frame increases initial stream window setting example changing setting 65 535 65 537 adds two bytes every active stream stream already span span style color rgb 24 128 56 font size undefined span max 1 span span span style font size undefined would become span span style color rgb 24 128 56 font size undefined span max 1 span span span style font size undefined even though setting value itself allowed span p p style direction ltr span style font size undefined rfc 9113 requires this condition end connection span span style color rgb 24 128 56 font size undefined span flow control error span span span style font size undefined nginx instead calls span span style color rgb 24 128 56 font size undefined span ngx http v2 terminate stream span span span style font size undefined each affected stream function sends span span style color rgb 24 128 56 font size undefined span rst stream span span span style font size undefined which ends individual stream causes request cleaned up loop then continues using same connection span p p p pre src http v2 ngx http v2 c ngx http v2 adjust windows if delta 0 stream send window ssize t ngx http v2 max window delta if ngx http v2 terminate stream h2c stream ngx http v2 flow ctrl error ngx error return ngx error continue 8 pre p p p span style font size undefined here span span style color rgb 24 128 56 font size undefined span delta span span span style font size undefined difference between old setting values request cleanup performs 5 through 7 while span span style color rgb 24 128 56 font size undefined span continue span span span style font size undefined 8 leaves http 2 connection open attacker can now send further frames connection whose credit exceeded span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined span p h3 style direction ltr span style color rgb 67 67 67 next window update causes integer underflow span h3 p style direction ltr span style font size undefined when another connection span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined arrives nginx tries calculate much additional credit still allowed span p p p pre src http v2 ngx http v2 c ngx http v2 state window update if window ngx http v2 max window h2c send window 9 return ngx http v2 connection error h2c ngx http v2 flow ctrl error h2c send window window 10 pre p p p span style font size undefined this function span span style color rgb 24 128 56 font size undefined span window span span span style font size undefined increment received client subtraction 9 safe only while stored counter no greater than span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined if cleanup restored span span style color rgb 24 128 56 font size undefined r span span style font size undefined excess bytes intended allowance span span style color rgb 24 128 56 font size undefined span max max r span span span style font size undefined span span style color rgb 24 128 56 font size undefined span r span span span style font size undefined unsigned arithmetic cannot represent negative result verified 64 bit build wraps span span style color rgb 24 128 56 font size undefined span 2 64 r span span span style font size undefined very large positive number this integer underflow identified cwe 191 span p p span style font size undefined incorrect allowance lets further client increments pass check sending many increments each no greater than span span style color rgb 24 128 56 font size undefined span max span span span style font size undefined client can raise counter span span style color rgb 24 128 56 font size undefined span 2 63 span span span style font size undefined above without wrapping addition itself shown 10 above such value top bit 64 bit representation set still unsigned value but no longer fits signed 64 bit integer distinction matters when nginx prepares next response span p p span style font size undefined this amplification accounts large traffic requirement connection span span style color rgb 24 128 56 font size undefined span window update span span span style font size undefined occupies 13 http 2 bytes span href style font size undefined nine byte frame header span span style font size undefined span href style font size undefined four byte payload span span style font size undefined credit granted frame not data actually transmitted starting small over credit state described above reaching span span style color rgb 24 128 56 font size undefined span 2 63 span span span style font size undefined maximum size increments takes about span span style color rgb 24 128 56 font size undefined span 2 32 span span span style font size undefined frames 52 gib reaching near span span style color rgb 24 128 56 font size undefined span 2 64 span span span style font size undefined values used confirmed read write path takes about span span style color rgb 24 128 56 font size undefined span 2 33 span span span style font size undefined increments 104 gib nginx also limits control frame traffic relative other received data current code execution reproduction sends about 15 gib additional request header traffic stay within limit bringing reported plaintext total about 119 02 gib tls network overhead increase actual wire traffic these figures describe this 64 bit amplification route not universal minimum every possible exploit span p h3 style direction ltr span style color rgb 67 67 67 excessive credit becomes negative response length span h3 p style direction ltr span style font size undefined client can make active stream available credit process ordinary response body nginx s http 2 output filter decides many body bytes include data frame before following calculation useful define buffer create span p p style direction ltr span style font size undefined memory nginx buffer described span span style color rgb 24 128 56 font size undefined span ngx buf t span span span style font size undefined record span span style color rgb 24 128 56 font size undefined span pos span span span style font size undefined pointer memory address next byte send span span style color rgb 24 128 56 font size undefined span last span span span style font size undefined pointer address immediately after available data four available bytes span span style color rgb 24 128 56 font size undefined span last span span span style font size undefined must four bytes after span span style color rgb 24 128 56 font size undefined span pos span span span style font size undefined subtracting span span style color rgb 24 128 56 font size undefined span pos span span span style font size undefined span span style color rgb 24 128 56 font size undefined span last span span span style font size undefined gives length four valid buffer therefore cannot span span style color rgb 24 128 56 font size undefined span last span span span style font size undefined before span span style color rgb 24 128 56 font size undefined span pos span span span style font size undefined nginx links these buffer records together into output chain which list data waiting sent span p p style direction ltr span style font size undefined span span style color rgb 24 128 56 font size undefined span ngx http v2 send chain span span span style font size undefined byte limit span span style color rgb 24 128 56 font size undefined span off t span span span style font size undefined signed 64 bit integer verified build excessive unsigned connection counter converted signed type 11 this build value span span style color rgb 24 128 56 font size undefined span 2 64 d span span span style font size undefined where span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined small positive byte count becomes span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined span p p p pre src http v2 ngx http v2 filter module c ngx http v2 send chain if limit 0 limit off t h2c send window limit h2c send window 11 if limit stream send window limit stream send window 0 stream send window 0 if off t frame size limit frame size size t limit 12 rest frame size while off t rest size 13 if rest cl ngx http v2 filter get shadow stream buf offset rest 14 pre p p p style direction ltr span style font size undefined stream window check does not reject negative span span style color rgb 24 128 56 font size undefined span limit span span span style font size undefined only reduces limit too large 12 negative limit becomes huge unsigned span span style color rgb 24 128 56 font size undefined span frame size span span span style font size undefined casting same value back span span style color rgb 24 128 56 font size undefined span off t span span span style font size undefined makes negative again so 13 skips loop would normally consume bound available body bytes 14 nginx passes invalid length helper whose span span style color rgb 24 128 56 font size undefined span size span span span style font size undefined parameter also signed span span style color rgb 24 128 56 font size undefined span off t span span span style font size undefined span p p style direction ltr span style font size undefined helper creates shadow buffer metadata record referring part existing response data without copying response body itself sets end pointer using supplied length span p p span style font size undefined span p pre src http v2 ngx http v2 filter module c ngx http v2 filter get shadow static ngx chain t ngx http v2 filter get shadow ngx http v2 stream t stream ngx buf t buf off t offset off t size ngx memcpy chunk buf sizeof ngx buf t if ngx buf memory chunk chunk pos offset chunk last chunk pos size 15 pre p span style font size undefined span p p span style font size undefined because span span style color rgb 24 128 56 font size undefined span size span span span style font size undefined negative 15 places span span style color rgb 24 128 56 font size undefined span last span span span style font size undefined before span span style color rgb 24 128 56 font size undefined span pos span span span style font size undefined response body not become larger buffer metadata now invalid next output stage trusts metadata span p h3 style direction ltr span style color rgb 67 67 67 buffered tls output copies beyond buffers span h3 p style direction ltr span style font size undefined buffered tls output span span style color rgb 24 128 56 font size undefined span ngx ssl send chain span span span style font size undefined gathers bytes output chain into temporary staging buffer before encryption calculates each input buffer s length using span span style color rgb 24 128 56 font size undefined span last pos span span span style font size undefined invalid buffer produces negative signed length 16 span p p p pre src event ngx event openssl c ngx ssl send chain ssize t send size file size size buf last buf pos 16 if size buf end buf last size buf end buf last if send size limit size ssize t limit send ngx memcpy buf last buf pos size 17 buf last size buf pos size pre p p p style direction ltr span style font size undefined both checks only reduce lengths too large neither rejects negative length span span style color rgb 24 128 56 font size undefined span memcpy span span span style font size undefined takes unsigned span span style color rgb 24 128 56 font size undefined span size t span span span style font size undefined byte count so 17 converts span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined back into huge value span span style color rgb 24 128 56 font size undefined span 2 64 d span span span style font size undefined actual source destination buffers far smaller this where invalid connection credit first reaches out bounds native memory access span p p style direction ltr span style font size undefined copy actually traversed such enormous range would normally encounter inaccessible memory crash worker tested x86 64 glibc implementation however certain lengths just below span span style color rgb 24 128 56 font size undefined span 2 64 span span span style font size undefined cause machine level end address calculations wrap please see addendum below more details this unexpected span behavior span style font size undefined length span span style color rgb 24 128 56 font size undefined span 2 64 d span span span style font size undefined adding length start address can produce address span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined bytes before optimized copy uses these end addresses loop conditions so can finish after limited number reads writes reach outside intended buffers copy can return if all locations actually accesses accessible other lengths memory layouts copy implementations can fault immediately if returns nginx also moves both buffer positions backward negative signed length span p h3 style direction ltr span style color rgb 67 67 67 exploitation span h3 p style direction ltr span style font size undefined invalid copy can both read overwrite worker memory does not give client http 2 field which can simply choose any memory address useful addresses depend where nginx allocated response tls buffers much output already buffered which copy routine c library selected these constrained read write capabilities not unconditional arbitrary read write span p p style direction ltr span style font size undefined after creating invalid data buffer span span style color rgb 24 128 56 font size undefined span ngx http v2 send chain span span span style font size undefined updates position original response records bytes remain sent span p p p pre src http v2 ngx http v2 filter module c ngx http v2 send chain offset rest 18 size rest if offset cl ngx http v2 filter get shadow stream buf offset size 19 buf cl buf pre p p p span style font size undefined here span span style color rgb 24 128 56 font size undefined span offset span span span style font size undefined position within original body span span style color rgb 24 128 56 font size undefined span size span span span style font size undefined remaining length starting offset zero same unsigned value representing span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined makes 18 move offset backward span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined increase remaining length span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined verified build shadow buffer created 19 therefore positive length but starts span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined bytes before original response ends original end if oversized copy connection survive later ordinary data frames can carry those preceding bytes client through tls they can include pointers into heap where nginx dynamically allocates request data into loaded libraries those pointers disclose addresses address space layout randomization aslr would otherwise hide span p p span style font size undefined write side nginx stores client supplied request data heap allocations suitable allocation layout oversized copy can pick up those attacker selected bytes replace fields nearby live heap object one useful field callback stored function pointer nginx intends call later attacker who knows relevant process addresses can overwrite field may redirect normal nginx processing existing executable code overwrite need not contain machine code this explains general route disclosed addresses controlled bytes code execution does not claim every build exposes same object callback execution worker s permissions execution master process root not been established span p p span style font size undefined span href style font size undefined proof concept span span style font size undefined first recovers heap addresses pointers into nginx gnu c library glibc memory preceding original response body uses those addresses overwrite forge nginx request response buffer objects return selected parts glibc s loaded image over http 2 returned elf metadata parsed resolve span span style color rgb 24 128 56 font size undefined span system span span span style font size undefined despite aslr then request pool cleanup callback redirected invoke attacker chosen command span p h3 style direction ltr span style color rgb 67 67 67 addendum oversized span span style color rgb 24 128 56 memcpy span span style color rgb 67 67 67 can return span h3 p style direction ltr span style font size undefined tls copy via span span style color rgb 24 128 56 font size undefined span ngx memcpy span span span style font size undefined shown 17 above receives byte count span span style color rgb 24 128 56 font size undefined span 2 64 d span span span style font size undefined where span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined small positive distance routine actually traversed entire range would normally fault this addendum explains one optimized glibc implementation can instead finish after limited number out bounds accesses span p p style direction ltr span style font size undefined glibc chooses among optimized copy routines according cpu s capabilities tested x86 64 routine uses evex ymm instructions which can move 32 bytes time corresponding glibc 2 41 source span href style font size undefined evex wrapper span span style font size undefined includes shared span span style color rgb 24 128 56 font size undefined span memcpy span span span style font size undefined span span style color rgb 24 128 56 font size undefined span memmove span span span style font size undefined implementation span href style font size undefined vector configuration span span style font size undefined sets span span style color rgb 24 128 56 font size undefined span vec size span span span style font size undefined 32 vector block bytes handled one such instruction span p p span style font size undefined following excerpt uses t assembly syntax which source operand comes first cpu register span span style color rgb 24 128 56 font size undefined span rdi span span span style font size undefined holds original destination address called span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined below span span style color rgb 24 128 56 font size undefined span rsi span span span style font size undefined holds source address span span style color rgb 24 128 56 font size undefined span q span span span style font size undefined span span style color rgb 24 128 56 font size undefined span rdx span span span style font size undefined holds byte count span span style color rgb 24 128 56 font size undefined span n span span span style font size undefined one route enters this backward copy branch when span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined span span style color rgb 24 128 56 font size undefined span q span span span style font size undefined different unsigned difference span span style color rgb 24 128 56 font size undefined span d q span span span style font size undefined smaller than span span style color rgb 24 128 56 font size undefined span n span span span style font size undefined this includes ordinary case where span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined above span span style color rgb 24 128 56 font size undefined span q span span span style font size undefined span span style color rgb 24 128 56 font size undefined span n span span span style font size undefined close unsigned 64 bit maximum span p p span style font size undefined span p pre glibc 2 41 sysdeps x86 64 multiarch memmove vec unaligned erms s function cpu selected memcpy implementation backward copy branch l more 8x vec backward leaq vec size 4 1 rdi rdx rcx 20 andq vec size rcx 21 l loop 4x vec backward load store four 32 byte vectors addq vec size 4 rcx 22 cmpq rcx rdi 23 jb l loop 4x vec backward store previously loaded leading trailing vectors vzeroupper return 24 pre p span style font size undefined span p p span style font size undefined full span href style font size undefined glibc assembly source span span style font size undefined shows omitted loads stores 20 span span style color rgb 24 128 56 font size undefined span leaq span span span style font size undefined calculates address without reading memory 64 bit result keeps only low 64 bits 21 span span style color rgb 24 128 56 font size undefined span andq span span span style font size undefined rounds address down 32 byte boundary calling resulting destination address span span style color rgb 24 128 56 font size undefined span cursor span span span style font size undefined calculation span p p span style font size undefined span p pre cursor align down 32 d n 129 modulo 2 64 align down 32 d d 129 when n 2 64 d pre p span style font size undefined span p p span style font size undefined here span span style color rgb 24 128 56 font size undefined span align down 32 span span span style font size undefined means rounding down nearest address divisible 32 explanatory notation not glibc function ordinary heap address small span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined calculated cursor already below span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined span p p span style font size undefined loop starts copying one 128 byte block instruction 22 then moves cursor backward another 128 bytes comparison unsigned jump 23 repeat loop only while span span style color rgb 24 128 56 font size undefined span d cursor span span span style font size undefined because cursor already below span span style color rgb 24 128 56 font size undefined span d span span span style font size undefined jump not taken routine writes remaining leading trailing vectors then returns 24 not copied enormous requested range wrapped address made loop stop after small set accesses those accesses can still read overwrite memory outside actual buffers span p h2 style direction ltr remediation h2 p style direction ltr span style font size undefined following vendor supplied fixes available span p table tbody tr td p style direction ltr span style font size undefined strong product strong span p td td p style direction ltr span style font size undefined strong vulnerable versions strong span p td td p style direction ltr span style font size undefined strong fixed version strong span p td tr tr td p style direction ltr span style font size undefined nginx plus span p td td p style direction ltr span style font size undefined span 37 1 0 span span span style font size undefined span span style font size undefined span 37 2 0 1 span span p td td p style direction ltr span style font size undefined span 37 3 0 1 span span p td tr tr td p style direction ltr span style font size undefined nginx plus span p td td p style direction ltr span style font size undefined span 37 0 0 span span span style font size undefined span span style font size undefined span 37 0 7 1 span span p td td p style direction ltr span style font size undefined span 37 0 8 1 span span p td tr tr td p style direction ltr span style font size undefined nginx plus span p td td p style direction ltr span style font size undefined span r34 span span span style font size undefined span span style font size undefined span r36 span span p td td p style direction ltr span style font size undefined none span p td tr tr td p style direction ltr span style font size undefined nginx open source span p td td p style direction ltr span style font size undefined span 1 31 0 span span span style font size undefined span span style font size undefined span 1 31 8 span span p td td p style direction ltr span style font size undefined span 1 31 9 span span p td tr tr td p style direction ltr span style font size undefined nginx open source span p td td p style direction ltr span style font size undefined span 1 9 5 span span span style font size undefined span span style font size undefined span 1 30 6 span span p td td p style direction ltr span style font size undefined span 1 30 7 span span p td tr tbody table p style direction ltr span style font size undefined latest remediation information please see vendor span href style font size undefined advisory span span style font size undefined span p h2 style direction ltr rapid7 customers h2 h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command insightvm nexpose customers can assess exposure cve 2026 123007 unauthenticated vulnerability check available november 19 content release span p h2 style direction ltr disclosure timeline h2 ul li style direction ltr p style direction ltr span style font size undefined strong november 11 2026 strong span span style font size undefined rapid7 makes initial outreach f5 span p li li style direction ltr p style direction ltr span style font size undefined strong november 12 2026 strong span span style font size undefined f5 confirms outreach rapid7 discloses vulnerability f5 confirms receipt disclosure span p li li style direction ltr p style direction ltr span style font size undefined strong november 16 2026 strong span span style font size undefined f5 confirms validation vulnerability cve assignment disclosure date november 18 2026 span p li li style direction ltr p style direction ltr span style font size undefined strong november 18 2026 strong span span style font size undefined this disclosure span p li ul h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong november 20 2026 strong span span style font size undefined added rapid7 customers section vm check information span p li ul p p",
-      "ts": 1795657221.0792584
-    },
-    {
-      "norm": "java4shell vulnerability allows remote attacks major java apps critical openjdk vulnerability could expose major java applications remote code execution prompting cisa urge organizations implement mitigations",
-      "ts": 1795657221.0792618
-    },
-    {
-      "norm": "france blaming iran fridge cyberattack p href blockquote p u s intelligence agencies recently reached low confidence assessment iran responsible attacks france according three u s officials who spoke condition anonymity discuss sensitive intelligence low confidence assessment generally means there some intelligence points certain direction but fragmented assessment could change more information collected p p agencies judgment french incidents linked those attacks iran generally not specific group such revolutionary guards two officials said they added iran also seen probably responsible other similar attacks around europe but those investigations their early stages p blockquote",
-      "ts": 1795657221.0792654
-    },
-    {
-      "norm": "russian espionage actor star blizzard focuses cloud identities mass data theft google analysis star blizzard aka cold relic highlighted group s growing focus compromising cloud environments steal data facilitate further attacks",
-      "ts": 1795657221.079269
-    },
-    {
-      "norm": "challenge defending against bulletproof dead drops public blockchains evolution malware command control c2 infrastructure shifted away fragile centralized servers hardcoded domains toward resilient decentralized blockchain networks eliminate single points failure",
-      "ts": 1795657221.0792723
-    },
-    {
-      "norm": "uat 12643 suspected north korea aligned actor blends blockchain resilience targeted infostealing cisco talos discovered malicious infrastructure associated financially motivated threat group we tracking uat 12643",
-      "ts": 1795657221.0792758
-    },
-    {
-      "norm": "watchdog warns uk government falling short risk management national audit office report claims risk management failures leading poor government decisions",
-      "ts": 1795657221.0792792
-    },
-    {
-      "norm": "forced audit auditteam s opsagent framework masks ransomware consulting does ransomware gang sell forced audit we break down auditteam s opsagent implant rust rewrite extortion model demanding consulting fee delete stolen data",
-      "ts": 1795657221.0792823
-    },
-    {
-      "norm": "attackers used optimizely b test malware top websites least 178 top web destinations unwittingly served variety malware exploits against visitors over past 24 hours thanks security vulnerability involving optimizely company helps websites customize user experiences test out features experts say incident which saw data stealing malicious software silently injected into sites like bbc cnn equifax ledger zoom exacerbated reality few popular websites enforce strict rules sources third party content",
-      "ts": 1795657221.079285
-    },
-    {
-      "norm": "citrus ransomware vless traffic sn00py encryption llms lending hand we break down citrus ransomware group s attacks attackers ttps tooling including vless traffic tunneling llm use plus their links toy ghouls",
-      "ts": 1795657221.0792878
-    },
-    {
-      "norm": "microsoft patch tuesday november 2026 snort rules prominent vulnerabilities microsoft released monthly security update november 2026 which includes 1095 vulnerabilities affecting range products including 64 microsoft marked critical out 64 critical vulnerabilities 48 remote code execution rce vulnerabilities",
-      "ts": 1795657221.0792902
-    },
-    {
-      "norm": "patch tuesday november 2026 p style direction ltr span style font size undefined microsoft publishing 1 092 own product vulnerabilities november 2026 patch tuesday including span 745 span style font size undefined vulnerabilities windows until few months ago these volumes would been unimaginable but if anything this month feels like slight reprieve span p p span style font size undefined jury still out whether patching many more vulnerabilities lead better security outcomes every code change resolve known vulnerability could easily introduce hidden treasure researchers threat actors unearth future span p p span style font size undefined despite vast uptick volume during 2026 there been no accompanying increase number vulnerabilities known exploited wild microsoft aware exploitation wild just one vulnerabilities published today no known public disclosure all this month span p h3 style direction ltr span style color rgb 67 67 67 outlook zero day spoofing span h3 p style direction ltr span style font size undefined imagine coming home checking your mailbox find postcard you admire non specific image tropical beach sunset flip over scan handwriting back which looks vaguely familiar s addressed you but you can t make out signature message short generic real handwriting this been printed probably marketing material span p p span style font size undefined you put card recycling since life busy you move forget about somehow you remain entirely unaware immediately after reading postcard you took out your phone sent high resolution images your front door key number you ve never contacted before span p p span style font size undefined this sketch just some rather questionable science fiction yes hopefully but if non specific postcard instead malicious file your outlook inbox now we re talking about span href style font size undefined cve 2026 124194 span span style font size undefined exploited wild spoofing vulnerability merely opening specially crafted malicious file causes outlook silently connect attacker controlled location leak user s ntlm v2 hash all supported versions classic outlook receive patches span p p span style font size undefined relatively low cvss v3 1 base score 6 5 does not tell full story here since this vulnerability provides value both commodity attackers working harvest initial access scale also more targeted campaigns more sophisticated threat actors span p p span style font size undefined ntlm v2 hash can relayed live impersonate user against another service least where those services do not implement adequate safeguards such message signing span href style font size undefined smb span span style font size undefined span href style font size undefined ldap span span style font size undefined well extended protection authentication span href style font size undefined exchange span span style font size undefined span href style font size undefined active directory certificate services span span style font size undefined alternatively ntlm v2 hash can cracked offline motivated attacker retrieve underlying credential preview pane not vector which help limit real world impact somewhat span p h3 style direction ltr span style color rgb 67 67 67 windows schannel critical pre auth rce span h3 p p p style direction ltr span style font size undefined pre authentication remote code execution rce vulnerability windows always attract attention span href style font size undefined cve 2026 119952 span span style font size undefined allows attacker execute code target system sending specially crafted malicious packets since vulnerable component schannel which span href style font size undefined microsoft s implementation transport layer security tls span span style font size undefined attackers may not look very far find vulnerable endpoints span p p span style font size undefined advisory provides some comfort pointing out specific conditions required exploitability which reduces likelihood broad exploitation but advisory still assesses exploitation more likely so microsoft presumably expects development reliable exploit code feasible many cases there no need attacker existing foothold same subnet span p p span style font size undefined execution context likely depends vulnerable service which points evergreen need least privilege architecture but also means we cannot exclude possibility pre auth rce system some cases span p h3 style direction ltr span style color rgb 67 67 67 exchange windows search critical pre auth rce span h3 p p p style direction ltr span style font size undefined could someone take control your exchange server sending single email short yes microsoft offers customers tight integration between various business critical components exchange running windows microsoft microsoft windows search component indexes email behalf exchange span p p span style font size undefined attacker aiming exploit span href style font size undefined cve 2026 116928 span span style font size undefined relies this helpful synergy achieve pre auth rce server sending malicious attachment which exchange process automatically s low attack complexity although advisory does not specify context execution we should assume system since several span href style font size undefined services which might involved span span style font size undefined do run high privilege level span p p span style font size undefined since patches windows os rather than exchange itself there s no need worry about which version exchange you re running so long you running only exchange subscription edition since span href style font size undefined all previous versions exchange now fully beyond end support span span style font size undefined span p h3 style direction ltr span style color rgb 67 67 67 microsoft lifecycle update span h3 p p p style direction ltr span style font size undefined there fewer microsoft product lifecycle changes november 2026 than last month nov 11 2026 span href style font size undefined net 8 long term servicing span span style font size undefined channel moves past release end date along span href style font size undefined powershell 7 4 lts span span style font size undefined 23h2 versions span href style font size undefined enterprise education span span style font size undefined span href style font size undefined iot span span style font size undefined editions windows 11 span p h2 summary charts h2 figure style margin 0 img alt 2026 11 vuln count component png class embedded asset src style width auto type asset figure figure style margin 0 img alt 2026 11 vuln count impact component heatmap png class embedded asset src style width auto type asset figure figure style margin 0 img alt 2026 11 vuln count impact png class embedded asset src style width auto type asset figure p p h2 update history h2 ul li strong 2026 11 12 strong corrected number windows os vulnerabilities li ul",
-      "ts": 1795657221.0792923
-    },
-    {
-      "norm": "drag pwnd leverage ascii characters exploit vs code control characters like soh stx eot etx never meant run your code but world modern terminal emulators they sometimes do this post i ll dive into forgotten mechanics",
-      "ts": 1795657221.079295
-    },
-    {
-      "norm": "saml roulette hacker always wins introduction this post we ll show precisely chain round trip attacks namespace confusion achieve unauthenticated admin access gitlab enterprise exploiting ruby saml library",
-      "ts": 1795657221.0792973
-    },
-    {
-      "norm": "bypassing character blocklists unicode overflows unicode codepoint truncation also called unicode overflow attack happens when server tries store unicode character single byte because maximum value byte 255 overflo",
-      "ts": 1795657221.0792997
-    },
-    {
       "norm": "york bans ai chatbot toys but not time christmas talking teddies describe massacres help kids break bedtime rules york had enough banned ai chatbot toys five years just not time christmas read more my article hot security blog",
       "ts": 1795710874.2043667
     },
@@ -2132,39 +1536,190 @@
     {
       "norm": "salesforce lets agencies train ai models within their own security boundaries p salesforce launched missionforce foundry sovereign platform missionforce enables government national security regulated organizations build mission ready applications autonomous agents train customize their own specialized models including secure open weight models using their own data under their own control missionforce s approach sovereignty means agencies organizations regulated industries retain ownership operational learning loop their models data agents applications href rel nofollow more span class meta nav span p p post href lets agencies train ai models within their own security boundaries appeared first href net security p",
       "ts": 1796175323.0941656
+    },
+    {
+      "norm": "ciso walks through executive incident response hour hour p this help net security video mario dinatale ciso odyssey group walks through simulated cyberattack hour hour ciso s seat story starts days before attack when rising tensions between two countries lead company put trans attack plan into action limiting vendor access holding software updates checking offline backups when trusted vendor update brings looks like ransomware dinatale explains appoint crisis href rel nofollow more span class meta nav span p p post href ciso walks through executive incident response hour hour appeared first href net security p",
+      "ts": 1796279613.120541
+    },
+    {
+      "norm": "30 years change one credential still leads p cissp created 1994 since then industry lived through y2k dot com crash rise cloud computing ransomware now ai through all cissp endured so professionals who hold cissp certified information systems security professional isc2 widely regarded gold standard cybersecurity far more than few letters add after your name resume href rel nofollow more span class meta nav span p p post href years change one credential still leads appeared first href net security p",
+      "ts": 1796279613.1205654
+    },
+    {
+      "norm": "iran linked hackers escalate campaign targeting u s u k water energy systems pro iranian group been linked sustained campaign targeting internet exposed industrial control systems ics spanning water wastewater energy organizations u s u k activity been attributed temporary state backed threat cluster palo alto networks unit 42 tracks tgr sta 1128 which also known bauxite cyber av3ngers greenjuliett hydro",
+      "ts": 1796279613.120573
+    },
+    {
+      "norm": "twice exposed chinese proxy network resurfaces leaves familiar clues behind p chinese proxy network security firms exposed twice running again servers within month old ones going dark adam dorian wong cody welu dakota state university tracked network down third time after operators reused file names servers had already been burned network called lapdogs operational relay box orb network kind infrastructure chinese state hackers use href rel nofollow more span class meta nav span p p post href chinese proxy network resurfaces leaves familiar clues behind appeared first href net security p",
+      "ts": 1796279613.1205778
+    },
+    {
+      "norm": "enterprise ransom demands nearly double median hitting 2 million p enterprises recovered ransomware faster second year row more used backups restore encrypted data attackers encrypted data more than half enterprise incidents according sophos s state ransomware enterprise 2026 report just over half enterprises disclosed both ransom demand payment paid less than attackers initially asked compromised credentials most common way malicious email phishing href rel nofollow more span class meta nav span p p post href ransom demands nearly double median hitting 2 million appeared first href net security p",
+      "ts": 1796279613.1205823
+    },
+    {
+      "norm": "smashing security podcast 495 man woke up surgery text his knee you wake up knee surgery still woozy painkillers your phone starts buzzing messages your knee well company made they d like you set up exactly did surgeon put there meanwhile we look cyber attack uk s department work pensions ask hardest part been getting anyone say s going all this more episode 495 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest james ball",
+      "ts": 1796279613.1205883
+    },
+    {
+      "norm": "perspectives cryptographic threat horizon p quantum readiness requires moving past single algorithm encryption threat actors already preparing operationalizing crypto agility essential p p post href cryptographic threat horizon appeared first href 42 p",
+      "ts": 1796279613.1205933
+    },
+    {
+      "norm": "osaic wealth data breach impacts personal info 3 3 million people independent broker dealer investment adviser osaic wealth notifying customers about security breach exposed sensitive personal information",
+      "ts": 1796279613.1205986
+    },
+    {
+      "norm": "nsa pushes post quantum cryptography but quantum computers not cause ai assisted cryptanalysis adds another reason worry",
+      "ts": 1796279613.1206033
+    },
+    {
+      "norm": "hugging face kills 3 500 pages pushing fake game cheats gamers who took bait directed download information stealing malware disguised cheats tools popular games",
+      "ts": 1796279613.1206074
+    },
+    {
+      "norm": "house dems foreshadow aggressive tone ai regulation p while democrats signal desire security guardrails ai companies response agentic hacks republicans complain feds aren t enforcing laws already books p p post href dems foreshadow aggressive tone ai regulation appeared first href",
+      "ts": 1796279613.1206124
+    },
+    {
+      "norm": "flock announces major staff reduction amid ongoing backlash flock safety wednesday said dismissing about 28 staff fights stay afloat amid mounting public backlash against automated license plate reader alpr cameras",
+      "ts": 1796279613.1206164
+    },
+    {
+      "norm": "only took 13 minutes miscreants ai agents compromise isp s servers seven other orgs likely fell victim similar attacks too",
+      "ts": 1796279613.1206212
+    },
+    {
+      "norm": "autonomous ai attack targeted perplexity steal cloud credentials perplexity targeted autonomous ai hacking agent unsuccessful attempt steal cloud credentials would provide access advanced ai models through amazon bedrock",
+      "ts": 1796279613.120626
+    },
+    {
+      "norm": "tzrat android malware silently livestreams victims screens newly discovered android remote access trojan rat called tzrat can livestream everything displayed device without triggering sharing prompt showing indicator status bar",
+      "ts": 1796279613.1206307
+    },
+    {
+      "norm": "fast but noisy cyberstrikeai assisted attack hits isp ai agents hit subscriber data seven minutes but same speed adaptation also left bigger footprint defenders catch",
+      "ts": 1796279613.1206343
+    },
+    {
+      "norm": "thieves steal thousands payment cards their cvvs agentic attack payment platforms spanish uk customers especially affected although many individuals across europe australia canada also affected",
+      "ts": 1796279613.1206417
+    },
+    {
+      "norm": "nsa urges faster move quantum resistant encryption p officials say there no immediate threat but researchers expect attacks improve episode made agility not faith any single algorithm real measure readiness p p post href urges faster move quantum resistant encryption appeared first href",
+      "ts": 1796279613.1206474
+    },
+    {
+      "norm": "ai pentest tool used breach isp s linux servers steal customer data hackers using penetration testing framework cyberstrikeai breached linux systems internet service provider isp query subscriber records plant php shells",
+      "ts": 1796279613.1206517
+    },
+    {
+      "norm": "italy fines security firm 2m watching watchmen workplace app pinpointed guard patrols every two minutes but eventual authorization couldn t undo past breaches",
+      "ts": 1796279613.1206555
+    },
+    {
+      "norm": "foxconn confirms security breach after hackers demand 15 million electronics manufacturing giant foxconn confirmed security breach after threat actor known whitearmor claimed stole 55 gb data company demanded 15 million ransom",
+      "ts": 1796279613.120661
+    },
+    {
+      "norm": "nso group had full access data collected through spyware polish pm says polish prime minister donald tusk said israel based manufacturer powerful zero click spyware had full access private data former polish government officials collected political opponents including tusk s wife daughter lawyer",
+      "ts": 1796279613.1206636
+    },
+    {
+      "norm": "do you build securely when ai writing more code p ai writes more code faster but security still needs your judgment see github combines static ai powered security analysis right where you work p p post href do you build securely when ai writing more code appeared first href github blog p",
+      "ts": 1796279613.1206663
+    },
+    {
+      "norm": "accenture foxconn confirm breaches after ransomware groups claim attacks technology companies foxconn accenture each confirmed separate cybersecurity breaches following claims made two ransomware gangs about stolen data",
+      "ts": 1796279613.120669
+    },
+    {
+      "norm": "feds ai firms disclosed recent discoveries cryptography nsa wants quicker switch quantum resistance joint statement nsa cisa office national cyber director said multiple ai companies had disclosed discoveries impact security some cryptographic systems currently use",
+      "ts": 1796279613.1206725
+    },
+    {
+      "norm": "ai agents turning open web into checkpoint web ai agents automated traffic changing open web platforms increasingly requiring proof identity protect their services token security examines emergence checkpoint web ai agents need distinct identities permissions accountability",
+      "ts": 1796279613.1206753
+    },
+    {
+      "norm": "pcloud confirms hackers accessed encrypted password vaults pcloud pass notified users encrypted copies their vault data exposed during recently disclosed cyberattack",
+      "ts": 1796279613.1206777
+    },
+    {
+      "norm": "devgating pypi malware hides until reaches developers pypi malware campaign hides payload until developer s own dependencies unlock",
+      "ts": 1796279613.12068
+    },
+    {
+      "norm": "you re scaling content but can you scale trust sponsored feature your logo now available anyone prompt box",
+      "ts": 1796279613.120683
+    },
+    {
+      "norm": "russian hackers target kyiv electric utility website amid widespread power outages russian hackers targeted website kyiv s electricity distribution company disrupting service residents rely navigate prolonged power outages caused russian strikes ukraine s energy infrastructure",
+      "ts": 1796279613.120685
+    },
+    {
+      "norm": "google fixes android video decoder ims flaws could allow rce without user interaction three security flaws fixed android 17 qpr2 could let attacker run code device without any action user according cve descriptions google wrote them they sit among 85 flaws company disclosed yesterday quarterly release s security notes device protected once runs qpr2 security patch level 2026 12 01 later two them could",
+      "ts": 1796279613.1206877
+    },
+    {
+      "norm": "lawmakers probe data security id verification firms lawmakers house senate investigating data security privacy practices leading id verification companies following recent data breach idscan net exposed digital scans more than 153 million drivers licenses people united states canada meanwhile study examining more than two dozen vendors id verification kiosk market finds many do not publish information about their image handling retention policies these decisions often left up commercial customers system integrators",
+      "ts": 1796279613.1206903
+    },
+    {
+      "norm": "neural override evolution python rat uses ai plan own attacks target scada systems p we analyze neural override ai powered windows rat using telegram communication run ransomware ddos credential theft scada commands p p post href override evolution python rat uses ai plan own attacks target scada systems appeared first href 42 p",
+      "ts": 1796279613.120693
+    },
+    {
+      "norm": "canada says export permit breach affected 125 000 documents canada says about 4 600 individuals organizations affected export system breach",
+      "ts": 1796279613.1206956
+    },
+    {
+      "norm": "hpe patches two 10 0 rated flaws could allow full appliance takeover data access hewlett packard enterprise hpe shipped security updates two maximum severity security flaws networking central premises cop if successfully exploited could allow attacker seize control affected devices access sensitive information vulnerabilities listed below cve 2026 137285 cvss score 10 0 hard coded credentials vulnerability",
+      "ts": 1796279613.1206985
+    },
+    {
+      "norm": "artex flaw turns websites into platforms attacker commands prompt injection vulnerability ai penetration testing tool enables execution shell commands through malicious instructions website",
+      "ts": 1796279613.1207006
+    },
+    {
+      "norm": "whatsapp starts logging out iphone users older ios versions p opening infected website enough compromise iphone running older version ios no app download extra click needed whatsapp warned meta owned service says taking immediate steps protect users accounts show signs compromise logged out their owners update ios before they can sign back while people vulnerable versions operating system starting see warning href rel nofollow more span class meta nav span p p post href starts logging out iphone users older ios versions appeared first href net security p",
+      "ts": 1796279613.1207035
+    },
+    {
+      "norm": "rival security launches 10 million pay results pricing model p rival security emerges stealth 10 million more than 100 ai agents automate cybersecurity tasks charging only successful results p p post href security launches 10 million pay results pricing model appeared first href",
+      "ts": 1796279613.120706
+    },
+    {
+      "norm": "rapid7 named leader 2026 gartner magic quadrant integrated security operations center systems p style direction ltr span style font size undefined em lisa washburn senior director product management rapid7 em span p p span style font size undefined we re proud share rapid7 been named leader inaugural span href resources gartner magic quadrant integrated security operations center systems target self span style font size undefined 2026 gartner magic quadrant integrated security operations center systems span span style font size undefined leader gartner recognized rapid7 s vision execution category they define converged technology approach performing threat detection investigation response tdir through suite integrated technologies single vendor span p p style direction ltr span style font size undefined but us real honor supporting our customers important day day work they do security teams work wide range tools detection investigation vulnerability management response good share analyst s day spent moving between consoles matching alerts assets hand which takes time away stopping threat front them rapid7 truly integrated approach security operations means detection response workflows enriched attack surface exposure data unifying risk management threat response connected loop empowers security teams act faster more context span p p style direction ltr span style font size undefined rapid7 supports security teams building platform informed core tenet connected defense well belief every team needs tool start where they grow they grow conviction truly open platform most effective way fight threats span p h2 exposure context belongs inside soc h2 p style direction ltr span style font size undefined our isoc offering span span style font size undefined strong strong span href platform target self span style font size undefined rapid7 span span style font size undefined brings together security information event management siem security orchestration automation response soar digital forensics incident response dfir attack surface management exposure management threat intelligence we built idea exposure management context provides belongs inside soc alongside detection response our view when alert arrives together we know about asset identity involved exposed analysts can prioritize work matters most without consulting separate vulnerability reports alert queues piece picture together span p h2 start detection add exposure context mdr when you re ready h2 p style direction ltr span style font size undefined we believe adopting integrated soc should something team can approach stages s our siem solution available flexible tiers while our mdr adds fully managed protection layer top integrated secops capabilities span br span style font size undefined much like rapid7 s integrated security operations platform rapid7 mdr connects exposure management detection response one cohesive offering backed unlimited data ingestion incident response vulnerability asset risk context inform accelerate investigations while full visibility incident response provide predictable value customers span br span style font size undefined our tiered approach both offerings gives resource pressured security teams option begin capabilities they need today add them over time spending less time building maintaining integrations more time investigations span br span style font size undefined many our 11 000 customers told us simpler operations faster time value they looking we believe integrated security operations emerging category reflects this span p h2 importance open platform h2 p span style font size undefined we also understand need our customers use their existing technologies our open platform approach allows our users connect any security data tools they already strengthening security through shared context automations workflows our goal make existing tools working well you become more valuable instead redundant this philosophy enables analysts see complete trustworthy picture across tools saves teams stitching together data separate sources span p p style direction ltr span style font size undefined we honored recognized leader this report we continue deepen our integrated approach deliver we believe market needs span p p style direction ltr span style font size undefined read full report span href resources gartner magic quadrant integrated security operations center systems target self span style font size undefined here span span style font size undefined span p p p p style direction ltr span style color rgb 64 64 64 font size undefined em gartner magic quadrant integrated security operations center systems angel berrios kevin schmidt eric ahlm 24 november 2026 em span p p style direction ltr span style color rgb 64 64 64 font size undefined em gartner registered trademark service mark gartner inc affiliates u s internationally magic quadrant registered trademark gartner inc affiliates used herein permission all rights reserved em span p p span style color rgb 64 64 64 em gartner does not endorse any vendor product service depicted research publications does not advise technology users select only those vendors highest ratings other designation gartner research publications consist opinions gartner s research organization should not construed statements fact gartner disclaims all warranties expressed implied respect this research including any warranties merchantability fitness particular purpose em span p",
+      "ts": 1796279613.120709
+    },
+    {
+      "norm": "hypertext mischief language hacking html sanitizers this post i ll show you i attacked fifteen popular html sanitizers we ll start clobbering native dom functions then overflow html entities until sanitizer falls",
+      "ts": 1796279613.1207113
     }
   ],
   "seen": {
     "00939d404edad11cb4a04cccec6762565cc98845": 1795996089.1093373,
-    "00f02abc8d6cd6e1aba33fb3debb7778b1739d90": 1795657221.0792973,
-    "00f16364aca5121da606274afae98b8460e6b116": 1795625782.6268647,
     "0109f789cb007359d7ea8c37d4816112683eb545": 1795710874.29696,
     "02f6355ad4351729891b73acd6b9333a24423c3b": 1795878806.407859,
-    "033d307e115d45d4e9773992813f2e65dc5ace19": 1795657221.079201,
-    "03bfba8ed46b931be289975d8c3ce7dd651ac6e3": 1795657212.6340241,
-    "0462a009389551913a989a85fea3cb2e3ecc7762": 1795625782.6268115,
     "04e7535e61e612e78ea250399339944f742d819c": 1795965378.8490727,
     "04fe40120dba23f2bd3544d19f4b77af6b98615e": 1795710881.1239514,
     "0557f7261de71d6ca94c8d1de90ed82a8ffa8228": 1795878806.407872,
     "05f4c13650df3f7cb2e3117d98034dd5e6fac36c": 1795796420.845349,
     "067d05994f709bb8d4aa218d2fa8d9da70685d0b": 1795965378.84906,
-    "06c1e93c19995b3e24e4c04d84184b8c783e4731": 1795571971.5701272,
     "0715aeece2c5ea7745e65ba4a3c5e1e985844283": 1796064070.638768,
-    "071baccf87e53920ce4479fecd37e0ebbb0e5a67": 1795657213.7390077,
     "07547d58b9a1af12e16f067cbaafb344e2c2a20e": 1795743245.3059714,
     "09be57be38cc6ef0df6167bbfc72c641daca307d": 1795965378.848994,
-    "0ab00b40e01f0da8ee78bceb0ea35d82e8c537da": 1795657221.0792422,
     "0afff1bd7381c891be7894f37560f3e2c49ba8c9": 1795996089.109313,
-    "0b94ce10b8ce9ccb21b39efe71d9f5262553bab1": 1795657221.0792108,
     "0b9ffc93e9802d289cf39369b2c8c06316b4caa2": 1795965378.8490644,
-    "0bc0f9692115f3dda0b529fcaeb7094d1bfc9d48": 1795571971.5700543,
+    "0ba856e8574e74f064a6d12b95c6707557a93214": 1796279613.1205778,
     "0d46526f733bfcef7fbe287dda6e970d79563bc9": 1795996089.109485,
     "0e2edf667d8db4658ae68dd4a498915965afa1b8": 1796175323.0940404,
     "0eab1f6043c37736df99ad90dce3ae154c455025": 1795996089.1095963,
     "0f625bcdfa97d28044241e77304b9303ca7cadbb": 1795908436.0863128,
     "101af1ca8d1b00b2de05fe470e2e6abaf310f360": 1795965378.8489976,
     "10bc282c54eecba43dcbd8f50684053b02e68099": 1795796420.845393,
-    "10fb0624836f77b39cd489cf02332718e87e774a": 1795571966.407956,
+    "1264dbf91ab382fa94c332d902b63975580f88fc": 1796279613.120669,
     "132069b85b8fd69723de65ffad33b2c60985ea10": 1795965378.8490825,
     "14b3e60e10f9bd9572591bf49b883be5a383e3a1": 1795710881.1239464,
     "150f8fb5544609cd323c005a2f2dd8698ea5faaa": 1795743245.3059747,
@@ -2176,7 +1731,6 @@
     "16c64913506b4d36668489f550bb87015ae61399": 1795828481.7509735,
     "16f17e0f718480e7d3328f05399de3da4fce6e90": 1795878806.4077792,
     "170cd467c630bfa77ba05953b8a786a7c597be35": 1795828486.4785223,
-    "17a805c0d69ce85842a9e8ad5114fed280c02cc7": 1795657212.2973292,
     "17ea7e9dd6a3abc4bf21a13b555c614004f09868": 1795710881.1239285,
     "1838248a60d9044040f647fbae585a096108889a": 1795828486.478541,
     "1857708e01dda10ef98346efa7797561d7757f56": 1795743242.8379042,
@@ -2184,13 +1738,11 @@
     "1b6528cb525ca35ccfe4c6de278bdda1b74f925a": 1795878806.4078288,
     "1b9a8a65371896be23f074ed303d9c6f5511e71b": 1796175323.0940018,
     "1c0fdc3979bbc9ce51dece15fa93e252bb7aad91": 1795743245.3059595,
-    "1c7c6dd2f39fa172476a890f3c7ab98cdf630386": 1795657221.0791671,
+    "1c7c6dd2f39fa172476a890f3c7ab98cdf630386": 1796279613.120709,
     "1d4b67e404ea5230e0df44c12e73e8f97f6140b3": 1795828486.478505,
     "1d57aa7ac03a11fd8535c166345d58b718d368a8": 1795710881.1240206,
     "1d721fa902295cc1323e6b897f6a88f97bec8dd8": 1795965378.8489847,
-    "1dcff8c3a6af7d2cfc3a98badf22225c4bc31144": 1795657212.4980872,
     "1f490d1f9d9ea49812304a76ba492ccf4fbd7438": 1795743242.4992063,
-    "1f4ed50ff466708fd00941bc5dc7e76ce7e80f5d": 1795571971.5700912,
     "1f8f175397bff05317092523c892fdde31c28a1a": 1795878806.4078228,
     "1fe5c6c3b7969d24933f7d046688a6ba935006fd": 1795796420.845396,
     "2269ea7d3413edeec97499cf3a5a88841237acdc": 1795743245.3059835,
@@ -2199,84 +1751,69 @@
     "235c84100afc4ae3b9ccd89a91578144757e0f11": 1795743245.3060012,
     "235c91400cfbaf46a7a35f37019f6ad6387ff483": 1795878806.4077833,
     "23ec231ca044747f3873909bdc6d0926432aac6a": 1795710881.123955,
-    "243e0059920153212f33b0562bc47ef3288b7a49": 1795657221.0791805,
     "24755a352d3db0870291b01911ace38663240799": 1795965378.8490143,
     "248ec7d99c83bdb0c901937a64752ab40014dfd0": 1796064070.6387382,
     "24f736113b681609c62f22ebfc8fb226cf623fbb": 1795743245.3059323,
     "250a0b74db7d26da7e35d8832c74a3cf35757d6e": 1795908436.0863037,
     "2512a65d290b11c25bfcaca26768ab4de75906d8": 1795710881.1239445,
     "253aae07f4b890d130bc6ef863c4dd3181e3f166": 1795878806.4078429,
+    "2551ca6d0cd617ec58876b65261a5448af110224": 1796279613.1206725,
     "259243c742ec04c69f1278cd6e81d64241dcaf1d": 1795908436.0861826,
     "2607e0272e790e8e2781a539b633aa8571a58043": 1795908436.0862024,
     "26752a98fd125cb4bcc6201aff7b40fe398eebfd": 1796175323.0941627,
     "2735ba7149f5684227923a9ce6a8923b09d81d46": 1795965378.8490665,
     "273c692ec6e6b04d20171f7a5dfd62ba812ccb64": 1795828486.47851,
     "2778b393e63471997b0074f9fce946641cb7ebab": 1795796420.8452888,
-    "27ab83f28f4ea068de5b4e4eb55bd572a3572f78": 1795625782.6268559,
     "27b4ee16aef662444d519ed9053b66df11e55431": 1795908436.0862188,
     "27c41b73faa55f9a6fcfc364af82b78b5125e4e2": 1795710881.1239655,
-    "27e5f548c7a1914c936edd9d899ec1b83a05191d": 1795657221.079217,
     "2810027585c5f3b558764b60c6a3d31c978637c2": 1795878806.4078326,
     "285e5e3adefd95da7e27ff2731d0a0708e78a194": 1795908436.086276,
     "29d3645f74b2fb62019c008fd15a049e20450764": 1795908436.0863166,
-    "2b3b00025b682204905c002381cb71575b7fbd71": 1795625782.626806,
+    "2a44dbc0dd25e06ca91549cf868a4b90eafdbfbd": 1796279613.1205654,
+    "2ac7b8431027f163341ae9a9f5f0e8b0fd2a0a16": 1796279613.1205986,
+    "2b66ce5fd055624e212b2cc0e844b3669de2fc68": 1796279613.1206343,
     "2b7352fc235caa799a9de49924e0b6431ae6ff49": 1795996089.1096156,
     "2c3a16c81fa1a351b907fa90c6eddb13774a7c75": 1795908436.0863013,
     "2c4db8477b3222d5a1c6ab0e6f18739884ea1ce3": 1796064070.6387417,
-    "2c5ffa47fb07c421dd4a2674bf357af35b5e6891": 1795571966.5870576,
     "2cde4a64c5deb9d2296574f35a5dc78fd30c0cbf": 1795743242.4986835,
-    "2db8a6398bacd1876d08b32e21d603a3a460ff28": 1795571971.5700672,
     "2f52955775c1bf95ac04f20864e0ad96a12b5a97": 1795908436.0862453,
-    "2f99e3ac2673fbf0d387a05e0656d885a3bfbf66": 1795571971.5700502,
+    "30a100876d15bca4e203f311441967bb60f5699d": 1796279613.1206124,
     "30a43f231a877acd479f58881357908d335008c2": 1795796420.8453314,
     "31063f2ef695ea4e325c501d7bc1a2a14e6c92ba": 1795878806.4077907,
     "3394969024a064534a22cd189ae2f9023bf4e7c3": 1795710874.3269362,
     "33a6571603207c4b1180488f5b569ab622bed882": 1795796420.8453867,
-    "340d85abf6ad1ed7387adcd0b4b7d43aee91ba68": 1795571966.6035922,
-    "341390730f1c688353c782eaa3ae2e898e025cd0": 1795657212.571895,
     "34ba075e7282f4eab10296adac5eb32d6cfb3b1c": 1795796420.8453376,
     "35aed7f27fbb0710a0b6e764ce2aa825cc104949": 1795828486.4785192,
     "35e5f1497c5f1f3fa49e22f83190a2a931cfb682": 1795878806.4078395,
     "36ca70b15eec0f2f0b6157c281131ded2fc96ef8": 1796064070.6387172,
     "37c0e3e1926b305e1a0576eb03ab4118406f6e94": 1795965378.8490853,
     "37e152d36e89d0cb7aa087d4c17f9e4bca40e88e": 1795710881.1240015,
-    "3885183f32787fc75de247a540aae987362048bf": 1795625775.6321516,
     "3938612a0f4f8bb2be3420e76bc375975b20af17": 1795743245.3060036,
     "3980562478a3e8d9c95597711de72accea486ca8": 1795710881.1240234,
     "39f07fa6d531f4e0d677190ca2a7fc9916e2aa0d": 1795908436.0862312,
     "39fdf0945f5febab2eea89071eeb50933b27a30c": 1795908436.086242,
     "3a7b569916d745088cd980262bd427d2a8e7886f": 1795908436.0862975,
-    "3af40c4a85b0797c3eb01aa61b39dbc420834e6a": 1795571966.4034164,
-    "3b5d7b12b89d1b4ddf830f8f65063f467e783899": 1795657221.079109,
     "3b6a51103bfae25be68d30f23111518e435ce9ed": 1795878806.4078083,
     "3b8939cd6e35c1ec377db330038c1bc291ca7eb2": 1795996089.109353,
-    "3b8d0a7e0d039061990501c93311eaf6d379dac0": 1795571971.570048,
-    "3bc6f96dec950b6c538d3b939f8979345f5551a8": 1795625782.6268735,
     "3bcfe28890c2f531a9ce83c084f21f43a16e83fa": 1796175323.094144,
     "3c3eab5ceb3d840cde407e2b8e8121a1d4565916": 1795828486.4785318,
     "3d382cf2ec8f53747a0aac1b653fb2f53aa00bc0": 1795710881.1240475,
     "3e6c0975b1398ac2d67467d1e01fc92947c3fe41": 1795796420.84534,
     "3e6f4335ce749d6c237aa4c8e42c360b84b4f664": 1795996089.109663,
     "3ed3a3d15d3e9c82e7b0d93108da4ae7d1418017": 1795965378.8490765,
-    "40127dd3512489a1ee2816e2727c5213a29c3374": 1795571971.570139,
     "4057ced6d5b2467393aad90e35258ca56a5322f6": 1795965378.8490696,
     "4088b82c9d863903fb40a4711199016ed18337a0": 1795878806.4077747,
     "415efee3262bc9c4f8d56f428d88073eddd13943": 1795796414.620279,
     "420627cd7e6f59c1f32c0295c223bfabc74b389b": 1795710881.1239698,
-    "425c4a1ba1c04310eb49c58f3b2dfe20d467c4a9": 1795625775.2616742,
     "42756c94ced72ba9d16f5d252dd70a363d595982": 1795743245.305963,
     "43aaadeab2e03e4ff1608a8b78212b277b4daa35": 1795908436.0863059,
     "4400201e3866f7fb5783368136d99534f990b031": 1795908436.0862522,
     "4458a1356a35b744a453b294fa6f7cb5b1d98275": 1796175323.0940995,
-    "44ee8f3c74836845ce9f7efd96dcf59a098ce606": 1795625775.6620567,
     "453a571c3295ab4cc781fa4c1a142b5055249570": 1795828486.4785447,
     "457c08cf27ea6f55daaa92093832e77f774d9c0b": 1795710881.124016,
     "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17": 1796175323.0940862,
-    "45c257ac25c83e0531f470db2a54a81351a4ae76": 1795625782.6268625,
-    "46a6b0b05c4e07c03ac32f0ba1310154e357fe1a": 1795571971.570075,
     "471ea8bf94e66bbd6c9c8820b9baf983a9f0e45f": 1795965378.849043,
     "47ba8e3fb16d19ceb5d99c400960b915701f4daa": 1795796414.4932337,
-    "484fcdf422c34538054c56f5b7ef89bd3ffd574f": 1795571971.5701048,
     "4895aa5a5bc0ae7469699a085f1a837d767096fe": 1795796420.84532,
     "4939d779215ebe123ffe4167ccb0b9ab5d9834e6": 1796175323.0940573,
     "49bf8b366c47018c1d1bdf4296ebe734f0161304": 1795878806.407787,
@@ -2284,11 +1821,9 @@
     "4a82d3723014bbc05656bae6b2362971365b86fa": 1795796420.8453124,
     "4b0b066cf2183599c19dbe010231e0d77ef3f9f0": 1795743245.3060055,
     "4cb02bd8a6c62d99066577301c301bde1435f276": 1795996089.1095808,
-    "4cbe3e561c3f35f040a2c4776836709add4eea66": 1795571971.5701187,
     "4d7b5a0ac0d3bce1ff3ee6ac1ebc0bd30496c23c": 1795710881.1239424,
     "4de0291cd7ca7ce3d67f4cba285c632dc6ad4ed4": 1796064070.6387658,
     "4defc6085564e56973a419d3190b9c9b5dcb5912": 1795710881.124033,
-    "4e594d410ebb9bad601dd75910c51e3772a745ff": 1795657221.0792878,
     "4ebef484f948ffe8d0a74f8c9b8e1327d9c05512": 1795796420.8453734,
     "4eda8a69789bd7de99fbe55b3abc668ca124b44c": 1795965378.8490045,
     "4edbe985a48969b71d82955f18d6e1076ad74fdc": 1796175323.0941038,
@@ -2296,110 +1831,76 @@
     "4f678ae197795f077ce3bb070ece653b2a9be521": 1795996089.109394,
     "4f6871e5459b91806832a5e6b0c94bc18e3a8c14": 1795710881.1240563,
     "4faa48c4d2141f7b0d0f386fe6b08fbb421a7b8e": 1795908436.086228,
-    "4fcf01c31362b2a5aeace6c0feb06a6ea52e3571": 1795657221.0791724,
     "5059ec0f3c16021c61e241c7de92d8d2f280b3cb": 1796064070.638747,
-    "50a53afadcff1570e97a2013a4ab46cdb75c8e31": 1795657221.0791297,
-    "50b8b790f8a4be80b8196e829902ea3da2cc216a": 1795657221.0791523,
-    "510cee7774af189cbeb0de9b466e148ee4dd5f8b": 1795657221.0792823,
     "5166107a9cd14637c053ce8e8b4cf0f8568445d6": 1795710874.670211,
     "51b990c242d91df7ba96a64e5a1bf2e763a8f83a": 1796064070.6387725,
     "51c4c7d388fa4f2103299440015d76f3311d625d": 1795710874.267398,
-    "5265d3f089dfd72e2ff0f11180179b7e2a4ce12f": 1795625782.6267304,
-    "53b9a53ef0e17be9dc6f9afc99ae7a3fa857860d": 1795657212.5552688,
     "54225f4d777eefefbb7b3cfc88b0e713b99db542": 1795743242.6279511,
     "542b70b8a5d0bee51f11b7e61d0fdf16cdc6fc6a": 1795996089.1093686,
-    "55044eb187059b942f9c54eb44a4b5a2de4d659e": 1795657221.0792332,
     "55646f42a8eb453022117612584e1d09a4d8bad4": 1796175323.0940533,
     "55d6c9d3c5f8106a88c132355fff30d812bd37c0": 1795996089.1094747,
     "564b5565654ac5627cb372e4a6ea82c6975d933b": 1795796420.8453424,
     "56700f399dd97d1fb8e58efd09a746f99b929316": 1795996089.109528,
-    "57a9de6dd6412718cef07e984cbdd63c6a06ff67": 1795625775.1647024,
+    "57a9850fb89b46f6bb63a23029af2bbdab217a90": 1796279613.120661,
     "57d7ee05b83fd99b83a2b542f9deff0faf7ff559": 1795996089.1094344,
     "585001b1978a5c70adf9fbc807efee8d407400fc": 1795996089.109637,
     "59d2b6c637bd386983d3b94ed46c4dd1a6f639e3": 1795878806.4078548,
     "59d3b792db4808309500ec4bf219261dbb8146d5": 1795710881.1240535,
-    "5a7ed17eceba38beb8b2ee9fd2dd3a78a73d3a2b": 1795571971.5700083,
-    "5aac1dca0d010c41baf6c08fcb23692a3c5297a8": 1795625782.626779,
-    "5ac4f0994107ce752d7d7622d374ef1e4dec64cc": 1795657221.0792067,
     "5b3aeaed159198441c086289332cef23af313bdc": 1796175323.09407,
-    "5baa8b1de0f5b58e006644983d95f3ce6e82cd48": 1795625782.6268165,
     "5be14df72cefaec084b390b06d38baa6a84ee51e": 1795908436.086216,
-    "5d8223f882df762548cb02cded6ee9a0fff1fef9": 1795625782.6267457,
+    "5c32c385d42843f9adabdbcc65b2be8de49d04e0": 1796279613.1207035,
     "5dce1fd3db2e084020fc7590368a6183a51ba29c": 1795796420.8453648,
     "5e1864f847996e4dfc3bc78390abc987e686cb10": 1796064070.6388037,
     "5e65458c080e91267d0d5359c69d2ff72f032850": 1795743242.5475578,
     "5e84e990510ace5b35cee4171b01eced1d7ed07d": 1796175323.0940826,
     "5f2037864b2f69b178914b0d63c953678c9f5531": 1795965378.8490255,
-    "5f76ac4f7ca9daa35c16ac0f8572ed56afb66c87": 1795571971.5700629,
+    "5ff0b7e6e14b44a1a7ff67821183fc96e5086773": 1796279613.120693,
+    "60e1c15d254672036552357a98d883897f8740c5": 1796279613.1206033,
     "61209818faef07ea6e793b7ac04dc4dfbcc55276": 1796175323.0941465,
-    "616fb406810300540156046978f550eab29ee77a": 1795625782.626858,
-    "6197daa3a7d91a289bc91d988630b578116dbc2d": 1795657213.4819324,
-    "6204a0dc325c8346c48042af3f8c962117636214": 1795571971.5700574,
     "62401e0e429c10c81d36ce5458d4d4d275bf6f9d": 1795796414.6073945,
     "628a6d7c0f13861d1477647e5478bc7093c3b38a": 1795878806.4078639,
     "62ce00fb3a46f09e9f54ccff53721b2beff8e5e7": 1795796420.8453586,
-    "6352ff872275d62b72050e9358a3446ffaa78f48": 1795657221.0792654,
     "63b84b48fd3c5f6c48ee30c27d7d54e9dd86da2c": 1795908436.0862222,
     "63d6d101ab6d43606bbab6e3a5eb767d75134938": 1795908436.0862906,
-    "63da0c2dc0919fd6fd74839aa07bc9e06a05505b": 1795657212.3265233,
     "64d50fdadf54371642d40616abff6a5f6e0cc17b": 1795710881.1239734,
     "662466985d9efc929e758ac381203d7f3704b1c5": 1795878806.4078119,
     "67114ad22bf7c88cb55fe0bb18ad732accfa685f": 1795996089.1095624,
     "6723a0685732526685fa76079525c19a7dad09ff": 1796064070.6387632,
+    "67b632145e3e6801b1fb404cac4e5817e2d010b5": 1796279613.120685,
+    "67fd707758cd174c255ac005f702f67285f098ed": 1796279613.120706,
     "682371bfbe60c49426922f808c89b48271c976bb": 1795908436.0862381,
     "688d34085c16818f44f54f4fcb2ced49ab68f449": 1795828486.4785123,
     "69311314e8504d77659ef8a5ca807456dba32627": 1795710881.1240058,
     "696ee508e20b6acef3f2a9bd16b256f101de4ff3": 1795908436.086259,
-    "69ed5c83614580b15aefdb5fb8176f452c5b1eef": 1795657221.0792997,
-    "6a20b92f56aabfaccd806d65462d467d27ffcd59": 1795625775.8063197,
     "6a366f3553a6751cedda01bd0b0ea0fb5068bd7e": 1795796414.7879791,
-    "6a6218931c47e3bcac727e5784dd5092b74b142f": 1795571971.5700378,
-    "6a8ceb0f7d1b2b646cb423a51ec5471a97682734": 1795625782.6268034,
-    "6b48789d1147d2db041ea3e7c8c60470438f4520": 1795571971.5700727,
-    "6c2509d76cccb4111a725ef84c204c90e4e1a421": 1795571966.6203046,
-    "6c270107d3982041e8ea470aeac3e0a9fcf00edc": 1795571971.5700457,
-    "6e0f77f6356c21fed890343c3ce4279c16f5b53b": 1795657213.7209263,
+    "6ac03b793036b6e7c6d347382b3800ddd690e1d7": 1796279613.1206307,
     "6e5dcf12da7136311195fbbf9d7e5aa5f80b37ca": 1795710881.123908,
     "706168821faab9b6177f02e77122ca0de5483422": 1795796420.845362,
     "70746d6279dbb67e6df6964c6904bbe70a45e046": 1795965378.8490074,
-    "70f66acc3de798b1e8aebeffe425a3fdc3d9e77e": 1795657221.0791364,
     "71178773ef2a8420359c1d4d351308176115b3fe": 1795743242.6398675,
     "71189ac539a86087eb46f4c50badb24999ecafc2": 1795743242.56314,
-    "7194980f82683f60aafe36a7ddae4cfdb91a2cb2": 1795625782.626842,
+    "716b629ae1cd79d0f096404e2a9938fc642ee3bf": 1796279613.1207113,
     "72366b3fa03c2c2b39e0104786af43490f672682": 1796175323.0941083,
     "72cf1a5347d22a6298f4f8f7e969795e732d4dc4": 1795828486.4784923,
-    "730e7d1302c4fb712eaf14770689cdd71afe5850": 1795571971.5701313,
     "7398662a36a5555addf361e8b68236de73509a92": 1795796414.7567017,
+    "74203c763715972eabb3ca7130e6cc832a129aec": 1796279613.1205883,
+    "7505260436ac52847e597f8c1f222e8353c93323": 1796279613.120626,
     "7533c27b713da02023d8a9210a151c6f18634895": 1796175323.0941303,
-    "75d3be5138a980218ac0be841fd1b1c41bc2af8e": 1795625782.626722,
     "7682e78b06954e1f781ff8ffee07b349268d8673": 1795965378.8490112,
     "76edafc19f9cbb7b510fbb2c7d92c9834edae195": 1795710881.1239982,
+    "7713251e8a62058ad2b39279f9ea9236fbaaa6ac": 1796279613.120573,
     "7813c8af0ad22a07737f4d55d7d20134d665748e": 1796064070.638709,
     "78394b2e6b36c2856a85b2231c39ddee2611e7f0": 1795996089.1094024,
-    "787f32d48daf3d015521afd5c894ba81508f2cd6": 1795657221.079269,
-    "7918b8a639b8200f5dbf2978f3cda8f201c3c142": 1795657221.0792584,
-    "791c47d89313efa4dccbd56c89ddf50fa9e04205": 1795625782.6268463,
-    "7920d805fc06a1e5be11cc2d96dc8f869d0b98ed": 1795625782.6267498,
     "7968afa19ba35d1b7fda1ce946ad61a21ce02a5d": 1795908436.0862074,
     "796c0101f860286d3645861aa2df208b2728257c": 1795710881.124045,
     "79e5efff7a0beb615aa71dfaaef624b686559119": 1796175323.09409,
     "79e897c47e9dbb7f2389b63cd0849329f8036a3c": 1795965378.8490796,
     "7a1027e259c912e34964a89b19e0b87b4df05e46": 1796064070.6387217,
-    "7a5ea8907df3325df2b736973863d8715fe200c3": 1795657221.079186,
-    "7a838ed8ae47bc482d6cf8dfb04314b42d7e0285": 1795625782.6268697,
-    "7a9820f50893d3e02e58744f464c19b0baf37903": 1795571971.5701087,
-    "7aa694effe302302adfd73613259cfc0cf9181f8": 1795657221.0792618,
     "7b714952d08e1b2f46e75b0142d68e0750dd4bcd": 1795796420.8453226,
-    "7bb089ac45e5adb87c1510472312f70f252ea9d3": 1795625782.626854,
     "7bcb8213c83158e2286088ac4f6bf5bec3bac647": 1795710874.6042366,
-    "7bd6d5785093a8de947788c77ad467a7c685264c": 1795571971.5700831,
-    "7c0a3009349718ceb44dadac8c8a33300127ca75": 1795625782.6267629,
     "7cf301393d67c6299da148c7953c6601b3ddcc6d": 1795743245.3059778,
     "7d080f99d57f69e096e5cf6f4ce8a3888cafc0f3": 1796064070.6388009,
-    "7d08c2d9b473a589813a77fecbcbc8a44ee2294a": 1795625782.6268506,
-    "7deeca46c74df398bb41313cb74d5a3b3f8d9f4a": 1795625782.6266882,
     "7eecf551fade765e01cf73aae99f32029f860a13": 1795965372.952541,
-    "7f8f5938b05b8fb09cb5989b3424cce45d1dc6c6": 1795571971.570043,
     "7fd544ad9b708b44e3c57ec263e15d50a1e0bfb1": 1796175323.094066,
     "7ff5ebdf54049fd1f5d5e7fa998ca6f9adcd0506": 1795908436.0862796,
     "80364be63be75b7d462c22521767fceb862da6c5": 1795878806.4078617,
@@ -2408,23 +1909,18 @@
     "82627ad424902f8a418092d1e5d7be4912ef7677": 1795965378.8490167,
     "82b76084c3aaddba0be3cf30ffb44c2f0c9468ae": 1795828486.478517,
     "82d038c6d3891970c3968660dfbd5db07474f964": 1795796420.845384,
-    "830c2e13c09821d1256bf53547474286d7aefc10": 1795657221.0792377,
-    "8368f9805644f450674f566d2bd5b16dbebcc80a": 1795657221.0792513,
     "8399c78e0a5412620c1efad39b556856389d2f13": 1795743245.3059661,
     "83d130e7ba9f7dd16780b5aa051506c65599588d": 1795996089.1094174,
     "843f0669e299ae9eff18305452439ad13fe5651e": 1795965378.848981,
-    "84415312a0a78762e9cb6c8117b1ef800987351b": 1795657221.079214,
     "8447ac01055b9cd819a0a9d9601c0dc0fdc09419": 1796064070.6387973,
     "84ce059e91edb9373fb257200f42a3b405b22f46": 1795710881.124009,
     "84f25e4640741573dd033d194ca91a8f2e9263e2": 1795710874.3111439,
-    "851806c24f2db9aecccdcbba5a09b5d4b717bf2e": 1795625782.6267955,
     "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5": 1796064070.6387248,
     "862c3998dd63db20fc587cc4bab2e79caf66eb79": 1795828486.4785361,
     "875b913eba1346d0c8a0f2ec4485d9df21c7322c": 1795796420.8453703,
     "888ac6df2541e040f6850424b735d007a1d325df": 1796175323.0940785,
-    "8a279dc693833480afe3ad55d0955a6de7438ffc": 1795571971.5700603,
     "8a658780d3dc38b36afb1d77808a1108ec359c01": 1796064070.6387913,
-    "8b2cb28d05e4a91616928a2c05eff84cb150b08e": 1795571971.570123,
+    "8a8baed46bfa9103fac1fa3e320651b541d792c5": 1796279613.1206074,
     "8b62149719af4472f4a087a556d7f7b40188d309": 1795828486.4784946,
     "8ba2d9ec8f472eba11f53579ab3243b3da26171d": 1796064070.6387317,
     "8c3b50d164d98c781c40f207a1cf560dec425d1d": 1795878806.407794,
@@ -2433,35 +1929,27 @@
     "8cbae16fd0fae88524c7a1b3c04e56a04b3d390e": 1795796420.845325,
     "8cc5ccfba0addfc92f2cd97ac599b2973d93fb4c": 1795996089.1093829,
     "8cc63523ba5cc823e0bacb794ebf0f847f4aceca": 1795710874.2043667,
-    "8ccc41c61f1c00576031dfa3ca2bbb0ced0ac6ff": 1795571971.5700881,
     "8cdc4a0f74c83bb256d98b7cb3f31c2e65c9d9c3": 1795743245.3060129,
-    "8ce0cc79424e6d1e0d0d1a4274e938ea57ff2bc9": 1795625782.6267874,
+    "8d4b2b40e6cc5566604746ec7ca9e4d5c7ab9fd4": 1796279613.1206417,
     "8da90d79db748e752ff79e03df72a30b62aba233": 1795908436.0862558,
     "8faee352256ff8141405afd97d20839786caf18f": 1795996089.109676,
     "902d6957376bbec600da1aa287baf9da33c16289": 1795796420.8453343,
+    "905f3d1b942465d4f0075ed0e79e899291f3a6e6": 1796279613.1205823,
+    "90ac76e5f96e3e84dc3ec47c1c87a5b8e3449ddb": 1796279613.1206903,
     "9120781a14c58da1587a01fe18010dfc48cbf840": 1796064070.6387494,
     "914614ea47461908b4a841a861ffdcb01d5484eb": 1795965378.8489878,
-    "916629091cfddbe48c7acf6f31c87aab6c816739": 1795625782.6268601,
-    "918174e4844d2ee2ad6859b0be88e279e4246edf": 1795571971.5700777,
-    "92db407f26f0f4fe1a03a98d7dda6310ebc38d98": 1795625782.6267912,
     "93138fbb4db250e2f971440df834d5bcb0c62785": 1795878806.4077659,
     "9327bd5edc1203684233a98db4101deb0ce7b189": 1795878806.4078043,
-    "9364f9baac682a403f1c97475f193825c3bbc7d9": 1795571971.5700803,
-    "93821c2ae5ea2679a988dc08f5e590487a0464e3": 1795571966.2183022,
-    "9398c1750b17f9c48394c3577673a74745c22807": 1795657221.079147,
     "9500df075a9b45c20ed054106945e659fd708de8": 1795908436.0862625,
-    "9514da96b5bda19d65a54e9c017ab0a5fa7c746d": 1795571971.5701354,
+    "9527c27fd7eccdf2ff0f6d715e0bed0a4f83f192": 1796279613.1206753,
     "9540e50fd11062048f2dd63c4f4e6754844f049d": 1796064070.6387517,
     "95e1986b820d2a3404c1e1596549fd8d6659dd46": 1795828486.4785147,
-    "961cd313ea29ecc0215c175aebde1f1ce7d8c0d3": 1795625782.6268756,
     "967a6a914dcf3b177071647af43573947c7fd18b": 1795878806.4078007,
     "96edb4ed0f1cdbb3104e477ac86712a99137cdad": 1795796420.8453066,
     "975d13cf6e538b4f95d6891d645443dbbe00f067": 1795796420.845315,
     "977230ccbf62a3c16276075d006790011b9ceb13": 1795710881.1239614,
     "979b01f6c50a4258cbac6fd7568463336a0ed883": 1796064070.6387143,
     "97af748c920c757d93267b44d1a074e0326465cb": 1796064070.6387353,
-    "97df8d95478773eb49f474b574bb5dfff36f5aea": 1795625782.6267097,
-    "97f2b8403b125bf917d378d0d7f5f3a0bd4b9de4": 1795625775.4762194,
     "98404916e851bfd9b47a9ca80a6d08e4e11d490e": 1795710874.3256118,
     "98bf0c432201829aa93454caacc9e3e4d52a8b95": 1795710881.1240356,
     "990aec26a9f01ad4f79e35dce900410bd945c39e": 1796064070.6388092,
@@ -2476,18 +1964,17 @@
     "9b2dca1639f78a8aa66d231c4d5e5f6434d3f27d": 1795828486.4785,
     "9b7a0cbc311dee811f3caed8e923b009f4e82509": 1795996089.109545,
     "9b9f66e814c29bdd06a36e3490c2be2083349707": 1795743245.305969,
+    "9c6ad30951f8f939b0940d402767cfccbaeefe1b": 1796279613.120541,
     "9f03b9c501b63676eb87bac46d9306e44efb18b0": 1795908436.0862496,
-    "9f62b2f4e8a2aa0bb138fa0eba41e87440ccf9a9": 1795657221.0792792,
     "9fc65d67c866b6acd6b3a108c24f9d23649b1bb4": 1795878806.4078658,
     "9fef03c442c03373dfaf22186697fee84a98e05c": 1795710881.1239913,
     "a0100a52ea63eb06a3ccd12f8df4dd4f2ff50cd3": 1795710881.1239946,
     "a1419924eb78745cb5c24942a9e9787611d62f20": 1795878806.4078572,
-    "a22c2fb34164449118082000d70b57715a101609": 1795571971.5701134,
     "a235d02d46e2e2aa45d21ebcf4aa483040105e42": 1795965378.8490496,
-    "a3b682ce25929f59a70755ff21888af15a4dd6e8": 1795625775.1404803,
-    "a3cef9df02f8e3a4a83e0ac88f494493e90ea7b1": 1795657221.0792758,
+    "a3ec891cb2cd13a01fbb152de2c6697b612028e5": 1796279613.1206877,
+    "a442a697928faf5d77669465bd431ffe378fadd4": 1796279613.1206212,
     "a44ba87e2d30880e2e4a9d4e6f17f57fddaca8ec": 1795796420.845402,
-    "a726f2ce6dd2d51bdda4071abe0e503c03568e7b": 1795571971.570086,
+    "a496ac4bfbd02c26970c7579e42dea5fe17e626e": 1796279613.1206517,
     "a731319ae302ffd3ffffa01ec066e4adfb6e1621": 1795828486.4785547,
     "a877d9e96dc90632a7e672e9b952089c7269f592": 1795996089.109521,
     "a87887de0fe6255868457ae68ba36b01460650af": 1795996089.109626,
@@ -2496,26 +1983,20 @@
     "a9aa37ceddf16814c33589d65029bbf5bd1bb0b3": 1795828486.4785075,
     "a9c6a0863b5f39e8291ee2f4e6479c3c87885dbb": 1795878806.4077966,
     "a9fd8af64558c12fc2e4251ec6eb4f70c6e6868c": 1795965378.84904,
-    "aa9ce3deb1b1916cd72b6db468bfdb6a3b6a70b0": 1795571966.2789578,
     "ab8d628f7d0e613ebc0a0c5c92acdaef1a8a2006": 1795965378.8490462,
-    "acb83eb85e45fecb8e569ccca6f1d4021cc65123": 1795657221.0791912,
-    "adb18ca6aea028ca5b727bf87934998b11744b97": 1795571971.5700648,
     "ae06ba599eea8d5e45874457c3a28873547c7eea": 1795796420.8453295,
     "ae177087e50378cf600739ac630fc0dbce56a68d": 1796175323.0940619,
-    "ae79bb5847a54156003bef0891eb3468789db506": 1795571971.570034,
     "af019f17e205a1c0df9bb4ecda1dae31dec52b15": 1795908436.0862832,
     "af157714ac71e6ee57728677fbbaa53107a1e3d1": 1795965378.848991,
     "b01b1ea281284cc621c245e5a0ccf12235ce59f5": 1795996089.1094904,
     "b05bf7cff1fded1c7218862ab861ddf401d4beae": 1796175323.0941272,
     "b1f8c189922ad99d22f819efa7f6dd2b2b50f7a2": 1795996089.1096053,
     "b1fc74a6628a0ef6928f38fe95d833b7c4130952": 1796064070.6387196,
+    "b24fbf898bbade2b9e1962adbb1e9b8d4e55fd08": 1796279613.120683,
     "b28a7578eae029d34fa8c5fe7fbfb548a5c96170": 1796064070.638756,
-    "b2ec86257c9b955b049b09110bfd90f963dde1a0": 1795625782.6267262,
     "b3373dbf23b1cabe4f99184200e68b3774b96b3e": 1796175323.0941179,
-    "b447149dad63dad449b9eb78afaf20670b17ebb0": 1795571966.3991418,
     "b4b4304da4422384e266394e8c3de0bd9f2724f7": 1796064070.6387117,
     "b4d165a3ec28bc9b05c1a2689e12410cd8bd186c": 1795796420.8453808,
-    "b553306139f1bb9de110142c86a5faa6e6bcf857": 1795571971.5700955,
     "b5722418d9196b1dfcc416f6bd55ed525ae7394f": 1796064070.638761,
     "b577802c68fd64b5428b8659131d3d447b046d06": 1795996089.109573,
     "b66418eba9c48f7d033398e7a482dbd2999c6a7f": 1796175323.094074,
@@ -2526,34 +2007,27 @@
     "b831fe007cf6ea926ab4788e70667643bc72b217": 1796064070.6387792,
     "b892b9f7a4b76dc037e3fae8a7d341e5c52c957a": 1795965378.8490224,
     "b9185c6623af1243103b3a993feef15b7935963a": 1796064070.6387851,
-    "b93540ef2a5b4c4cdc073858bb9e89669e5792a0": 1795657221.079176,
     "b955104ed90db8b9dc43fb60016d50787be45659": 1795796420.8454053,
     "b9da9e97a20605cdab6c480e7c6ec597acf88437": 1795878806.407848,
-    "ba36bcaaae494012d3e28899cd5ca812c883adca": 1795571966.2547042,
     "bb379b79e74f5c02b7ef93b8c32dedec64fc4386": 1795710881.1240265,
-    "bb4d635f16b764f2f41db42d8ba3ec0f402ff52d": 1795625782.6267672,
     "bb9d1e6ae5622ebde36cb5a3bbeac01f9c2dad06": 1795710881.123949,
     "bc50902c68c93efe5d5fd5f669ecce257e2efbe2": 1796175323.0941575,
-    "bd8fc62460121290fa5dda7c2b62e9dc15681d93": 1795625782.626814,
     "bdb8539dd7eb8068b560e9c73616e1f06b0646d6": 1795965378.8490334,
     "bdba96d745bb1de4cf58d45103d05a73d9d8c087": 1795796414.7567399,
-    "be8229fa86883728f7873a0f1b48b774a13c45c4": 1795657212.4386845,
-    "be87bda488bc7271067db4030c9af7528179aa2b": 1795625782.6267173,
+    "be34730964e6aa0b4be81a1f3842a6d4221bbf99": 1796279613.1207006,
+    "be3ee2adc242329a876163b8777bc76a1e098a59": 1796279613.1206985,
     "bea59d177fac977faa6c7a1357d83ab957f0048b": 1795908436.0862997,
     "bff2e56745526ee1b421a828c3bd31117a2dfce3": 1796175323.0941389,
     "c030311d199a580377bdc83cc27f772e96e42de0": 1795965378.8490577,
     "c0ff4a7ff77afe9e8fac0e0d40471ca83304e429": 1795710881.124039,
-    "c2d9c9d48347efcec074920f0e1b12c72d7745a2": 1795625782.6268005,
+    "c2da0661d962c5821e9dbc6ab0d0aa001cc68ea5": 1796279613.12068,
     "c31168ebf53521e3d88c7d9463756ce0f8ee4aeb": 1795710881.1240506,
     "c33ac200edb1beb10e6a7b4724c7c44483a55b63": 1795828486.4784894,
     "c39fbe2f26b949843506e945d3e8d0e54dbae445": 1795710874.668446,
-    "c3c6570192bbc54d428a1afaf848655ef7fc0353": 1795657221.0792902,
     "c4a071a7daa265b63b8e6d4e20058bb98c987d7c": 1796175323.0941412,
-    "c4d26819484090cd2d2630c0adfc9be1f059f279": 1795571971.57007,
     "c50ded1a2a68b762e7e6479175b0bc0713382e66": 1795796414.5710902,
     "c51ad7ce4d32c740ba96cbb49a26c02450229f44": 1795796420.8453553,
     "c54ea2e1916fd0aa3f13ca41aca0d4bcf6b05744": 1795996089.1096847,
-    "c5599644421883df76515a3f1b22650dce0b2d79": 1795657221.079285,
     "c6c1a2cfdffd0836556f9522416b35191c9efa80": 1796064070.6387587,
     "c8dcb609d0f845c79ff42668e76f8ca4f571db98": 1795908436.0863104,
     "c91957f1152d9adb234c80e993f44c8d37b2c8c6": 1796175323.0941133,
@@ -2568,42 +2042,28 @@
     "cb8ce7babd6edd260266e93a4796e0472aaee733": 1795908436.0862727,
     "cb8d7c0fa36772afd0b83af001e68a5b45eaf311": 1795996089.109409,
     "cbac746d95f97a530b20656252bd7485e4e05f32": 1796064070.6387746,
-    "cbfae604540527224b37841e9d4e127bf2a7ac69": 1795657221.0792546,
     "cc0f1f97276ebdca3430b91a69181521e4951adb": 1795908436.0862694,
-    "cc24de6d6f59e2ec69da17b285779de6e8e71da1": 1795625782.6267536,
     "cca2595a4842309021f45cd1622694cd9071760d": 1795828486.4785514,
     "cd4d25c27a801ea8db0953bfa0e87e2e15bb7300": 1795908436.0862114,
     "cd8d05ecd6132949a1eb7a0c7453147b7824fb63": 1795710881.124059,
+    "cd9801a52dabaa4b87d649f7bcd91a7ec5d65664": 1796279613.1206164,
     "ce2362fa272a2dc24fb12c5c84b77e345a05a3dc": 1795828486.4785616,
     "ce48c7fb264138d8526b6009cee06bae56ced506": 1795965378.8490198,
     "ceba7551bef304a7a0e28a70f5711cf19db73799": 1795828486.4785478,
-    "cebfa689962e40ae4aa673bb67a48a0bde04deea": 1795657212.5739934,
-    "cf1fbcf6d08fbaf02b4418ba2db931a5a091d604": 1795657213.7478516,
-    "cf58cd9a4a424f826eec211c2541d1cb9b303b72": 1795625775.1443315,
     "d03a4b25546f4b4e9d6015d543fe9697b6120273": 1795710874.5578356,
     "d0c7e186c7e0b5aa7b63bcec5d5c2c89703a01c5": 1795743245.305981,
-    "d0e888ada6d9aed92345d86aeb94f456798c3695": 1795625782.6268375,
     "d20cb913632d0a35f0e5d077baa71ad3b191ead5": 1795828481.4072154,
     "d2fa6f8b0d0492be90aaf377ba299666ebf61e03": 1795996089.1095388,
     "d3028c21fa9237701430fd3617006a6eeca6a372": 1796064070.6387057,
-    "d30b01c02498baa619b24bfee8700b2a9b210953": 1795625782.6268673,
-    "d365ad8c28621b792032804e051c206ca7e82222": 1795657213.5467212,
     "d408505cc55d4fae6ac09f1518ac12113c67606a": 1795743245.305987,
     "d4928ad1f97d3afaed7f3a7f81693208a0acfe9f": 1795908436.0862954,
     "d4db2aefae0632f5227e2eb7b7c19dab2640ddd9": 1795996089.1095521,
-    "d503225d5fa3cd2811d7e6920e86e1081639d9ec": 1795625775.7133532,
-    "d52512d72b3d3b7a077f5d8c7317f602c5f4e0aa": 1795657221.079196,
-    "d52cc031d711c026493b7f5b6ca748c88c16b4af": 1795625782.6268084,
-    "d56e350274591a1f299f494eb395ea663474b300": 1795657212.63594,
-    "d58e1f007a51618c210e5719fc74128b045bcd55": 1795657221.0792923,
-    "d5ac8eaeba7bb330c0105b72b1e30c3f979105b8": 1795657221.0792286,
     "d5c84e81656fb962c8f1de9244b94456064028e4": 1795908436.086308,
     "d5ce378b68b4fc319be47e7115bc04950d907043": 1795996089.109345,
     "d6540924f307e1884305eb8e5c4007373e1acd64": 1795878806.4078526,
-    "d69aa4764b0e673744580a8d1b3396dca349fcf8": 1795625782.6267715,
-    "d7189d82e7107784a24cf3d51333681c09af2745": 1795657213.7018926,
     "d7d1043ff4ae8fc68cad2b02aa66db307bc3c73a": 1795796420.8453898,
     "d8346a01fb6e259fd6028316ac6ad927117bbddb": 1795908436.086225,
+    "d872f2acc57e13534cc255df1d90e98ca1a2faac": 1796279613.1205933,
     "d8fdc080c2df91a1f096fe446eb6de8069a1fd70": 1796175323.0940948,
     "d903612ff256e76603be29b7fa385bf3a2285801": 1795878806.4078503,
     "d9ac136d5ea3fc1ed85c914c0713a3204cb7bc9e": 1795965378.849088,
@@ -2612,37 +2072,34 @@
     "db1a54711dafb14ec328c41c1e5df2a4f3a5a70c": 1796064070.638754,
     "db33cb156dadb0538e6dea46edcb78d44cf56001": 1795878806.40787,
     "db4a5f90bd411011e1482cb089fbfc8a81c62f08": 1795796420.8453274,
-    "dbfa2402c895a28e92f60af81923a189c1129e3c": 1795657221.079142,
     "dd168b1ec489e2d23474f811bbe090c915f5af9a": 1795710881.1240125,
     "de81157016f8e4745571120a206c6babaa32ccc6": 1795796420.8453994,
     "df8ba2ccaa168f0ba41caebfec66ddb71b4400d3": 1796175323.094045,
     "dfb731a444878dea4944aa46ca49e3eba47f2764": 1795743242.5875883,
     "dfc6b41c88bff18a8b8293d0e9afed7f4735ffe7": 1796175323.094152,
     "e0bf93ab8a32087afa156c6cdfd87b0d8fd76081": 1795743245.3059533,
-    "e13089d7b52c9b0ab8e2544d47704920f8ffa59d": 1795625782.6267579,
     "e13b1aaf2514922af9dc9836b30b5f06b869c430": 1795878806.407846,
     "e168d8cd5d4449eb6224cafdafce084307c6c5f5": 1796175323.094149,
     "e16fac9bbbbd758a720e741130353b08b887d9f9": 1795996089.109362,
     "e1ccd20a1f2efd3ce9fd92cf224b6bb1c470934e": 1795796414.7568073,
     "e293edf88b4e665582e4e4d2e4dbbbf16acc1837": 1795878806.4078193,
-    "e2a24e43ecaa9dbdf8e674dbc18a2c6638192f9f": 1795657221.079247,
     "e2f902d5bc1856a8c8b9d933c3a84b9523052226": 1795965378.8490365,
-    "e3a24527dd73e527c85c15bc3991429e598484d3": 1795657221.0792723,
     "e51dcba7db603e1602f19e42c19f6aa11c55f8dc": 1795710881.1240296,
     "e5adadfbe555bd99940d95f651ac6c52e29af63e": 1795965378.849031,
-    "e7c273fee4ffb165da5da8671107729b1312019c": 1795571966.2741117,
     "e7cc222a91a1def902f05d41ad42c856f9a58e26": 1796175323.094124,
-    "e80b4dcf40c84199884d8c54a770daf55cfa232e": 1795571971.5701425,
     "e81487fa4f9ec74d385caa1aa68f19f514a53675": 1795710881.1239252,
     "e8786a8927fc2dd34e803814493bef4ea2569cb7": 1796064070.6387768,
     "e9579899f60ddf7f4f917cc0eae03b289baefaba": 1795878806.407771,
     "ec26f962ff25cd198335e6497857b1e669e67c54": 1795908436.0863147,
     "ec3643e6e571f139f492aaeef4ed8e9301134ba1": 1795828486.478503,
     "ed17a99845d931be69606d1d5e127f178803732c": 1796064070.6388063,
+    "ed47d5ee052b3322b5c919fa1af7d6decc6cf52c": 1796279613.1206663,
     "ed56aac972a34714f093e6cd4c0a20c0eb948898": 1795878806.4077458,
     "eddd0da598237743b87cbe005a3a2d00cc08c8e3": 1795796414.7200189,
     "ee489c450398a6f513339110ace745adb0389439": 1796064070.6387274,
     "ee8b1c5bd7a18200fe4ad789124e8e0008d94f96": 1795743242.8511903,
+    "eec77e5451bcd1844ec852ad95bfd20f8a54cd98": 1796279613.1206777,
+    "ef4d767e00547c993c92d793bd86b6666fa7a39e": 1796279613.1206555,
     "ef90db223412a48c19ab44e8a31ac966dc09b167": 1796175323.094049,
     "efd756497fadcc757eeaab2bf1ab7e7531c33245": 1795965378.8489492,
     "efdcd7b00458ccae9869c510fb70f87668ec3948": 1795743245.3060107,
@@ -2650,11 +2107,10 @@
     "f2444df018d924bc0af531fbd7b0048d1f345052": 1795878806.4078157,
     "f2639c17d104783566e0a11caa78e83a95203518": 1795965378.8490279,
     "f265b1eec071c3d32a9b3ca3638e1cd644ab5682": 1795965378.8490624,
+    "f3ba7d464c87861949ed850d22145003598fa04a": 1796279613.1206474,
     "f3d31e5642221177b7956a000bb97b22be58feef": 1795828486.4785283,
-    "f44f10d640ae762a3cc2bcda2683388121e0dd36": 1795625782.6268718,
     "f47629903492395c7746c7eef3d8d616f08e50ce": 1796175323.0941327,
     "f4a18e057393d37eb3bbc89fa8119a25f69f83f1": 1796064070.6387815,
-    "f52a74730bc13a7af74fd63ade58ee0bc5093268": 1795571971.570041,
     "f551d4b4428a649d8a62a4fbcb26f20f0c37b842": 1795878806.4078364,
     "f5eee8a53f92f417c6d6cc2e2d8c4f292803e41f": 1795710881.1239316,
     "f6be75e34064927e9fe7279f2fc86a4ffbd5fc9b": 1795908436.0862658,
@@ -2662,11 +2118,10 @@
     "f801b63416003576b83c33b346b14dcec9f51f50": 1796175323.0941207,
     "f8b8d197f12b086db619ea4feac9aa08ce87734a": 1795878806.407868,
     "f9571136225a9842f042061a9cb90077eca66636": 1795796420.845368,
-    "fa0a237534a37b498f65f68613b3313045df114e": 1795657221.079295,
-    "fa1f50764b02803d80a051eeeb069f453801ea4b": 1795625782.6267834,
-    "fd7cfcb10974823fe8fdadfb29fd61d76fb991cc": 1795571966.3146725,
+    "fc59b51b0b5da0d11f3d5c2fecbd8b2a184b131c": 1796279613.1206956,
     "fdb0dea9bccbba02b19a693d109f897254876725": 1795965378.8490553,
     "fe5e955290a45ae5c82102c203c7a90cbf5e6762": 1796064070.6386886,
+    "fe698d9f7d2b0d96f1073f020b40f4dfef221060": 1796279613.1206636,
     "ffb1310ae17ec04df7bed98e810c28c3903d71a7": 1796175323.0941362
   }
 }
