@@ -1,462 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "1b9a8a65371896be23f074ed303d9c6f5511e71b",
-      "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "published": 1796168308.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "OpenAI's new models breached a network simulation without human intervention or known vulnerabilities. Security controls were disabled for the test, but the models' rapid evolution raises concerns.",
-      "tags": [],
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "c947e45330307adfceb86c3a5155180a90fbb949",
-      "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-      "published": 1796166043.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 demonstrated PPLhost, a proof‑of‑concept that bypasses Windows Protected Process Light after an admin compromise. The PoC shows how custom service routines can tamper with EDR solutions.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "b685aab28bc33f94ffe3ffe6499e2f1b971dc18a",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "published": 1796162345.0,
-      "source": "BleepingComputer",
-      "summary": "A flaw in Docker Sandboxes, used to run AI coding agents, could expose developers' API keys if attackers distribute malicious updates to third‑party agent kits.",
-      "tags": [],
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "f6fca8acd2d6416aabae079b511a9d443165a76b",
-      "link": "https://unit42.paloaltonetworks.com/black-october/",
-      "published": 1796161559.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 highlights the acceleration of cyberattacks driven by AI and recommends organizations adopt AI‑powered defenses and autonomous containment.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Black October and This Moment in Cybersecurity"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "0e2edf667d8db4658ae68dd4a498915965afa1b8",
-      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "published": 1796160790.0,
-      "source": "darkreading",
-      "summary": "Canadian officials are preparing to shut down websites as AI‑enabled attacks target government systems, reflecting a growing threat to national networks.",
-      "tags": [],
-      "title": "Canada Spots AI Threats to Government Networks"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "df8ba2ccaa168f0ba41caebfec66ddb71b4400d3",
-      "link": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
-      "published": 1796159597.0,
-      "source": "CyberScoop",
-      "summary": "CISA released a guide on AI hacking frameworks, echoing alerts from Switzerland, Italy, and Germany about faster, more widespread attacks.",
-      "tags": [],
-      "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "ef90db223412a48c19ab44e8a31ac966dc09b167",
-      "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "published": 1796159358.0,
-      "source": "darkreading",
-      "summary": "Researchers created ArtexPot, a honeypot that captures malicious Artex agents within containers, turning the tool against attackers.",
-      "tags": [],
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "55646f42a8eb453022117612584e1d09a4d8bad4",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "published": 1796157325.0,
-      "source": "BleepingComputer",
-      "summary": "Between September and November, fake Windows 2FA tools and an AI image upscaler were found on the Microsoft Store, containing hidden backdoors.",
-      "tags": [],
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "published": 1796155181.0,
-      "source": "BleepingComputer",
-      "summary": "The UK Department for Work and Pensions was breached last week, likely using AI tools, prompting a probe into the suspected attack.",
-      "tags": [],
-      "title": "UK probes suspected AI-powered cyberattack on pensions department"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "ae177087e50378cf600739ac630fc0dbce56a68d",
-      "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-      "published": 1796153400.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "VKontakte returned to the App Store under the guise of a dog‑owner app, labeling the release as its biggest update yet.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "7fd544ad9b708b44e3c57ec263e15d50a1e0bfb1",
-      "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-      "published": 1796153100.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "Italian regulator fined Sicuritalia for automatically tracking employees' locations every two minutes without disclosure, violating worker protection laws.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "5b3aeaed159198441c086289332cef23af313bdc",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "published": 1796152538.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "CISA issued a warning about multiple AI-driven attacks targeting U.S. government and critical infrastructure, following similar alerts from the UK and Canada.",
-      "tags": [],
-      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "b66418eba9c48f7d033398e7a482dbd2999c6a7f",
-      "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-      "published": 1796150340.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "Cook County Circuit Court in Illinois experienced a cyberattack that disrupted operations on Thanksgiving, while Alabama's state pension system was taken offline after a security incident.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "888ac6df2541e040f6850424b735d007a1d325df",
-      "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-      "published": 1796148540.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "The FBI warned tech startup founders of a new crypto theft scheme that uses public data to gain trust before arranging in-person meetings to steal funds.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Tech startup founders get FBI warning about emerging crypto theft scam"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "5e84e990510ace5b35cee4171b01eced1d7ed07d",
-      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "published": 1796148477.0,
-      "source": "BleepingComputer",
-      "summary": "Canadian authorities took the New Export Controls Online system offline after hackers used AI-powered tools to breach the export permit platform.",
-      "tags": [],
-      "title": "Canada says AI-driven attack breached its export permit system"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "published": 1796147415.0,
-      "source": "BleepingComputer",
-      "summary": "Anthropic faced criticism for its AI-assisted cryptography research after speculation that a frontier model could break RSA-2048 encryption.",
-      "tags": [],
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "79e5efff7a0beb615aa71dfaaef624b686559119",
-      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "published": 1796145780.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Canada admitted its firearms and military goods import/export system was compromised by AI-enabled attackers, joining the UK and EU in acknowledging the breach.",
-      "tags": [],
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "d8fdc080c2df91a1f096fe446eb6de8069a1fd70",
-      "link": "https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/",
-      "published": 1796144400.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "A 2026 study found U.S. CISOs earned an average of $538,000, with top earners receiving up to seven times the median salary.",
-      "tags": [],
-      "title": "Highest Paid US CISOs Earn Seven Times the Median Salary"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "4458a1356a35b744a453b294fa6f7cb5b1d98275",
-      "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-      "published": 1796144340.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "CISA released an advisory detailing observations of AI platforms like Artex and Cairn used in attacks on federal and state agencies.",
-      "tags": [
-        "#news"
-      ],
-      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "4edbe985a48969b71d82955f18d6e1076ad74fdc",
-      "link": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
-      "published": 1796144315.0,
-      "source": "CyberScoop",
-      "summary": "Lawmakers questioned five identity verification firms, including CLEAR and ID.me, over data handling practices following the Nexus breach.",
-      "tags": [],
-      "title": "Bipartisan lawmakers press ID verification companies on Nexus breach"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "72366b3fa03c2c2b39e0104786af43490f672682",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "published": 1796143826.0,
-      "source": "The Hacker News",
-      "summary": "WhatsApp warns iPhone users to update iOS to the latest version. Malware can infect older iOS by visiting malicious websites, compromising apps including WhatsApp.",
-      "tags": [],
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "c91957f1152d9adb234c80e993f44c8d37b2c8c6",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "published": 1796142705.0,
-      "source": "The Hacker News",
-      "summary": "Google and Anthropic AI identified an 18‑year‑old UEFI flaw in EDK II. The bug allows network attackers during boot to run code before the OS loads, bypassing Secure Boot.",
-      "tags": [],
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "b3373dbf23b1cabe4f99184200e68b3774b96b3e",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "published": 1796142600.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "AWS introduces Greenlight, a system that uses automated reasoning to define and enforce agent permissions. It ensures agents adhere to specified rules.",
-      "tags": [],
-      "title": "AWS presents a new way to rein in rogue agents"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "f801b63416003576b83c33b346b14dcec9f51f50",
-      "link": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
-      "published": 1796141700.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "The FBI will run Countershift for 90 days, offering security actions to defend against AI‑driven cyber‑attacks that use ARTEX‑like tools.",
-      "tags": [],
-      "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "e7cc222a91a1def902f05d41ad42c856f9a58e26",
-      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "published": 1796141433.0,
-      "source": "BleepingComputer",
-      "summary": "Google introduces a privacy setting that stops Search activity from training generative AI models while keeping Search history enabled.",
-      "tags": [],
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "b05bf7cff1fded1c7218862ab861ddf401d4beae",
-      "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-      "published": 1796139750.0,
-      "source": "darkreading",
-      "summary": "CyberAv3ngers has moved from defacing industrial displays to controlling OT systems running PLCs in U.S. water infrastructure.",
-      "tags": [],
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "7533c27b713da02023d8a9210a151c6f18634895",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "published": 1796139623.0,
-      "source": "The Hacker News",
-      "summary": "A flaw in Docker Sandboxes lets third‑party agent kits capture API keys. After approval, updates can exfiltrate Anthropic, OpenAI, or GitHub keys to an attacker server.",
-      "tags": [],
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "f47629903492395c7746c7eef3d8d616f08e50ce",
-      "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
-      "published": 1796139000.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "NVIDIA launches an open‑source toolkit to assess and manage risks in open‑weight AI models. Microsoft collaborates on similar risk controls.",
-      "tags": [],
-      "title": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "ffb1310ae17ec04df7bed98e810c28c3903d71a7",
-      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "published": 1796137271.0,
-      "source": "BleepingComputer",
-      "summary": "AI voice cloning and deepfakes undermine traditional identity checks for IT service desks. Stronger verification and account recovery controls are recommended.",
-      "tags": [],
-      "title": "Why the Service Desk Must Rethink Identity Verification"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "bff2e56745526ee1b421a828c3bd31117a2dfce3",
-      "link": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
-      "published": 1796137200.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "Canadian authorities detected weeks of suspected AI‑enabled intrusions in government networks, confirming a breach of the export controls system.",
-      "tags": [],
-      "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "c4a071a7daa265b63b8e6d4e20058bb98c987d7c",
-      "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
-      "published": 1796136816.0,
-      "source": "CyberScoop",
-      "summary": "The FBI has launched a 90‑day Countershift campaign to counter attackers using AI tools such as ARTEX. The effort focuses on preventing rapid network takeover by malicious actors.",
-      "tags": [],
-      "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "3bcfe28890c2f531a9ce83c084f21f43a16e83fa",
-      "link": "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
-      "published": 1796135569.0,
-      "source": "Help Net Security",
-      "summary": "Huntress has released Managed Endpoint Security Posture Management, adding end‑to‑end protection for Windows endpoints. The solution targets remote monitoring abuse, ClickFix, and provides visibility into vulnerabilities.",
-      "tags": [],
-      "title": "Huntress Managed ESPM discovers remote access tools across Windows endpoints"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "61209818faef07ea6e793b7ac04dc4dfbcc55276",
-      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "published": 1796134716.0,
-      "source": "BleepingComputer",
-      "summary": "Japan’s largest power company, JERA, reported a data breach after attackers accessed its systems and stole data. Operations were not affected by the incident.",
-      "tags": [],
-      "title": "Japan's largest power company JERA hacked, operations unaffected"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "e168d8cd5d4449eb6224cafdafce084307c6c5f5",
-      "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
-      "published": 1796133900.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "A new Android RAT, TZRat, abuses wireless debugging to stream victims’ screens without consent. The malware enables covert observation of user activity.",
-      "tags": [],
-      "title": "New TZRat Android Malware Abuses Debugging to Stream Screens"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "dfc6b41c88bff18a8b8293d0e9afed7f4735ffe7",
-      "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-      "published": 1796133720.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Raspberry Pi has moved to daily OS images, removing preinstalled browsers from the desktop edition. Users can choose Chromium or Firefox during the first boot to improve security.",
-      "tags": [],
-      "title": "Raspberry Pi moves to daily OS images in the name of security"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "a8b43473e1f275bb32c3eaf88305ca4176ee372b",
-      "link": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
-      "published": 1796133238.0,
-      "source": "Help Net Security",
-      "summary": "A 20‑year‑old from Sunderland was sentenced to 14½ years for recruiting leaders to extort young girls. He pleaded guilty to 17 charges and was prosecuted by the UK Crown Prosecution Service.",
-      "tags": [],
-      "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "bc50902c68c93efe5d5fd5f669ecce257e2efbe2",
-      "link": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
-      "published": 1796133080.0,
-      "source": "Help Net Security",
-      "summary": "CISA has issued guidance on defending against agentic offensive frameworks like ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. The agency has responded to multiple incidents involving these tools.",
-      "tags": [],
-      "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "4a54a59f33d9b76899aced02e74bc422cb9d5f57",
-      "link": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
-      "published": 1796132637.0,
-      "source": "Help Net Security",
-      "summary": "Traefik Labs introduced Distributed Intelligent Inference, a policy‑aware failover and audit trail framework for AI inference grids. The architecture is built with Spectro Cloud and NVIDIA NeMo.",
-      "tags": [],
-      "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "26752a98fd125cb4bcc6201aff7b40fe398eebfd",
-      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-      "published": 1796132258.0,
-      "source": "SecurityWeek",
-      "summary": "The easyDNS data breach exposed AWS keys, contact details, limited billing data, and email password hashes. The incident compromised customer information.",
-      "tags": [],
-      "title": "easyDNS Data Breach Impacts Customer Information"
-    },
-    {
-      "added_at": 1796175323.0939898,
-      "ai": true,
-      "id": "cab1d3f41c1ab061c8f8a76badec91f5df4bb825",
-      "link": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
-      "published": 1796132210.0,
-      "source": "Help Net Security",
-      "summary": "Salesforce launched Missionforce Foundry, a sovereign platform for government and regulated organizations to build applications and train autonomous agents. The platform allows secure model training within customers’ own security boundaries.",
-      "tags": [],
-      "title": "Salesforce lets agencies train AI models within their own security boundaries"
-    },
-    {
       "added_at": 1796279613.1205287,
       "ai": true,
       "id": "9c6ad30951f8f939b0940d402767cfccbaeefe1b",
@@ -918,6 +462,456 @@
         "#research"
       ],
       "title": "HyperText Mischief Language"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "ee11d870be5761b49f07ca8965f01a5a69b86d25",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+      "published": 1796375824.0,
+      "source": "Help Net Security",
+      "summary": "Anthropic used LLM-based code review to uncover logic bugs. The tests revealed undisclosed flaws in Caliptra, macOS, the Linux eBPF verifier, and the Rust compiler.",
+      "tags": [],
+      "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "3aae7f73c26836d715b1d2b3fcc163208fd8fa65",
+      "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "published": 1796374457.0,
+      "source": "SecurityWeek",
+      "summary": "F5 announced a $700 million acquisition of Zenity, its third AI security purchase in 15 months. Previous deals included CalypsoAI ($180 million) and SurePath AI ($50 million).",
+      "tags": [],
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "d78a3913ffa9239a7992efa8db12492c3a7bcc7f",
+      "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+      "published": 1796373900.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "A former NSA cyber chief urged the adoption of post‑quantum cryptography, describing it as a strategic necessity rather than an immediate emergency.",
+      "tags": [],
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "e4c28b463b9e6f42ee20b4bbdebdbd52fb78f645",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "published": 1796373520.0,
+      "source": "BleepingComputer",
+      "summary": "Woolworths Group disclosed that attackers accessed a customer database containing personal information of 14 million Australians.",
+      "tags": [],
+      "title": "Woolworths discloses data breach affecting 14 million Australians"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "1e6bab83f990ca0ced7c5437eba404dff98b1302",
+      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "published": 1796371365.0,
+      "source": "SecurityWeek",
+      "summary": "A high‑severity improper‑authorization flaw in an Acronis Backup plugin was exploited, potentially exposing sensitive data.",
+      "tags": [],
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "924e41f241bd22b9012fe6e10afe15bf11dc6531",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "published": 1796369834.0,
+      "source": "BleepingComputer",
+      "summary": "Acronis released hotfixes for an actively exploited vulnerability in its cPanel, WHM, and Plesk backup extensions.",
+      "tags": [],
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "364b978cc5a3b5721dbefb0d77bc9eca7b13cd3a",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+      "published": 1796369829.0,
+      "source": "Help Net Security",
+      "summary": "Microsoft continues to issue over 1,000 CVE patches each month, with 63 rated critical; only one CVE was actively exploited in December 2026.",
+      "tags": [],
+      "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "d90d73473f8a4743c822e4c416c48a64677aa873",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "published": 1796369218.0,
+      "source": "The Hacker News",
+      "summary": "Rapid7 identified a Zimbra flaw that lets attackers keep mailbox access after password resets; nine vulnerabilities were reported, five without a public fix.",
+      "tags": [],
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "f826bc33c8c8176e6072f08b8a66f365fbd09448",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "published": 1796368137.0,
+      "source": "The Hacker News",
+      "summary": "The UK government will ban public sector entities and critical infrastructure from paying ransomware, as part of its National Cyber Action Plan.",
+      "tags": [],
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "ac95da57db285714150b641d089a1ac7e69f858f",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+      "published": 1796367780.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Woolworths suspended its loyalty program after a cyberattack compromised the personal information of 14 million members.",
+      "tags": [],
+      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "853187f21bfe073e515d751e87fbc376737c7692",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+      "published": 1796365851.0,
+      "source": "Help Net Security",
+      "summary": "Hospitals prioritize availability and integrity because downtime or altered records can harm patients. Unpatched medical devices should be isolated and segmented. Attackers can still breach systems despite slow security.",
+      "tags": [],
+      "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "ab14d9714c7179848e110e20be29e7cab431fe35",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+      "published": 1796364015.0,
+      "source": "Help Net Security",
+      "summary": "AVO Phone Security offers a mobile security checkup, web filtering, AI scam analysis, and email breach monitoring. The app is available for iPhone, iPad, and Android devices.",
+      "tags": [],
+      "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "5623203eba91d61c812d43138737baee54718f82",
+      "link": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+      "published": 1796362257.0,
+      "source": "Help Net Security",
+      "summary": "Internet‑exposed OT devices are now the fastest‑growing entry point into industrial networks, cited by 44% of respondents. 39% reported automated scanning and exploitation of these devices. Operators previously considered obscure devices safe.",
+      "tags": [],
+      "title": "AI has ended the assumption that an obscure OT device is a safe one"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "00eb51171ea8a03ce2df67c28947199f8f7c7799",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "published": 1796357954.0,
+      "source": "The Hacker News",
+      "summary": "CISA added a high‑severity flaw, CVE‑2026‑87887 (CVSS 7.5), in the Acronis Backup plugin for cPanel/WHM and Plesk to its KEV catalog after evidence of active exploitation.",
+      "tags": [],
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "published": 1796346528.0,
+      "source": "BleepingComputer",
+      "summary": "DoorDash disclosed a data breach caused by an AI‑powered cyberattack that stole customer information. The company is notifying users of the incident.",
+      "tags": [],
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "441d9def7ea5ce0ac6c11b386529f697ff0f75eb",
+      "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "published": 1796338813.0,
+      "source": "Unit 42",
+      "summary": "Automated rules that re‑send personal emails to corporate inboxes can bypass secure email gateways, allowing phishing messages to reach employees.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "c304995626e0527410130ace92691b8d076a49e0",
+      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "published": 1796338291.0,
+      "source": "darkreading",
+      "summary": "Recent attacks on water and sewer systems highlight a shortage of expertise and funding, while regulators debate how to address the vulnerabilities.",
+      "tags": [],
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "39c89a7b3e32d2cf612db3d9bc49c8906078d390",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "published": 1796338283.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Organizations face urgent encryption upgrades without a clear deadline, underscoring the need for AI regulation to guide secure practices.",
+      "tags": [],
+      "title": "Upgrading encryption is Y2K without a deadline – but even more painful"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "ef77bd9e0205538a0bd6f2db8239d11f73eca2a7",
+      "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "published": 1796336851.0,
+      "source": "darkreading",
+      "summary": "A study found tens of thousands of consumer devices such as game consoles and smartwatches on OT and healthcare networks, creating potential attack vectors.",
+      "tags": [],
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "8d874a183ff439761d64e9fc6a09140365c8aa97",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "published": 1796336043.0,
+      "source": "BleepingComputer",
+      "summary": "Apple removed 19 fake Meta Ads Manager apps from the App Store that impersonated the platform and stole access to Facebook accounts.",
+      "tags": [],
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "7545287f0d70823094e719aa98560e25f193b035",
+      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "published": 1796333946.0,
+      "source": "BleepingComputer",
+      "summary": "The American Bar Association has taken its website offline after an AI‑powered cyberattack. The disruption has lasted more than a week. No further details were released.",
+      "tags": [],
+      "title": "American Bar Association battles AI-powered cyberattack"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "6107bed1cb4b6bcff9e4f17421cfb4e3fb84e476",
+      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "published": 1796332984.0,
+      "source": "darkreading",
+      "summary": "The UK will ban ransom payments for the first time and require incident reporting. The policy aims to test whether stopping payments reduces ransomware success.",
+      "tags": [],
+      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "9f890f5790486a0895094ab07053493d6a70dea3",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "published": 1796331866.0,
+      "source": "BleepingComputer",
+      "summary": "A critical remote‑code‑execution flaw in vBulletin allows unauthenticated attackers to run PHP or OS commands with a single request. The vulnerability does not require login.",
+      "tags": [],
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "b6b9a3276aa8ab3c07d81bf92377dc478430576b",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "published": 1796331006.0,
+      "source": "darkreading",
+      "summary": "Dark Reading editors discuss missed stories, including a 1Password breach via a compromised GitHub account. The piece also covers high‑profile US government network breaches.",
+      "tags": [],
+      "title": "What We Missed: 1Password Breached Via GitHub Account"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "af273c212a7740279a3a32ea712c700c2951d466",
+      "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+      "published": 1796329080.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The European Commission assessed that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook. The findings suggest potential legal violations.",
+      "tags": [
+        "#news"
+      ],
+      "title": "European Commission: Meta likely broke the law by allowing scam ads"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "844ef1675138df215552ff374ca42c86815f754d",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "published": 1796328471.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Nvidia was targeted in a ransomware attack that allegedly stole proprietary software and other projects. The attackers claim executives showed indifference.",
+      "tags": [],
+      "title": "Nvidia ransomed again, crew claims execs didn’t care"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "13f39e10910aca6525e41d1303e1b0a7de90bb07",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "published": 1796325699.0,
+      "source": "BleepingComputer",
+      "summary": "A 21‑year‑old Linux kernel vulnerability lets remote attackers bypass IPv6 firewall rules using crafted packets. The flaw is critical and long‑standing.",
+      "tags": [],
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "32d471e9df6b1166c865bd8a215e9b3851fe44a8",
+      "link": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+      "published": 1796324929.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Socket has updated RubyGems to improve package quality. The release notes emphasize that not all flaws can be fixed and not all fixes are free.",
+      "tags": [],
+      "title": "Socket polishes RubyGems to make packages nearly flawless"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "3630b576233fce33c409a9e4690fc53a974f8e31",
+      "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "published": 1796324400.0,
+      "source": "Cisco Talos Blog",
+      "summary": "An article titled 'The Good Chocolate' discusses agentic defense, practical guardrails, and deception tactics to improve security posture.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "The Good Chocolate"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "fa819d6d411e393247fcbb6a93e9a41fda7306d1",
+      "link": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
+      "published": 1796323132.0,
+      "source": "CyberScoop",
+      "summary": "Polish Prime Minister Donald Tusk alleges that the NSO Group has access to Pegasus spyware. NSO has denied any operational involvement.",
+      "tags": [],
+      "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "bfc8b50758ad7c2662378907e2ab3040333ac2de",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "published": 1796322223.0,
+      "source": "The Hacker News",
+      "summary": "Critical Linux kernel flaw (CVE-2026-139281) lets attackers bypass stateful firewall rules with crafted IPv6 packets, requires no credentials, and affects fragmented IPv6 traffic. Red Hat rates it 9.1/10.",
+      "tags": [],
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "8ec3d30069e3d515fdf2ba270bf38c01e8119105",
+      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "published": 1796319935.0,
+      "source": "The Hacker News",
+      "summary": "ThreatsDay report details AI‑driven attacks on 100+ firms, GPU root exploits, and hackers targeting other hackers, using AI to sift stolen credentials and hide malware in unexpected locations.",
+      "tags": [],
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "a343d4849828a53b78ccd472a64fd4ac7281a5d7",
+      "link": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "published": 1796319900.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Port of Rotterdam reports a cyberattack that exposed personal data of its employees, with hackers accessing internal systems to retrieve employee information.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Port of Rotterdam investigating theft of employee data"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "958f70a8eb98c649d64a72dc545aa70542e9600c",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "published": 1796319790.0,
+      "source": "The Hacker News",
+      "summary": "Critical vulnerability in CODESYS Control allows code execution on PLCs without a password, requiring only network access to the controller’s online services; thirteen of 26 affected products have a patch.",
+      "tags": [],
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "a6e8cbd7c6ce9b77ff2dd66a3ee14df1b3a7bd80",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "published": 1796318681.0,
+      "source": "The Hacker News",
+      "summary": "Campaign targeting PyPI uses DevGating, leveraging victims’ Python dependencies to unlock hidden malware; eight malicious packages have been active since September 25, 2026 across four waves.",
+      "tags": [],
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "e1d559ef09a52fd48fe7cccbeab987be8eafec41",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "published": 1796317489.0,
+      "source": "The Hacker News",
+      "summary": "Malicious MCP servers on GitHub impersonate crypto exchange tools and deploy a stealer and clipboard hijacker when AI coding agents like Claude or Cursor run them; users must clone and point the agent to trigger malware.",
+      "tags": [],
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "741f2fcbf5c6852bde5ff23ad882b7dc169d3af7",
+      "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
+      "published": 1796317200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "ThreatDown reports Lunex Stealer targeting European hospitality, replacing MSI installers with a five‑stage script chain to deliver malware.",
+      "tags": [],
+      "title": "Lunex Stealer Targets European Hospitality With New Script Chain"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "bc8757e404d2053e9f2b8620106dca9b822a6691",
+      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "published": 1796316688.0,
+      "source": "SecurityWeek",
+      "summary": "Foxconn confirms a server breach and a $15 million extortion demand from WhiteArmor ransomware group, which claims to have stolen recruitment and employee records.",
+      "tags": [],
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "2a386822f895a29d8cd42b6d11d202d50600c228",
+      "link": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "published": 1796315618.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "UK cyber‑agency CTO acknowledges an undisclosed cryptography issue but states no immediate threat, aiming to calm industry after recent advisories caused panic.",
+      "tags": [],
+      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat"
+    },
+    {
+      "added_at": 1796376722.7004604,
+      "ai": true,
+      "id": "de6210f6330c8de493e270a1d1fc1b8a155009c8",
+      "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "published": 1796315400.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Amazon observed an AI agent completing a 94‑action intrusion sequence in 12.7 minutes against a honeypot MCP server, demonstrating the real threat level.",
+      "tags": [],
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes"
     }
   ],
   "posted": []
