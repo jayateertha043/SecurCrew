@@ -1355,6 +1355,467 @@
       "summary": "Django released versions 6.1.4, 6.0.11, and 5.2.20 to address seven vulnerabilities, including CVE‑2026‑124827 (Django4Shell) that could enable remote code execution via GeoDjango form validation.\nThe fix is considered incomplete.",
       "tags": [],
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "8483b137831ad3cfdb23fdab79414a66ab4e2cf8",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "published": 1796502810.0,
+      "source": "BleepingComputer",
+      "summary": "Mixpanel disclosed a security incident where threat actors exploited a third‑party software vulnerability to gain unauthorized access to its systems. The breach potentially exposed customer data. Mixpanel is investigating the extent of the compromise.",
+      "tags": [],
+      "title": "Mixpanel discloses new security breach impacting customers"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "published": 1796498951.0,
+      "source": "BleepingComputer",
+      "summary": "Anthropic and OpenAI independently identified weaknesses in cryptographic algorithms that underpin internet security. The flaws were discovered during AI model testing. Both companies stated the weaknesses are inherent in the mathematics.",
+      "tags": [],
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "9926459b9adc0e5378d3fb7a333c2cd1907927fc",
+      "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "published": 1796496502.0,
+      "source": "SecurityWeek",
+      "summary": "The head of British intelligence cautioned that AI could pose catastrophic risks and disrupt cyber operations. She called for increased transparency and human oversight in AI development. The warning highlights potential threats to national security.",
+      "tags": [],
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "50afcaf81d82fd0a708a85f16fda73aaafd2d354",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": 1796494350.0,
+      "source": "The Hacker News",
+      "summary": "OpenAI and Anthropic confirmed that cryptographic weaknesses found during AI model testing could affect internet security. The flaws, rooted in mathematical foundations, were identified months ago. The companies emphasized that the issues have always existed.",
+      "tags": [],
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "adfec11ac3ac94f20c98af0b9b1b5c5579c614f6",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": 1796491733.0,
+      "source": "The Hacker News",
+      "summary": "The FBI warned that attackers are deploying autonomous AI frameworks to target government and critical infrastructure. The campaigns began in October and automate steps from reconnaissance to data theft, though human operators still direct them. The warning underscores evolving threat tactics.",
+      "tags": [],
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "a6a8896269f952a5ee2833069ff33e27c2ea7b2e",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "published": 1796410757.0,
+      "source": "darkreading",
+      "summary": "An analysis of how advanced AI models alter cybersecurity practices while core principles remain unchanged. The article discusses paradoxes and emphasizes that foundational security fundamentals persist despite AI advances.",
+      "tags": [],
+      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "19945d1a6ce4dfc0369a191d28e70b2e506cdc6c",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "published": 1796408104.0,
+      "source": "darkreading",
+      "summary": "A balanced review of claims surrounding new AI models, noting that more issues may arise but advising against panic. The guide examines potential cybersecurity implications of frontier models.",
+      "tags": [],
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "4780484628de58f635a200a8f837ea804df25b1e",
+      "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
+      "published": 1796217300.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Microsoft reported that the AOF CyberStrikeAI tool accelerated an attack on an ISP, enabling rapid compromise and customer data access. The AI facilitated quick adaptation during the operation.",
+      "tags": [],
+      "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "3d3f6993585d426f1cdcb9e37573a35ec60c5450",
+      "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+      "published": 1796213077.0,
+      "source": "Schneier on Security",
+      "summary": "A theoretical protocol proposes using quantum mechanics for location verification to prevent phishing. The concept involves verifiers sending random bits to a claimed location, but the approach remains impractical.",
+      "tags": [
+        "#opinion"
+      ],
+      "title": "Location Detection Using Quantum Mechanics"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "aaf25dcf6e397c8b98f82687950d61846b76b45d",
+      "link": "https://www.infosecurity-magazine.com/news/google-updates-android-advanced/",
+      "published": 1796212800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Google enabled enterprise policies that allow organizations to enforce Advanced Protection on managed Android devices. The update expands security controls for corporate Android usage.",
+      "tags": [],
+      "title": "Google Adds New Security Features to Android Advanced Protection"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "8448104dc2b835a45f1cd97459af74ce3848fbc9",
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "published": 1796211000.0,
+      "source": "The Hacker News",
+      "summary": "Business leaders are pushing AI from the top down, expecting HR, finance, legal, and BD to adopt new tools. The lack of bottom‑up involvement creates security gaps. Leaders should ask foundational security questions about AI implementation.",
+      "tags": [],
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "a96c864d18f6c934d31866399749a18e8c732ecd",
+      "link": "https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/",
+      "published": 1796207400.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "FCA chief Nikhil Rathi compares AI‑powered cyber‑attacks to the UK's 1939 threat, warning the financial sector is unprepared for a cyber crisis.",
+      "tags": [],
+      "title": "FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "83b023a059dd12c19b6b31b304d10f69aaf2fa4a",
+      "link": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+      "published": 1796206724.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Rapid7 identified over 80 vulnerabilities in Zimbra Collaboration Suite, including account compromise and email impersonation. Part 2 details nine additional vulnerabilities.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "d01d0ccf5e25b5b67ae44c29610e1e4f713086a5",
+      "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
+      "published": 1796204700.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "UK security agencies warn that AI, exemplified by GPT‑6 Astra, has significantly increased offensive capabilities, urging security teams to prepare.",
+      "tags": [],
+      "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "dcf404bafbf05c036daac984efc389884a363f5b",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "published": 1796203577.0,
+      "source": "The Hacker News",
+      "summary": "TZRat, a new Android malware, takes control of infected devices and streams the victim’s screen to a remote server. Campaigns targeted users in Romania and the UAE in late September and early October 2026.",
+      "tags": [],
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "53e617a37535ef5e9de023ba316a88eebb6873fc",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "published": 1796194800.0,
+      "source": "darkreading",
+      "summary": "Insecure API processes allowed fraudsters to claim nearly half of all accounts for young adults in a South African social security program, causing widespread welfare fraud.",
+      "tags": [],
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "3a51881186ac34b48661c5ae9ea9e5b24c085b4b",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "published": 1796192532.0,
+      "source": "The Hacker News",
+      "summary": "Microsoft disclosed an AI‑driven intrusion at an ISP that deployed PHP shells on three peer servers within 13 minutes, repeatedly adjusting credentials and tools.",
+      "tags": [],
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "0a1c7cc621e620b34a0e61d9db3acbdf95e1e66b",
+      "link": "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks",
+      "published": 1796169600.0,
+      "source": "Intigriti",
+      "summary": "ARTEX, an open‑source autonomous penetration testing framework, demonstrates how AI can automate discovery and execution in real intrusions, reducing operator involvement.",
+      "tags": [
+        "#bugbounty"
+      ],
+      "title": "What ARTEX tells us about AI-driven attacks"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "31d74a7dcc44ed760fa8dcf22adc2007f844651d",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "published": 1796128587.0,
+      "source": "The Hacker News",
+      "summary": "Attackers uploaded over 5,000 fake game‑cheat pages to Hugging Face and GitHub, with one payload that steals browser passwords, cookies, and gaming sessions.",
+      "tags": [],
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "5b541b438604743802240f47fb60cc3dd19d6b3e",
+      "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "published": 1796126524.0,
+      "source": "Schneier on Security",
+      "summary": "The essay proposes a three‑point plan for AI regulation, arguing that the U.S. public demands change and that AI policy must be part of the Democratic agenda.",
+      "tags": [
+        "#opinion"
+      ],
+      "title": "A Three-Point Plan for AI Regulation"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "ed5681c5ccc07e1283a15afb089efbf05f995ffd",
+      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "published": 1796124810.0,
+      "source": "The Hacker News",
+      "summary": "MSSP growth increases revenue but also raises alerts, investigations, reporting, and operational costs. Leaders must balance detection quality, SLA compliance, analyst retention, and profit margins, often by hiring more staff.",
+      "tags": [],
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "22b13f17843337c4f29cdb60522037594b0eebb4",
+      "link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+      "published": 1796122800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Japanese energy company JERA disclosed a breach of internal data. Specific details of the breach were not fully released.",
+      "tags": [],
+      "title": "Japanese Power Generation Giant JERA Reveals Breach"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "8806bdd02e78229d4494f122b89bd23eef532a0c",
+      "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "published": 1796122800.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "UK ministers blame AI‑assisted hackers for the benefits system outage. The government has ordered three security reviews but has not set a restoration timeline.",
+      "tags": [],
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "0e7ca4845c031180465e381779cdd8c03bc8aeb8",
+      "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "published": 1796122800.0,
+      "source": "Cisco Talos Blog",
+      "summary": "Talos proposes a continuous independent assurance model for third‑party security product testing as AI capabilities expand. The approach aims to address shrinking exploitation windows.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "05c1b2d4094a2cbad2e6e00c979c49f9dbdf05bf",
+      "link": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
+      "published": 1796121000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "The Cryptography Incident Review Group urges firms to continue adopting post‑quantum cryptography. Current PQC standards are considered safe despite Anthropic rumors.",
+      "tags": [],
+      "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "2f2c25cf892849f352ddd4b5528f2da269ca2e32",
+      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "published": 1796120607.0,
+      "source": "The Hacker News",
+      "summary": "The autonomous AI penetration‑testing tool ARTEX can be compromised by the targets it scans. Security teams demonstrated root‑level code execution on victim systems.",
+      "tags": [],
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "885d13a5f08b81e42b318cb3729021bc078ccf3e",
+      "link": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+      "published": 1796119235.0,
+      "source": "Securelist",
+      "summary": "The Q3 2026 report details statistics on vulnerabilities, exploits, and C2 frameworks, including issues in AI tools. It highlights notable vulnerabilities observed during the quarter.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Exploits and vulnerabilities in Q3 2026"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "73a48b4594df4cbe91645f7afacbaf3456a4a302",
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "published": 1796117821.0,
+      "source": "The Hacker News",
+      "summary": "A previously undocumented Windows malware family, Protopterus, was distributed via spear‑phishing to families of Azerbaijani political prisoners. The campaign was uncovered by Access Now, Citizen Lab, and Qurium’s DIE Project.",
+      "tags": [],
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "1ed1fff284e67dc1e8cec3d809f3070b4918cb9c",
+      "link": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+      "published": 1796115600.0,
+      "source": "CyberScoop",
+      "summary": "Researchers identified government‑linked Azerbaijani hackers targeting spouses of political prisoners and a think tank with malware. The campaign is described as exhibiting extreme cruelty.",
+      "tags": [],
+      "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "39b7781109cdb2a844ae657b13e668cc6844d717",
+      "link": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "published": 1796098786.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Anthropic announced a slower, more expensive method to attack NIST post‑quantum standards. The claim suggests AI has not yet compromised encryption or caused global chaos.",
+      "tags": [],
+      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "baac7fb13ae457567e9a54d5cc81156daa804bcd",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "published": 1796079740.0,
+      "source": "darkreading",
+      "summary": "Proofpoint and Varonis have partnered to integrate email and data security, aiming to restrict AI agents' access, though analysts question the effectiveness of the intent‑based approach.",
+      "tags": [],
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "20a4663b755eb863dea59b851d8337b55cfa519f",
+      "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "published": 1796076592.0,
+      "source": "darkreading",
+      "summary": "Godfather Tech released an Android malware toolkit that uses AI to evaluate victims' financial status, targeting 182 banks.",
+      "tags": [],
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "6da5018ecf07d4c027244068ba90ecdd579902dc",
+      "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "published": 1796076004.0,
+      "source": "Unit 42",
+      "summary": "Unit 42 identified a campaign by the CyberAv3ngers group targeting internet‑exposed water and wastewater industrial control systems.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "a7756106c84fd5d00b29f39e933127442cabb360",
+      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "published": 1796074098.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "The AI‑powered pentesting tool ARTEX cannot distinguish between its own localhost address and a physical hole, exposing a self‑vulnerability.",
+      "tags": [],
+      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "5b29f335800fd040a21f398675b66f54694f4bae",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "published": 1796071698.0,
+      "source": "darkreading",
+      "summary": "Former CISO Renee Guttmann discusses how the role of CISOs has shifted from risk management to building resilient security programs in global companies.",
+      "tags": [],
+      "title": "The CISO's Evolving Role: From Risk to Resilience"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "e56d36833c765e71d8aaf247723b08841bbe0086",
+      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "published": 1796070727.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Banking malware disguised as a security product uses a tool that blocks AI‑assisted reverse engineering, complicating analysis.",
+      "tags": [],
+      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "54346e3ca581f1a6bce9a79946a563d9f4b10890",
+      "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "published": 1796067392.0,
+      "source": "darkreading",
+      "summary": "Attackers exploited the React2Shell Next.js vulnerability to harvest tens of thousands of credentials from cloud, AI, and CI/CD systems across more than 400 organizations.",
+      "tags": [],
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "7ff1590fc720742645570527bcbdc4b6261e9681",
+      "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "published": 1796066123.0,
+      "source": "darkreading",
+      "summary": "KubeCon 2026 highlighted new open‑source tools that help security teams secure agentic AI workloads in cloud‑native environments.",
+      "tags": [],
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "626298eceea69c1186cd96f47911fda227dec75b",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "published": 1796059800.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub Copilot code review uses multiple independent AI reviewers to detect more bugs while reducing noise.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "added_at": 1796514876.2715883,
+      "ai": true,
+      "id": "93cf9368531888cfaace2555e22608b5689da92c",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "published": 1796054400.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub repositories are increasingly opening private channels for vulnerability reports, leading to faster response times and more detailed advisories.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
     }
   ],
   "posted": []
