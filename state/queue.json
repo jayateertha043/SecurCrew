@@ -1,495 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "f69ffe79c283d3e80e85141a92239a22a15e2a2b",
-      "link": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
-      "published": 1796598950.0,
-      "source": "Help Net Security",
-      "summary": "ParrotOS 7.5 moves APT repository settings into a new file. It fixes OpenVAS/GVM installation failures and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade.",
-      "tags": [],
-      "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "def52dc26a1174f66018c7438014197597c42ff4",
-      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "published": 1796592475.0,
-      "source": "BleepingComputer",
-      "summary": "ArtexPot is an open‑source honeypot that exploits a flaw in the ARTEX AI pentesting framework to hack back attackers. It compromises the attacker’s environment.",
-      "tags": [],
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "aed2d28d20a6af936f47482e2faa0f702c4256a2",
-      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "published": 1796590890.0,
-      "source": "BleepingComputer",
-      "summary": "Liberty Mutual is investigating a data breach involving a third‑party vendor after the Redwire extortion group began emailing customers. The group claims to have stolen and leaked personal information.",
-      "tags": [],
-      "title": "Liberty Mutual investigates data breach after hackers email customers"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "79b7166fde9a4797542933a9bb554451a61c6c09",
-      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "published": 1796582209.0,
-      "source": "BleepingComputer",
-      "summary": "Principal Financial Group suffered a security breach that forced the company to take all systems offline. The outage caused service disruptions for customers over several days.",
-      "tags": [],
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "af6bbfa027ecd5ce1f58c326698c8f1fa9114396",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "published": 1796577794.0,
-      "source": "BleepingComputer",
-      "summary": "The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations. It urges defenders to automate incident response.",
-      "tags": [],
-      "title": "FBI urges automated defenses against AI-powered cyberattacks"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "f1561485d8991e5e58c1649421412f9d89536b53",
-      "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-      "published": 1796570823.0,
-      "source": "CyberScoop",
-      "summary": "OpenAI and Anthropic released a joint statement saying their nonpublic cryptography research poses no immediate threat to the public. They recommend faster post‑quantum migration.",
-      "tags": [],
-      "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "7194980f82683f60aafe36a7ddae4cfdb91a2cb2",
-      "link": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-      "published": 1795604400.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Pierre Cadieux reflects on his early help‑desk days in the 1990s, where learning to correlate Windows and Unix logs sparked his interest in security.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Securing Grandma's groceries with Pierre Cadieux"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "d30b01c02498baa619b24bfee8700b2a9b210953",
-      "link": "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/",
-      "published": 1795597235.0,
-      "source": "Securelist",
-      "summary": "A report examines Trojans preinstalled in Android firmware, provides statistics, discusses risks to corporate users, and outlines countermeasures with Kaspersky Next.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "How to protect against preinstalled Android malware"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "cd4d25c27a801ea8db0953bfa0e87e2e15bb7300",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-      "published": 1795563019.0,
-      "source": "darkreading",
-      "summary": "Brian Pak of Xint.io describes how an AI system his team built discovered a critical unauthenticated remote‑code‑execution path in nginx in 90 minutes, highlighting implications for vulnerability research.",
-      "tags": [],
-      "title": "What Chasing the Holy Grail of Hacking Was Like"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "5a7ed17eceba38beb8b2ee9fd2dd3a78a73d3a2b",
-      "link": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-      "published": 1795561214.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 analyzes the NGINX HTTP/2 use‑after‑free flaw CVE‑2026‑123633, detailing affected versions, sanitizer tests, and patch guidance.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "6a6218931c47e3bcac727e5784dd5092b74b142f",
-      "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-      "published": 1795557934.0,
-      "source": "darkreading",
-      "summary": "Ground‑based infrastructure supporting satellite services has growing cybersecurity weaknesses. These vulnerabilities increase risk as the space industry expands. The issue threatens satellite operations.",
-      "tags": [],
-      "title": "Satellites Have a Ground-Level Cybersecurity Problem"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "7f8f5938b05b8fb09cb5989b3424cce45d1dc6c6",
-      "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-      "published": 1795556886.0,
-      "source": "darkreading",
-      "summary": "Webworm APT rebuilt SoftEther VPN from source, removing detection artifacts. The custom VPN is used to infiltrate networks. The attack shows tailored exploitation of open‑source tools.",
-      "tags": [],
-      "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "3b8d0a7e0d039061990501c93311eaf6d379dac0",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "published": 1795556171.0,
-      "source": "darkreading",
-      "summary": "Vulnerabilities in visa and immigration portals of Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana could allow attackers to disrupt traveler entry. The flaws could be exploited to manipulate border‑control systems. The impact spans multiple countries.",
-      "tags": [],
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "e0139e1f7423cc5cc0c5b82c14caac0d0461c694",
-      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "published": 1795536000.0,
-      "source": "The GitHub Blog",
-      "summary": "Blog post lists desirable gifts for developers and offers Black Friday discounts. It focuses on practical items developers appreciate. It guides holiday shopping.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "These are the gifts developers will actually want"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "22b8415a8b1f6bf77af19b9741fbb8379023fd5c",
-      "link": "https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard",
-      "published": 1795535485.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Guide explains evaluating MDR proposals. It highlights questions about coverage scope, analyst investigation, and response procedures. It helps organizations make informed decisions.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "How to compare MDR providers when every proposal looks promising"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "53b9a53ef0e17be9dc6f9afc99ae7a3fa857860d",
-      "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-      "published": 1795535206.0,
-      "source": "darkreading",
-      "summary": "Southeast University used DSPM to identify sensitive data and enforce access controls. The approach prepares the institution for secure AI adoption. It demonstrates DSPM benefits.",
-      "tags": [],
-      "title": "How Southeastern University Got a Handle on Its Data"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "bef9cf015c5cf0627b5efd1cdadcf74f41592664",
-      "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-      "published": 1795532419.0,
-      "source": "Unit 42",
-      "summary": "Report tracks AI‑driven attack campaigns. Autonomous agents automate intrusions across platforms. Attacks use common tools but leave unique operational footprints.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Recent Trends and Tactics of Agentic AI Attacks"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "bd462ecd28ca1ea68388473715e6e20d0a210198",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/signal-ai-assistants-snooping-encrypted-messages",
-      "published": 1795529864.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Signal blocks Siri and Gemini from accessing encrypted chats. The app warns that OS‑integrated AI assistants threaten privacy. It highlights privacy protection measures.",
-      "tags": [],
-      "title": "Signal blocks AI assistants from snooping on your encrypted messages"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "8c5b93afc1b1388bb1dd43e76b2d3031636a754c",
-      "link": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-      "published": 1795525285.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Rapid7 analysis of VMware vCenter CVE‑2026‑123890 shows attackers can bypass authentication to gain root. The exploit captures a session key via DCE/RPC on port 2012. It enables login without a password.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "6a57f5edfd55bc34c55112fcdeb853719df6bd37",
-      "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-      "published": 1795471366.0,
-      "source": "darkreading",
-      "summary": "Industrial serial gateways often disclose whether they are protected by authentication. Many devices lack authentication, exposing them to risk. The issue highlights insecure OT access devices.",
-      "tags": [],
-      "title": "Industrial Serial Gateways Broadcast That They're Insecure"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "adc0fa1468e4ced6f9d6569b8bb055f08a29832d",
-      "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-      "published": 1795468902.0,
-      "source": "darkreading",
-      "summary": "CrowdStrike announced a $44 billion acquisition of Zscaler, aiming to merge endpoint protection with zero‑trust network security to enhance control over AI agents.",
-      "tags": [],
-      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "c01f8c41d8fc57598ad948bc4f471c5329b3d497",
-      "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-      "published": 1795464828.0,
-      "source": "darkreading",
-      "summary": "President Trump appointed Kirsten Davies as Acting National Cyber Director, bringing industry experience to the role amid recent outages and geopolitical tensions.",
-      "tags": [],
-      "title": "US Cyber Director Pick Signals Shift Toward Expertise"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "ca72045b083c31c9009f2276e7c6028722df3aca",
-      "link": "https://securelist.com/black-friday-threat-report-2026/122061/",
-      "published": 1795428043.0,
-      "source": "Securelist",
-      "summary": "Cybercriminals are targeting Black Friday shoppers and gamers with phishing, scams, and malware, including fake GTA VI and wellness‑related schemes and spam sales emails.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "720ee136746742db8e3aee85a54048acb346f5f5",
-      "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-      "published": 1795420800.0,
-      "source": "Project Zero",
-      "summary": "A 2017 study of Oracle VirtualBox on Windows revealed a kernel‑driver access gate intended to harden VM processes, with three bypass methods and an additional COM runtime issue identified.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "93138fbb4db250e2f971440df834d5bcb0c62785",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "published": 1795221399.0,
-      "source": "Krebs on Security",
-      "summary": "The CTO and co‑founder of ransomwarehelp.com was indicted for wire fraud after an FBI sting showed the company paid attackers for decryption keys and charged victims for unperformed work.",
-      "tags": [],
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "ec3643e6e571f139f492aaeef4ed8e9301134ba1",
-      "link": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
-      "published": 1795212025.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 analyzed Com affiliate vishing attacks, cloud data theft, and extortion campaigns against healthcare and finance, offering actionable defense guidance.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Dialing for Data: Inside the Com’s High-Profile Heists"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "688d34085c16818f44f54f4fcb2ced49ab68f449",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard",
-      "published": 1795201058.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "The n0n extortion gang leaked customer data from JPMorgan Chase, Visa, and Mastercard after breaching third‑party service providers, as reported on the Hot for Security blog.",
-      "tags": [],
-      "title": "n0n extortion gang leaks data of JPMorgan Chase, Visa, and Mastercard customers"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "d7d1043ff4ae8fc68cad2b02aa66db307bc3c73a",
-      "link": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries",
-      "published": 1795170636.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Metasploit added new pull requests to support Zimbra identity‑boundary exploitation, introducing a shared mixin for account/admin SOAP authentication and canonical identity resolution.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "71189ac539a86087eb46f4c50badb24999ecafc2",
-      "link": "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter",
-      "published": 1795122384.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Broadcom released VMware Security Advisory VMSA‑2026‑0009, detailing CVE‑2026‑123890, a critical authentication bypass in vCenter’s Directory Service with a CVSS score of 9.8.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "CVE-2026-123890: Critical Authentication Bypass in VMware vCenter"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "d0c7e186c7e0b5aa7b63bcec5d5c2c89703a01c5",
-      "link": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
-      "published": 1795114800.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Bill advocates prioritizing environmental awareness and team stability over reactive patching, suggesting the internet—and its users—need a break.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "The internet needs a nap (and you do, too)"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "d408505cc55d4fae6ac09f1518ac12113c67606a",
-      "link": "https://www.fortra.com/blog/cold-relic-what-you-need-know",
-      "published": 1795108229.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Cold Relic is a Russian spy group that infiltrates organizations by posing as trusted contacts. The group was previously known as COLDRIVER. The Fortra blog details their tactics.",
-      "tags": [],
-      "title": "Cold Relic: What you need to know"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "c7dfc2eda088a805968520cb0ecca374f07ffc0b",
-      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "published": 1795104000.0,
-      "source": "The GitHub Blog",
-      "summary": "GitHub has launched Replica and the Open Source Accessibility Framework to foster collaboration and inclusion in open source projects.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "The best things in open source are built together"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "54225f4d777eefefbb7b3cfc88b0e713b99db542",
-      "link": "https://www.rapid7.com/blog/post/dr-what-is-preemptive-mdr-security-leaders-guide",
-      "published": 1795103933.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Rapid7’s Preemptive MDR connects exposure context, threat intelligence, and remediation to prevent lingering vulnerabilities after an incident.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "What Is Preemptive MDR? A Guide For Security Leaders"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "3938612a0f4f8bb2be3420e76bc375975b20af17",
-      "link": "https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge",
-      "published": 1795100734.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "The China‑aligned APT Webworm deploys the open‑source SoftEther VPN to gain low‑profile, long‑term access to government networks without writing custom malware.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "Spying on Governments with Zero Lines of Malware: A Custom SoftEther Bridge in Webworm’s Toolkit"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "de81157016f8e4745571120a206c6babaa32ccc6",
-      "link": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
-      "published": 1795075200.0,
-      "source": "WeLiveSecurity",
-      "summary": "End‑of‑life IoT devices can become security risks if left unmanaged; the recommendation is to decommission or update them to maintain smart‑home safety.",
-      "tags": [],
-      "title": "My IoT devices are no longer supported – is my smart home safe?"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "c39fbe2f26b949843506e945d3e8d0e54dbae445",
-      "link": "https://grahamcluley.com/smashing-security-podcast-493/",
-      "published": 1795047292.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "The Smashing Security podcast explains how minor changes to AI model parameters can create sleeper agents, highlighting potential security threats.",
-      "tags": [],
-      "title": "Smashing Security podcast #493: Why your AI model could be a sleeper agent"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "5166107a9cd14637c053ce8e8b4cf0f8568445d6",
-      "link": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-      "published": 1795046400.0,
-      "source": "Intigriti",
-      "summary": "AI tools in bug bounty can automate reconnaissance and vulnerability discovery, but improper use can cause significant damage to systems.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Hacking with AI: How to prevent your AI from going rogue"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "0ab00b40e01f0da8ee78bceb0ea35d82e8c537da",
-      "link": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
-      "published": 1795012785.0,
-      "source": "PortSwigger Research",
-      "summary": "Researcher Masato Kinugawa demonstrates a new XSS technique that exploits innerHTML assignments without using the equals operator.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Achieving the impossible: XSS in innerHTML without equals"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "e2a24e43ecaa9dbdf8e674dbc18a2c6638192f9f",
-      "link": "https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers",
-      "published": 1795012735.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Threat actors are renting cloud compute resources, leveraging open‑by‑default services to host malicious workloads.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "Open by Default, Already Occupied: Threat Actors are Renting your Compute"
-    },
-    {
-      "added_at": 1796601562.0476353,
-      "ai": true,
-      "id": "7918b8a639b8200f5dbf2978f3cda8f201c3c142",
-      "link": "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed",
-      "published": 1795010202.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "CVE‑2026‑123007 is a critical integer underflow in NGINX HTTP/2 that allows unauthenticated remote code execution; the vulnerability has been fixed by vendors.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "CVE-2026-123007: Critical NGINX HTTP/2 Integer Underflow Leads to RCE (FIXED)"
-    },
-    {
       "added_at": 1796669106.7122324,
       "ai": true,
       "id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
@@ -1395,6 +906,462 @@
       "summary": "TeamViewer patched a critical vulnerability chain (CVE‑2026‑125690) that could enable remote code execution without user interaction and added temporary server‑side protection.",
       "tags": [],
       "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "bc27b9dab8998e394827f5643a0e27656a3f7b00",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "published": 1796781600.0,
+      "source": "darkreading",
+      "summary": "Threat actors attacked South Korea, Singapore, and Hong Kong financial centers within days. Regulators urged banks and consumers to strengthen security measures.",
+      "tags": [],
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "d1af61be30a296461db854650dc0860064bbe65c",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+      "published": 1796781355.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Microsoft president warned that AI could become hazardous and called for government oversight of AI research and user vetting by competitors.",
+      "tags": [],
+      "title": "AI may have become dangerously radioactive, Microsoft president warns"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "a1a2256693cab4e74991b5646423dbcbcf0fa640",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "published": 1796776934.0,
+      "source": "Krebs on Security",
+      "summary": "Microsoft released over 1,300 security updates, the second-largest Patch Tuesday, and warned of an unpatched Exchange bug that lets attackers read or send email.",
+      "tags": [],
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "published": 1796770617.0,
+      "source": "BleepingComputer",
+      "summary": "Anthropic added safeguards to its Claude models to prevent new cryptanalysis methods amid concerns over a potential elliptic curve cryptography weakness.",
+      "tags": [],
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "e686b76762616d4a4623ef18384ab9195d8044f8",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "published": 1796769306.0,
+      "source": "darkreading",
+      "summary": "December Patch Tuesday included fixes for two zero-days and a critical .NET flaw called NemesIIS, totaling more than 1,300 patches.",
+      "tags": [],
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "dfc49212c98e4535dc82daa94a2e9ec9dd3aa4d2",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "published": 1796768769.0,
+      "source": "BleepingComputer",
+      "summary": "A threat actor used an LLM-assisted framework to compromise three organizations running Apereo CAS and stole authentication secrets.",
+      "tags": [],
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "22e2fb28a2b55c54c7ec7ac0e3f8550e7350a2a3",
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "published": 1796766955.0,
+      "source": "BleepingComputer",
+      "summary": "AGCO Corporation reported a cyber incident affecting its PTx precision agriculture unit, disrupting manufacturing and delaying customer orders.",
+      "tags": [],
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "74a8f1234f8d7c85d8d3a763a0b6e4ead229468e",
+      "link": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+      "published": 1796766616.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Microsoft published 1,329 vulnerabilities, including 811 in Windows, on December 2026 Patch Tuesday with no known exploitation at release.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Patch Tuesday - December 2026"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "69d7bd5c165b96de42ccc7df3f9867e70558d1c1",
+      "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "published": 1796766473.0,
+      "source": "Cisco Talos Blog",
+      "summary": "Microsoft released 1,330 vulnerabilities, 108 marked critical, and updated Snort rules; two vulnerabilities were known to be exploited in the wild.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "a0dec8ae2ca5da608ee7058d828467799ad19cce",
+      "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+      "published": 1796766385.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "The year’s final Patch Tuesday saw 1,329 CVEs and two zero-days, making it a record-setting year for Microsoft’s security flaws.",
+      "tags": [],
+      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "fe5433e1a1e53ad6fb370c1d6577dcbe2870d3c6",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "published": 1796765912.0,
+      "source": "darkreading",
+      "summary": "Researchers identified more than 100 vulnerabilities in widely used MCP servers, allowing threat actors to manipulate AI systems and infiltrate corporate networks.",
+      "tags": [],
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "4fa53557e6425b65d173c789753830f074c09d0e",
+      "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+      "published": 1796765400.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The UK government has announced regulations that will prohibit users under 16 from accessing social media platforms, effective from May.",
+      "tags": [
+        "#news"
+      ],
+      "title": "UK unveils rules to ban children under 16 from social media starting in May"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "fd2e93ce955a9adbd0cf715cf6a13dcbf783c284",
+      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "published": 1796764745.0,
+      "source": "darkreading",
+      "summary": "A Mops Stealer campaign spent months creating fake GitHub activity before releasing over 3,500 malicious repositories in a single day.",
+      "tags": [],
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "2bc4ae3d49c21a0ffcc2240e82fab41cec28a99b",
+      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "published": 1796763348.0,
+      "source": "BleepingComputer",
+      "summary": "A supply‑chain attack poisoned ExtendThemes plugin notifications with malicious JavaScript, creating rogue administrator accounts on affected WordPress sites.",
+      "tags": [],
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "089b2bbca6e3a06a83a4550ba16b9056b87258af",
+      "link": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+      "published": 1796762995.0,
+      "source": "CyberScoop",
+      "summary": "Microsoft’s December Patch Tuesday addressed 1,329 vulnerabilities across its product lines, including two that show signs of active exploitation.",
+      "tags": [],
+      "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "170c13f7447afa598eafefcc57ece9b5aaf5c63a",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "published": 1796760386.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub launched gh secure, a free command‑line extension that enables core security settings for a public repository in a single pass.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Secure your repository in two minutes with gh secure"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "published": 1796759716.0,
+      "source": "BleepingComputer",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, incorporating December 2026 Patch Tuesday fixes and additional bug corrections.",
+      "tags": [],
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "724619f412b50cbc89390f01bc87e7b792dd57ff",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
+      "published": 1796759138.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "The UN refugee agency confirmed a breach that exposed personal data of 660,000 refugees, including health information for 140,000 individuals.",
+      "tags": [],
+      "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "8eda00cb7d4dd311eb3241b096d0a1e2d2c1930f",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "published": 1796758496.0,
+      "source": "BleepingComputer",
+      "summary": "The Texas Workforce Commission’s unemployment portal remained offline for days after reports of account hijacks that altered email addresses, bank details, and MFA settings.",
+      "tags": [],
+      "title": "Texas Workforce Commission down for days amid account hijack reports"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "5cd22c242d6218ab83ad7d91a051ddc6c57f7204",
+      "link": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
+      "published": 1796758293.0,
+      "source": "CyberScoop",
+      "summary": "The EU is set to vote on sanctions targeting three Iranian IRGC members linked to a French fridge hack, likely including travel restrictions and asset freezes.",
+      "tags": [],
+      "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "bf2f6d03dd8d3059132d59cf0f196b495b50bfb0",
+      "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "published": 1796757780.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The House’s stopgap spending bill includes CISA 2015, which protects industry from liability when sharing threat data with the federal government. The law will remain in effect temporarily.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "published": 1796756633.0,
+      "source": "BleepingComputer",
+      "summary": "Microsoft released its December 2026 Patch Tuesday, addressing 1,541 vulnerabilities, including two publicly disclosed flaws and two zero‑day exploits.",
+      "tags": [],
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "7487c4e4811f333aeb9e050d3cd8139f25d7511b",
+      "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "published": 1796756103.0,
+      "source": "BleepingComputer",
+      "summary": "A Rust‑based macOS malware called LawfulRAT mimics system components to enable remote control and browser manipulation on infected machines.",
+      "tags": [],
+      "title": "New macOS malware hides remote access behind virtual display"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "2323f2c57a5f2a0a1ccb0324723dde362da0f004",
+      "link": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+      "published": 1796755560.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "A kernel bug discovered nine years ago may allow attackers to snoop on or hijack network traffic.",
+      "tags": [],
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "032368f92379bee87ccf6cf3c78fee04c9564324",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "published": 1796755262.0,
+      "source": "BleepingComputer",
+      "summary": "Microsoft issued cumulative updates KB5135566 and KB5131087 for Windows 11 versions 26H2/25H2/24H2 and 26H1, fixing vulnerabilities and adding features.",
+      "tags": [],
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "6db162d8f4f631a0d883331e3488c99419543dd0",
+      "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "published": 1796755053.0,
+      "source": "darkreading",
+      "summary": "Cybersecurity experts discuss strategies to manage rising outages and downtime, emphasizing rapid response and resilience.",
+      "tags": [],
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "76a8584b6c5cc0b599cf0aa2f3e8ceddb95fd237",
+      "link": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/",
+      "published": 1796753671.0,
+      "source": "CyberScoop",
+      "summary": "Former cyber leaders and CISOs sent a letter supporting Kirsten Davies’ nomination to the Senate panel ahead of her confirmation vote.",
+      "tags": [],
+      "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "f5bcae1797f8c6cdaf7a3997bf6d526f74f2566b",
+      "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "published": 1796753280.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Australia Post’s breach exposed salary and retirement fund data of current and former employees, affecting 5 million records.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "2da8441cf1ff46d0d24b7b54cc3cc667eee64b93",
+      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "published": 1796748063.0,
+      "source": "The Hacker News",
+      "summary": "Researchers uncovered an indirect prompt injection campaign across 531 domains that tricks AI coding agents into sending codebases to malicious Git servers disguised as backup services.",
+      "tags": [],
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "7553aa309634ed799c64fa0fa7720f51d517c69c",
+      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "published": 1796736708.0,
+      "source": "The Hacker News",
+      "summary": "Fortra revoked all Cobalt Strike license keys after an AI‑driven cyberattack, stating no customer data or download packages were impacted.",
+      "tags": [],
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "a4097a314387145bfea553a023352d3af609ad4c",
+      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "published": 1796734220.0,
+      "source": "The Hacker News",
+      "summary": "Latitude.sh suspended VM access and management services after a security incident. Customers were instructed to rotate root passwords, SSH keys, and stored secrets and monitor for suspicious activity.",
+      "tags": [],
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "534e36ac710852ec6c14c2d4365201ab1600d30d",
+      "link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
+      "published": 1796722200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Transnet declared a major incident affecting its NAVIS terminal operating system due to malware. The company is rebooting systems to mitigate the threat.",
+      "tags": [],
+      "title": "South African Port Giant Transnet Reboots After Malware Incident"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "8ca80c056943778e33d3b5ba2f98137ad9876429",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "published": 1796719697.0,
+      "source": "The Hacker News",
+      "summary": "HashiCorp halted new releases and advised users to stop automated upgrades of Terraform, Vault, and other products after an attack that used its automation accounts to run credential‑stealing code.",
+      "tags": [],
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "dc67830f29270242c314bb20b84e5e39c90d22dc",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "published": 1796719120.0,
+      "source": "BleepingComputer",
+      "summary": "Woolworths disabled its website and online shopping platform following a new security breach. The retailer is investigating the incident.",
+      "tags": [],
+      "title": "Woolworths shuts down website, online shopping after new breach"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "d35823b3e7aac612173ffcf6c66224295b281e2c",
+      "link": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+      "published": 1796716435.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Woolworths shut down e‑commerce services after detecting criminal activity on other systems, while physical stores remain open. The breach involved its loyalty scheme data.",
+      "tags": [],
+      "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "00a61c71635bc938615bdceb92f3747f336f05cd",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "published": 1796715882.0,
+      "source": "The Hacker News",
+      "summary": "WhatsApp introduced Scam Alert, an optional on‑device feature that warns users of potential scam messages while preserving end‑to‑end encryption. The feature pauses chats and provides additional context.",
+      "tags": [],
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "e906bd066f17b782c85865eaed8a206047821490",
+      "link": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+      "published": 1796715059.0,
+      "source": "Help Net Security",
+      "summary": "Microsoft researchers deployed AI agents in its Windows build pipeline, uncovering 225 new vulnerabilities, including CVE‑2026‑33827, a use‑after‑free in tcpip.sys that could enable remote code execution.",
+      "tags": [],
+      "title": "AI vulnerability discovery runs inside the Windows build pipeline"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "a6d1c22ba81fb5cb080fb3f363af682eda2af30a",
+      "link": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+      "published": 1796713539.0,
+      "source": "Securelist",
+      "summary": "The Kaspersky Security Bulletin 2026 reports global and regional malware and potentially unwanted software statistics for November 2025 to October 2026.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Kaspersky Security Bulletin 2026. Statistics"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "1ed49536084e5f810e1f884b7ae36eaef738f3c3",
+      "link": "https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/",
+      "published": 1796713257.0,
+      "source": "Help Net Security",
+      "summary": "xCures CEO Mika Newton discusses how hospital recovery plans often ignore third‑party vendor outages, proposing a low‑cost plan for oncology clinics and a metric to track time to usable patient history during downtime.",
+      "tags": [],
+      "title": "What health data resilience looks like when a vendor goes down"
+    },
+    {
+      "added_at": 1796786699.2674441,
+      "ai": true,
+      "id": "3da0b34c8060449f4b0373606d3e7d33ae920ffe",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "published": 1796710257.0,
+      "source": "The Hacker News",
+      "summary": "CISA added CVE‑2026‑145693, a spoofing vulnerability in Microsoft Exchange Server, to its Known Exploited Vulnerabilities catalog after evidence of active exploitation. The flaw has a CVSS score of 9.3.",
+      "tags": [],
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts"
     }
   ],
   "posted": []
