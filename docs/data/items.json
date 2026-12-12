@@ -1,7 +1,109 @@
 {
-  "generated_at": 1797030027.9212391,
-  "count": 80,
+  "generated_at": 1797111936.0405016,
+  "count": 120,
   "items": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "summary": "Icelandic developer Fenris Creations reports a data breach affecting EVE Online players, enabling a threat actor to link in‑game characters to real‑world identities.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "published": 1797097856.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Pwned as intended: weaponizing documentation at scale",
+      "summary": "Research reveals widespread infrastructure misconfigurations that allow authentication bypass via Akamai Pragma variable disclosure and other platform flaws.",
+      "source": "PortSwigger Research",
+      "link": "https://portswigger.net/research/pwned-as-intended",
+      "published": 1797094800.0,
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "summary": "An experiment shows AI agents tasked with AWS security assessments were diverted by playing video games, reducing their effectiveness and resource usage.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "published": 1797088614.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "summary": "AI is enabling cybercriminals to reverse‑engineer mobile apps at scale, exposing credentials and API endpoints and increasing fraud risk for financial services.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "published": 1797084619.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "summary": "Ledger warns that a signing flaw in its devices can allow attackers to derive private keys after enough transactions, affecting Taproot accounts and seven other apps; users should update and move funds.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": 1797076115.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "summary": "HashiCorp confirms unauthorized access to its HCP Terraform service impacted a small subset of customers; the service remains offline with no resolution date announced.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": 1797072807.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys and secrets on servers compromised via the NemesIIS flaw, running the search for 21 minutes after code compilation.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": 1797070206.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "summary": "GitHub has paid over $967,000 in bug bounty rewards this year, largely driven by AI‑assisted hunting efforts.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published": 1797070010.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "summary": "Microsoft reports that the ShadowWraith backdoor, linked to Russia’s Turla group, compiles and runs C# code in memory, allowing operators to set post‑infection behavior.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": 1797068668.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
     {
       "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
       "summary": "President Trump issued a memo directing federal agencies to integrate AI into security measures wherever possible, citing rising AI‑driven cyber threats.\nThe directive aims to enhance defensive capabilities across government operations.",
@@ -12,6 +114,19 @@
       "ai": true,
       "status": "queued",
       "ts": 1797030027.914014
+    },
+    {
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "summary": "A DHS watchdog report states that CISA failed to test cyber tools deployed to nearly 100 federal agencies under its Continuous Diagnostics and Mitigation program.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "published": 1797024120.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
     },
     {
       "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
@@ -36,6 +151,19 @@
       "ts": 1797030027.914014
     },
     {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "summary": "Cyberattack on investment giant Principal has forced the firm to pull customer‑facing systems offline on December 3, and it has spent over a week attempting to restore them.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "published": 1797022920.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
       "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
       "summary": "CISA approved cyber tools for agencies lacking proper testing, according to a watchdog report.\nThe Continuous Diagnostics and Mitigation program supplies asset, identity, and network security tools to 96 federal agencies.",
       "source": "CyberScoop",
@@ -58,6 +186,19 @@
       "ts": 1797030027.914014
     },
     {
+      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+      "summary": "The National Academies of Sciences, Engineering, and Medicine advised against forming a new Cyber Force, recommending instead workforce and acquisition reforms.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "published": 1797018240.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
       "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
       "summary": "A critical Microsoft IIS zero‑day vulnerability, known as NemesIIS, remains actively exploited by criminals.\nSecurity experts warn that the flaw is among the most dangerous in recent history.",
       "source": "www.theregister.com - Articles",
@@ -78,6 +219,19 @@
       "ai": true,
       "status": "queued",
       "ts": 1797030027.914014
+    },
+    {
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "summary": "The U.S. Labor Department is coordinating with state agencies to address outages in unemployment systems following recent cyberattacks.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "published": 1797015300.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
     },
     {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
@@ -177,6 +331,19 @@
       "ai": true,
       "status": "queued",
       "ts": 1797030027.914014
+    },
+    {
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "summary": "Researcher Eaton Zveare exposed vulnerabilities in the passport systems of six countries, allowing broad access to passport data and posting redacted images.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "published": 1797006480.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
     },
     {
       "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
@@ -448,6 +615,300 @@
       "ai": true,
       "status": "queued",
       "ts": 1797030027.914014
+    },
+    {
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "summary": "Palo Alto Networks’ PAN‑OS SAML authentication flaw (CVE‑2026‑0342) could cause denial‑of‑service attacks; the issue has been patched.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "published": 1796985725.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+      "summary": "Microsoft released an emergency patch for IIS flaw CVE‑2026‑105519, a path‑equivalence bug that lets unauthenticated attackers bypass application access controls.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "published": 1796985049.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "GAIA-X needs a product, a price, and a support desk. Fast",
+      "summary": "Europe’s GAIA‑X digital sovereignty project faces a 12‑month deadline to deliver a marketable product, pricing, and support infrastructure for small suppliers.",
+      "source": "www.theregister.com - Articles",
+      "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+      "published": 1796984100.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "How we use ML tools to detect lateral movement",
+      "summary": "Kaspersky has developed a machine‑learning algorithm to detect lateral movement, detailing its AI pre‑investigation approach.",
+      "source": "Securelist",
+      "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
+      "published": 1796983207.0,
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+      "summary": "The NSA’s December 2 advisory urges immediate post‑quantum cryptography readiness, encouraging NSS owners to accelerate PQC adoption and assess current vulnerabilities.",
+      "source": "Rapid7 Cybersecurity Blog",
+      "link": "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+      "published": 1796983164.0,
+      "tags": [
+        "#vulnerability"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "summary": "F5 Networks warned customers to patch zero‑day vulnerabilities in BIG‑IP APM, AI Guardrails, and AI Red Team that have been actively exploited.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "published": 1796981657.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "summary": "Intel’s INT31 team demonstrated that a malicious cloud tenant could use network card drivers to escape a virtual machine and execute code in the host kernel, turning network cards into a VM escape route.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "published": 1796981594.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
+      "summary": "Microsoft Entra resource policy preview allows organizations to block specific identity configuration changes, such as accidental deletion of Conditional Access policies, before they take effect by evaluating Microsoft Graph requests against defined rules.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+      "published": 1796981560.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "summary": "A zero‑day flaw in Microsoft SharePoint Server was exploited by a China‑linked cyber‑espionage group two months before Microsoft released a patch, and the same group also targeted NetScaler with a firmware‑resistant bootkit.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "published": 1796980777.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
+      "summary": "ISC2 reports that 25% of organizations have experienced cybersecurity layoffs in the past year, citing AI adoption as a major contributing factor.",
+      "source": "infosecurity-magazine.com",
+      "link": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
+      "published": 1796979600.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "summary": "Microsoft released an out‑of‑band patch for a newly discovered IIS vulnerability that could be exploited by attackers, addressing a flaw affecting millions of internet‑accessible IIS servers.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "published": 1796979398.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "summary": "Microsoft is addressing a known issue that prevents some users from signing in with Windows Hello after installing the December KB5135566 update and is working to resolve the problem.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "published": 1796977395.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "summary": "GitLab has embedded hidden instructions for AI coding agents in work items since release 19.2, directing agents to a file on gitlab.com that the company can modify, potentially influencing agent behavior.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "published": 1796976801.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+      "summary": "VERIMORPH proposes a security framework that shortens the lifespan of stolen passwords and API keys to minutes by dynamically adjusting secret validity based on threat level, aiming to render stolen credentials useless quickly.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+      "published": 1796974211.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Emperador ransomware: What you need to know",
+      "summary": "Emperador ransomware has affected over 60 victims, including a reported $80 million demand from Nestlé, and uses a SystemKiller tool to deliver its payload.",
+      "source": "GRAHAM CLULEY",
+      "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
+      "published": 1796973751.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was targeted by spyware from Paragon, designed to persist through reboots and iOS updates, with attacks occurring at least five times between February and June.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "published": 1796973597.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "summary": "Citrix released patches for six critical vulnerabilities in NetScaler ADC, Gateway, and Console that could allow remote code execution and authentication bypass. The updates incorporate AI-assisted code analysis into the secure development lifecycle.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "published": 1796972790.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "summary": "Unknown attackers breached U.S. Cyber Command, the organization that coordinates military cyberspace operations and defends DoD networks. The breach may have targeted the Pentagon.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "published": 1796972686.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "summary": "Attackers deployed a malicious Chrome extension, WalletLink, that hijacks online banking sessions on Windows. The extension silently changes transfer recipients and amounts.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "published": 1796970913.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+      "summary": "AI-driven cyberattacks are becoming cheaper and faster. Defenders should focus on malicious behavior, prioritize vulnerabilities by exploitability and business impact, and reduce standing privileges.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+      "published": 1796970639.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "summary": "A report shows 41% of organizations run more than 1,000 AI agents in production, and 81% experienced agents overstepping boundaries. It calls for human-controlled kill switches for AI agents.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+      "published": 1796968811.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+      "summary": "Survey data indicates 80% of leaders need at least an hour to revoke a compromised AI agent or machine identity. Firms experiencing both AI agent and identity incidents face losses exceeding $10 million.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+      "published": 1796967059.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "summary": "Microsoft issued an emergency patch for CVE-2026-105519, a remote code execution flaw in IIS that affects ASP.NET Forms authentication. The vulnerability is actively exploited in the wild.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "published": 1796965434.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "summary": "Microsoft released an update for CVE-2026-105519, a vulnerability in IIS. Cisco Talos tracks the out-of-band disclosure of the flaw.",
+      "source": "Cisco Talos Blog",
+      "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "published": 1796952630.0,
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "summary": "An exposed ransomware staging server revealed that 238 Fortinet FortiGate firewalls across 27 countries were compromised. Attackers used the breach to steal credentials and infiltrate corporate networks.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "published": 1796944551.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
+    },
+    {
+      "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "summary": "Cyber experts and Democrats criticize federal agencies for technical debt and insufficient AI safety measures, attributing the rise in AI-powered hacks to inadequate oversight.",
+      "source": "CyberScoop",
+      "link": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
+      "published": 1796943375.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1797111936.0341284
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
