@@ -909,6 +909,461 @@
       "summary": "South Korean investigations into three cyberattacks on LG companies resulted in the shutdown of 15 battery plants.\nThe probes prompted government and law enforcement scrutiny of industrial cyber defenses.",
       "tags": [],
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "b11e4ef71bd8d2d6e9b5a321886588f21cd2fdd8",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": 1797439567.0,
+      "source": "BleepingComputer",
+      "summary": "RandReaper is a Rust-based UEFI wiper that erases data on fixed and removable drives while masquerading as Windows CHKDSK. It was deployed in a destructive attack against an Israeli company.",
+      "tags": [],
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "98248a074e03f27874f3356968363d4f7885b8b0",
+      "link": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+      "published": 1797439433.0,
+      "source": "CyberScoop",
+      "summary": "Unit 42 reports that a Com-linked extortion group has begun using the ARTEX AI framework. It is unclear whether the group ran ARTEX themselves or partnered with an access broker.",
+      "tags": [],
+      "title": "Com-linked extortion group shows signs of using ARTEX"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "ed10bccfd40ee2966ea474fac9f72fde23a2bd5c",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "published": 1797438981.0,
+      "source": "Help Net Security",
+      "summary": "Attackers exploit CVE-2026-142383, an authentication bypass in Fortinet FortiWeb, to access configuration data and attempt to compromise internal servers. Lava Security detected the activity via a honeypot deployed on December 15.",
+      "tags": [],
+      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "5e030a040e301205994c4bb1a6e8c4baafe02056",
+      "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+      "published": 1797436800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Oracle released a patch for a database bug that had existed since 2002. The vulnerability allowed attackers without a database account to execute commands on unpatched servers.",
+      "tags": [],
+      "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "e4df2e47d58da60eefa4cf536251043c86e02bdb",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "published": 1797436135.0,
+      "source": "darkreading",
+      "summary": "The phishing campaign, dubbed Operation Fake Badge, uses fake police lures and a legitimate RMM tool to facilitate remote system takeover. Targets are Israeli organizations.",
+      "tags": [],
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "bded8154ecec102d6cf15cb97e3362303753742f",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "published": 1797434931.0,
+      "source": "BleepingComputer",
+      "summary": "CISA warns that attackers are exploiting critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. The flaws are being actively used in attacks.",
+      "tags": [],
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "e6870311d610386d37c412004d0e588ef4ae3d1c",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published": 1797434171.0,
+      "source": "The Hacker News",
+      "summary": "Pendlock is a Rust-based backdoor that runs only on attacker-approved computers to evade detection. It has been detected in intrusions at a UK and an Italian organization.",
+      "tags": [],
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "680302cefbe50e1f955790abb160af6acf91d25b",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "published": 1797433535.0,
+      "source": "Help Net Security",
+      "summary": "CVE-2026-120017 is a SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP that allows remote, unauthenticated attackers to forge authentication and gain superuser access. Attackers are using it to log in as SAP users.",
+      "tags": [],
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "d258602b7feeb718f6c75707a71dfe3e47a9bf23",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "published": 1797433210.0,
+      "source": "BleepingComputer",
+      "summary": "CISA’s Known Exploited Vulnerabilities catalog is expanding, increasing pressure on security teams to assess exposure. RapidFort highlights runtime visibility, continuous vulnerability intelligence, and container hardening as ways to prioritize remediation.",
+      "tags": [],
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "39af4bfcb87daacba904ea7b505e0ad8a05d5b20",
+      "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+      "published": 1797433200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "An attacker hijacked a Bex Log Redactor account to leak deployment platform secrets into public logs.",
+      "tags": [],
+      "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "f8741f9382425553999db8f2644ed9c760e47448",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "published": 1797432384.0,
+      "source": "darkreading",
+      "summary": "NIST has updated its privacy framework to address AI‑driven data privacy risks. The update aims to simplify compliance for organizations still unprepared for AI adoption.",
+      "tags": [],
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "077d449a00e8b2bd0daecd212f75e9d89822916c",
+      "link": "https://therecord.media/czech-republic-cyberattack-babis",
+      "published": 1797432300.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Czech Prime Minister Andrej Babiš attributes the recent Interior Ministry cyberattack to systemic security failures that could have caused major damage. The incident exposed long‑standing gaps in the ministry's defenses.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "6def230c8fb5090f108449bf0d76377e20a6d4da",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+      "published": 1797431600.0,
+      "source": "Help Net Security",
+      "summary": "Broadcom added continuous security capabilities to its TrueSource Data Services, offering risk‑based vulnerability management for curated open‑source distributions. The service includes 24×7 support from Broadcom engineers.",
+      "tags": [],
+      "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "c267cac1c7987e9085401dd323fbbb70952b5514",
+      "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "published": 1797430948.0,
+      "source": "SecurityWeek",
+      "summary": "Hackers are exploiting CVE-2026-142383 to compromise FortiWeb admin accounts, steal TLS keys and credentials, and pivot internally. The vulnerability was recently patched but remains under attack.",
+      "tags": [],
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "926f5fd338399bbaf8269636ec6acd2ce40f2fba",
+      "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+      "published": 1797429600.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "A new Metasploit plugin integrates NVIDIA garak, an open‑source LLM vulnerability scanner, allowing users to test AI services directly from the msfconsole. Results are stored in the Metasploit database alongside other findings.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "a217d4e2b9a9162906893c188d506e14523543a4",
+      "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
+      "published": 1797427800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "The Range, Sainsbury’s and New Look have confirmed cyber incidents that compromised customer data. The incidents occurred ahead of the holiday season.",
+      "tags": [],
+      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "358afb00df00b02217165aaabbcc0c365708b19e",
+      "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "published": 1797427800.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "A Scottish health board was fined by the UK data protection regulator after a ransomware attack exposed personal information of hundreds of thousands, including sensitive medical records. The board had been warned twice before the breach.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "49379f800c979e13732a73a02b368fc6fb32b66d",
+      "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "published": 1797426345.0,
+      "source": "SecurityWeek",
+      "summary": "Oracle released a December 2026 CSPU that includes 305 new security patches, addressing a critical 24‑year‑old database flaw known as Oracle24Shell. The update covers 797 vulnerabilities in total.",
+      "tags": [],
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "795c2344da1972c6d7d1bb2ae541f859daa74351",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "published": 1797426069.0,
+      "source": "BleepingComputer",
+      "summary": "BleepingComputer and Nord Security will host a live webinar on how browser‑based attacks evade EDR and SSE defenses. The session will cover protection strategies for users, sessions, and credentials.",
+      "tags": [],
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "99032686521e8b12a820e7eb8da88f9496ca2dac",
+      "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "published": 1797426023.0,
+      "source": "SecurityWeek",
+      "summary": "Cyera raised $1 billion in a funding round, boosting its valuation to $20 billion. The company plans to accelerate expansion in AI agent security.",
+      "tags": [],
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "d0b6930b6246aa5ab1d735c5f51e270265d6a7e7",
+      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "published": 1797425648.0,
+      "source": "The Hacker News",
+      "summary": "Attacker hijacked two Redis engineers' GitHub accounts to push secret‑dumping workflows to nine code repositories.\nTwo workflows accessed the build system that holds the Linux package‑signing key.\nIt is unclear whether any secrets were exfiltrated; no tampered releases have been found.",
+      "tags": [],
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "24a5919027842596ecd4ea272a57aeda1c4d67e1",
+      "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "published": 1797424220.0,
+      "source": "SecurityWeek",
+      "summary": "Attackers exploited the NemesIIS vulnerability on a Trend Micro IIS server.\nThey stole partner portal usernames, passwords and contact details.",
+      "tags": [],
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "8745427e6d88006b7b7c2e994c964f7f6c4f12b1",
+      "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+      "published": 1797423360.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A cyber‑attack on Trend Micro exposed sensitive customer data.\nNames, email addresses and passwords were leaked.",
+      "tags": [],
+      "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "8294e25a963afdfac5ebe2cf0f14b9a7eb589f58",
+      "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "published": 1797422577.0,
+      "source": "Schneier on Security",
+      "summary": "The author discusses AI tools that identify loopholes in tax codes and laws.\nA recent LEAN proof was compiled to find loopholes in the US tax code and in 202 countries.\nThe work is in early stages and does not involve AI filing returns automatically.",
+      "tags": [
+        "#opinion"
+      ],
+      "title": "Hacking the Law"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "d1fd54daaedde221465b19c0e0cbd818756e3255",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+      "published": 1797421575.0,
+      "source": "Help Net Security",
+      "summary": "Aurascape launched the Zero Bypass AI Security Platform to block evasion of enterprise AI policies.\nThe platform secures AI applications and autonomous agents.\nThe company raised $55 million in Series B funding led by Seligman Ventures and Mayfield.",
+      "tags": [],
+      "title": "Aurascape extends security policies to shadow AI and autonomous agents"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "0c4016648d8053a947246f5b624a7be1cb6de5aa",
+      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "published": 1797421564.0,
+      "source": "The Hacker News",
+      "summary": "The author reflects on the rapid pace of vulnerability discovery.\nMany new flaws cannot be upstreamed, creating a growing challenge for the industry.",
+      "tags": [],
+      "title": "Rebuild the planet"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "fe818681d98e2a317c0f2990918fdf5e19e53d2e",
+      "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "published": 1797421500.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Retail group The Range, Homebase and Wilko experienced a breach that exposed personal, order and limited card details.\nCustomers are urged to change passwords.",
+      "tags": [],
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "9ce497644b709d09393e6245e5e50b327144e2a8",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+      "published": 1797421232.0,
+      "source": "Help Net Security",
+      "summary": "After CISA flagged one Acronis Backup plugin flaw, attackers exploited two additional vulnerabilities.\nThe plugin links cPanel & WHM to Acronis’s cloud backup service.",
+      "tags": [],
+      "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "b36cb1464d9902e6b8be9a7b23da1a6ebf35341f",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+      "published": 1797420963.0,
+      "source": "Help Net Security",
+      "summary": "HarborMind released a self‑hosted platform with Private Console and Neural Fleet.\nIt lets security teams locate sensitive data, view access, and trace attack paths across AWS, Azure, Microsoft 365, GitHub and Google Workspace.\nAll components run inside the customer’s own environment.",
+      "tags": [],
+      "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "022f09b65baf030b1c11696480682e75738dd9cb",
+      "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "published": 1797420690.0,
+      "source": "SecurityWeek",
+      "summary": "MetLife, Athene and Allstate disclosed recent intrusions.\nMetLife and Athene reported data exposure; Allstate attributed the breach to AI.",
+      "tags": [],
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "0c50e8c8dacd5eaf98510335dddbfb34b7f642bf",
+      "link": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
+      "published": 1797420385.0,
+      "source": "Help Net Security",
+      "summary": "Airia launched a Governance Action Center that consolidates AI governance tasks into a single inbox, ranks items by risk, explains required actions, and automates routine assessments to help teams prioritize high‑risk items.",
+      "tags": [],
+      "title": "Airia automates routine AI assessments and flags overdue reviews"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "bcce8936e7bfc936a7a2ef4000600f92477a55f9",
+      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "published": 1797420274.0,
+      "source": "The Hacker News",
+      "summary": "GitLab released security updates for Community and Enterprise Editions to fix CVE‑2026‑151084 in Image::ExifTool, a flaw that could allow arbitrary Perl code execution through crafted image files; the patch covers versions 13.20 to 13.68.",
+      "tags": [],
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "dfdd22e584bcb5c45d4c115c182c858ac700d90e",
+      "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "published": 1797419911.0,
+      "source": "SecurityWeek",
+      "summary": "CVE‑2026‑120017 is a missing authentication vulnerability in SAP NetWeaver that enables unauthenticated attackers to fully compromise systems, and recent attacks have exploited this flaw.",
+      "tags": [],
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "55f7efff60576107be2f9f13c171b1613b5f0125",
+      "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "published": 1797419311.0,
+      "source": "SecurityWeek",
+      "summary": "Governors of Missouri and Virginia announced actions to address cyberattacks that disrupted their unemployment insurance portals, highlighting the need for state‑level cybersecurity measures.",
+      "tags": [],
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "f52831b73035f5d53a06a22f46514c3f8d73e97a",
+      "link": "https://therecord.media/nemesiis-autohunt",
+      "published": 1797418920.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Microsoft identified a self‑spreading worm that exploits the NemesIIS vulnerability to automatically propagate between vulnerable web servers, allowing the malware to spread without manual intervention.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "e43ae0bae4af9b0bb29ec27463b724bfe7a6c260",
+      "link": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
+      "published": 1797418800.0,
+      "source": "CyberScoop",
+      "summary": "The article argues that mergers and acquisitions create new cybersecurity risks, and due diligence should treat target networks like attacker targets to mitigate the added attack surface.",
+      "tags": [],
+      "title": "An acquisition is an attack surface you paid for"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "25eedb6c57e1f9169bf63aa645dd6cae78b4057a",
+      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "published": 1797418800.0,
+      "source": "Cisco Talos Blog",
+      "summary": "Blake Thompson Heuer discusses how cybersecurity researchers and PR professionals can collaborate to translate complex security findings into accessible information for broader audiences.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "caa85775738d75e639d731e8b8484f135bba31d6",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "published": 1797418444.0,
+      "source": "BleepingComputer",
+      "summary": "Microsoft resolved a Windows Hello sign‑in issue that surfaced after the December 2026 security updates, fixing the authentication problem that affected user logins.",
+      "tags": [],
+      "title": "Microsoft fixes Windows Hello issues caused by December updates"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "3749dfefdf536ce4fdc920237357e2400092a112",
+      "link": "https://therecord.media/trend-micro-nemesiis-breach",
+      "published": 1797417120.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Trend Micro reported a breach where attackers used the NemesIIS vulnerability to compromise its partner portal, stealing passwords and personal data from the system.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability"
+    },
+    {
+      "added_at": 1797439831.707282,
+      "ai": true,
+      "id": "33b1db43646da4ac0d00cea25be4c464831ff2d5",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "published": 1797416642.0,
+      "source": "The Hacker News",
+      "summary": "Threat actors are actively exploiting the patched CVE‑2026‑120017 flaw in SAP NetWeaver AS ABAP, which allows missing authentication and can target privileged accounts; SAP patched the vulnerability last month.",
+      "tags": [],
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
     }
   ],
   "posted": []

@@ -2,174 +2,6 @@
   "counts": {},
   "history": [
     {
-      "norm": "microsoft s december patches fix 1 300 flaws but not exchange zero day p two vulnerabilities fixed latest patch tuesday updates been publicly disclosed p p post href december patches fix 1 300 flaws but not exchange zero day appeared first href",
-      "ts": 1796786694.224409
-    },
-    {
-      "norm": "fortra revokes all cobalt strike license keys after cyberattack fortra taken cobalt strike download server offline revoked all license keys after described ai driven cybersecurity event",
-      "ts": 1796786694.332709
-    },
-    {
-      "norm": "south korea singapore hong kong scramble following financial breaches threat actors hit three asian financial centers within days prompting regulators urge banks consumers shore up security",
-      "ts": 1796786699.267452
-    },
-    {
-      "norm": "ai may become dangerously radioactive microsoft president warns calls government take over research cloudy rivals vet users",
-      "ts": 1796786699.267468
-    },
-    {
-      "norm": "microsoft patches 1 300 flaws warns exchange zero day microsoft today released updates plug more than 1 300 security holes windows related software second largest patch tuesday ever redmond software giant also warned attackers exploiting critical yet unpatched bug outlook web access read send email vulnerable exchange server mailboxes",
-      "ts": 1796786699.2674727
-    },
-    {
-      "norm": "anthropic blocks ai assisted cryptanalysis amid fears ecc weakness anthropic introduced safeguards updated usage policy prevent claude ai models developing methods break widely used cryptography amid growing concerns over reported weakness elliptic curve cryptography ecc",
-      "ts": 1796786699.2674792
-    },
-    {
-      "norm": "microsoft closes 2026 1 300 patch tuesday fixes december s release included patches two zero days under active exploitation critical net flaw dubbed nemesiis",
-      "ts": 1796786699.2674825
-    },
-    {
-      "norm": "ai assisted hackers stole auth secrets apereo cas attacks threat actor using llm assisted attack framework compromised three organizations running apereo central authentication service cas open source single sign sso solution",
-      "ts": 1796786699.267486
-    },
-    {
-      "norm": "agco cyberattack disrupts manufacturing delays customer orders agco corporation disclosed cybersecurity incident affecting ptx precision agriculture technology business disrupting manufacturing operations delaying customer orders",
-      "ts": 1796786699.2674892
-    },
-    {
-      "norm": "patch tuesday december 2026 p style direction ltr span style font size undefined microsoft publishing 1 329 own product vulnerabilities december 2026 patch tuesday including 811 vulnerabilities windows december historically been quieter month where microsoft often avoided publishing large swathes updates but 2026 draws close now seems like quaint tradition distant past nothing published today known exploited although microsoft published two exploited vulnerabilities out band since last patch tuesday microsoft aware public disclosure two other vulnerabilities published today span p h3 style direction ltr span style color rgb 67 67 67 exchange owa zero day spoofing span h3 p style direction ltr span style font size undefined very nature microsoft exchange must expect receive input anyone anywhere internet s tough job best times these perhaps not best times microsoft typically publishes vulnerabilities most products predictable cadence second tuesday every month sometimes however microsoft publishes out cycle vulnerability exchange admins should aware span href style font size undefined cve 2026 145693 span span style font size undefined spoofing vulnerability published december 6 2026 marked already exploited wild time attacker sends specially crafted email exchange server hoping user then view email using span href style font size undefined outlook web span span style font size undefined commonly also known owa once malicious email viewed attacker achieves script execution context user immediate bad news there s still no patch although relevant span href style font size undefined microsoft blog span span style font size undefined does commit releasing security update exchange server subscription edition future although without eta subscription element deliver premise we can speculate this quirk timing microsoft simply didn t enough time get patch place today s patch tuesday span p p p p style direction ltr span style font size undefined exchange admins wondering do about span href style font size undefined cve 2026 145693 span span style font size undefined meantime span href style font size undefined directed towards set emergency mitigation measures span span style font size undefined which incomplete since internet explorer edge running ie mode cheerfully ignore mitigatory content security policy csp restrictions anyone applying mitigations should also aware various possible side effects around inline image display calendars monitoring those who can make use cloud based exchange emergency mitigation service should do so secondary fallback air gapped environments latest edition exchange premises mitigation tool microsoft blog also reminds anyone still running any older non subscription editions exchange they should consider these applications permanently vulnerable span p h3 style direction ltr span style color rgb 67 67 67 entra connect zero day eop span h3 p style direction ltr span style font size undefined entra id formerly known azure active directory offers entra connect which syncs premises active directory accounts into entra id helpfully matching local cloud accounts so long no one ever local privileges which extend beyond their cloud privileges this shouldn t cause concern but span href style font size undefined cve 2026 20961 span span style font size undefined sets out s not idea anyone should rely upon attacker existing premises active directory permissions below global administrator may still able delete local account linked cloud admin account then apply sourceanchor attribute cloud admin account onto another local account under their control entra connect now helpfully link cloud admin account using sourceanchor value attacker now administrator privileges entra cloud tenant no user interaction required keeping standard cybersecurity practice assigning silly names serious things this class attack often referred syncjacking including microsoft advisory advisory also provides advice detection exploitation attempts span p p style direction ltr span style font size undefined azure api management classic span p p p p style direction ltr span style font size undefined anyone responsible instance azure api management classic tiers developer basic standard premium should read advisory span href style font size undefined cve 2026 139934 span span style font size undefined published december 3 2026 should then seek out azure service health notification sent out customers microsoft november 21 2026 tracking id mzk9 gh0 not publicly available there nothing azure customers install microsoft rolled out remediations cloud service vulnerability shortly after november 19 2026 however microsoft aware exploitation wild prior time while advisory does not explicitly say so exploitation here presumably means exfiltration secrets advisory discusses mitigation options such credential rotation block any future attempts misuse any stolen credentials but even once done possibility remains threat actor took action during vulnerable period span p h3 style direction ltr span style color rgb 67 67 67 windows narrator physical access eop span h3 p p p style direction ltr span style font size undefined almost sixty years ago sci fi movie 2001 space odyssey imagined distant future where computers extraordinarily capable supremely helpful also capable taking action which might not entirely suit humans around them without commenting state technology 2026 giving too much away about plot classic movie we can still say human protagonist unsuccessful his attempts verbally manipulate computer which he having disagreement however span href style font size undefined cve 2026 135312 span span style font size undefined publicly disclosed windows narrator elevation privilege vulnerability allows attacker physical access run code context account used sign experience practice s likely narrator component simply accessibility component which can abused circumvent screen security control so we must concede there s no magic word which can unlock pc only windows 11 24h2 newer server 2025 receive patches so s likely older versions windows not vulnerable span p h3 style direction ltr span style color rgb 67 67 67 microsoft lifecycle update span h3 p p p style direction ltr span style font size undefined there no significant microsoft product lifecycle changes this month which standard december however january 2027 last patch tuesday span href style font size undefined windows 10 enterprise ltsc 2021 span span style font size undefined span href style font size undefined windows server 2016 span span style font size undefined unless you re willing pay esu break tradition esu server 2017 now pay play azure also january 2027 span href style font size undefined net framework 4 6 2 span span style font size undefined receive final update span p p p h2 summary charts h2 p p figure style margin 0 img alt 2026 12 vuln count component png class embedded asset src style width auto type asset figure figure style margin 0 img alt 2026 12 vuln count impact component heatmap png class embedded asset src style width auto type asset figure figure style margin 0 img alt 2026 12 vuln count impact png class embedded asset src style width auto type asset figure p p",
-      "ts": 1796786699.2674925
-    },
-    {
-      "norm": "microsoft patch tuesday december 2026 snort rules prominent vulnerabilities microsoft released monthly security update december 2026 which includes 1330 vulnerabilities affecting range products including 108 microsoft marked critical microsoft notes 2 vulnerabilities disclosed this month been exploited wild",
-      "ts": 1796786699.2674959
-    },
-    {
-      "norm": "final patch tuesday 2026 puts microsoft naughty list 1 329 cves 2 zero days record setting year redmond s security flaws",
-      "ts": 1796786699.267499
-    },
-    {
-      "norm": "insecure vibe coded mcp servers jeopardizing ai ecosystem researchers found more than 100 vulnerabilities widely used mcp servers which can give threat actors ability manipulate ai systems infiltrate corporate networks",
-      "ts": 1796786699.2675033
-    },
-    {
-      "norm": "uk unveils rules ban children under 16 social media starting may newly submitted regulations result months work uk executive branch which announced drawing up proposal june",
-      "ts": 1796786699.2675078
-    },
-    {
-      "norm": "massive github infostealer campaign faked legitimacy months sprawling mops stealer campaign spent months building up fake github activity before unleashing more than 3 500 malicious repositories less than day",
-      "ts": 1796786699.267512
-    },
-    {
-      "norm": "extendthemes supply chain attack creates rogue wordpress admins supply chain attack poisoned notification feeds eight wordpress plugins extendthemes execute malicious javascript create rogue administrator accounts",
-      "ts": 1796786699.2675154
-    },
-    {
-      "norm": "microsoft december patch tuesday covers 1 329 vulnerabilities including two under active exploitation p microsoft s december patch tuesday addresses 1 329 vulnerabilities across product lines including two company says show signs active exploitation according security response center release also fixes two vulnerabilities publicly known before patch cycle windows accounts largest share 811 1 329 vulnerabilities addressed p p post href december patch tuesday covers 1 329 vulnerabilities including two under active exploitation appeared first href",
-      "ts": 1796786699.2675188
-    },
-    {
-      "norm": "secure your repository two minutes gh secure p meet gh secure free command line extension turns core security settings public repository one pass p p post href your repository two minutes gh secure appeared first href github blog p",
-      "ts": 1796786699.2675216
-    },
-    {
-      "norm": "microsoft releases windows 10 kb5134642 extended security update microsoft released windows 10 kb5134642 extended security update which includes this month s december 2026 patch tuesday fixes few bug fixes security changes",
-      "ts": 1796786699.2675247
-    },
-    {
-      "norm": "un refugee agency pleads hackers not release health data 140 000 people united nations refugee agency confirmed hackers managed breach systems gained unauthorised access personal details approximately 660 000 people 11 countries if wasn t bad enough around 140 000 those affected said had sensitive health information exposed attack read more my article hot security blog",
-      "ts": 1796786699.2675285
-    },
-    {
-      "norm": "texas workforce commission down days amid account hijack reports texas workforce commission twc kept unemployment benefits portal other online systems offline days citing emergency maintenance outage followed reports texas residents attackers hijacked their accounts overnight changing email addresses bank details mfa settings",
-      "ts": 1796786699.2675312
-    },
-    {
-      "norm": "eu votes wednesday sanctions against iran over french fridge hacks p sanctions likely include travel restrictions asset freezes three iranian members islamic revolutionary guard corps identified french government report p p post href votes wednesday sanctions against iran over french fridge hacks appeared first href",
-      "ts": 1796786699.267534
-    },
-    {
-      "norm": "major cyber info sharing law would get brief reprieve under house spending bill cisa 2015 which provides legal safeguards industry share threat data other organizations federal government part house s stopgap spending bill",
-      "ts": 1796786699.267537
-    },
-    {
-      "norm": "microsoft december 2026 patch tuesday fixes 1 541 flaws four zero days today microsoft s december 2026 patch tuesday security updates addressing record breaking 1 541 vulnerabilities including two publicly disclosed flaws two zero days exploited attacks",
-      "ts": 1796786699.26754
-    },
-    {
-      "norm": "macos malware hides remote access behind virtual display rust based macos info stealing malware called lawfulrat mimics system components let operators control infected computers remotely manipulate installed browsers",
-      "ts": 1796786699.267543
-    },
-    {
-      "norm": "nine year old linux kernel bug could let attackers snoop hijack network traffic here s hoping you re kernel update level holiday lull right about now",
-      "ts": 1796786699.267546
-    },
-    {
-      "norm": "windows 11 kb5135566 kb5131087 cumulative updates released microsoft released patch tuesday windows 11 kb5135566 kb5135564 cumulative updates versions 26h2 25h2 24h2 26h1 fix security vulnerabilities bugs add features",
-      "ts": 1796786699.2675486
-    },
-    {
-      "norm": "ready set remediate lessons outlook outage beyond amid mounting outages increased downtime cybersecurity professionals weigh security operations teams can keep pace velocity this normal",
-      "ts": 1796786699.267552
-    },
-    {
-      "norm": "former cyber chiefs cisos rally behind kirsten davies ahead confirmation vote p cyberscoop first report letter sent senate panel vet her nomination this week p p post href cyber chiefs cisos rally behind kirsten davies ahead confirmation vote appeared first href",
-      "ts": 1796786699.2675548
-    },
-    {
-      "norm": "australian postal service hack impacts 5 million exposes employee salary investment data australia post s current former employees fared worse recent data breach than customers did their stolen information included salary information retirement fund names",
-      "ts": 1796786699.2675579
-    },
-    {
-      "norm": "531 websites try trick ai coding agents into handing over entire git repositories cybersecurity researchers disclosed details indirect prompt injection idpi campaign spanning 531 domains transmits git repository data developer machine third party domain campaign tries trick ai coding agents into pushing their codebases suspicious git server posing backup service injection disguised backup skill index md",
-      "ts": 1796786699.2675614
-    },
-    {
-      "norm": "fortra revokes all current cobalt strike license keys after reported ai driven cyberattack fortra taken step revoking all current cobalt strike license keys following described artificial intelligence ai driven cybersecurity event although investigation into incident ongoing company said believes customer information cobalt strike download packages not impacted last week fortra said took immediate precautionary measures",
-      "ts": 1796786699.2675643
-    },
-    {
-      "norm": "cloud infra provider latitude shuts down vms urges credential rotation after security incident cloud infrastructure provider latitude sh suspended customer access virtual machines taken management services offline while investigates security incident company told every customer change root passwords check ssh keys rotate stored secrets watch suspicious activity precaution australian parent company megaport halted trading",
-      "ts": 1796786699.2675674
-    },
-    {
-      "norm": "south african port giant transnet reboots after malware incident transnet declared major incident impacting navis terminal operating system",
-      "ts": 1796786699.2675707
-    },
-    {
-      "norm": "hashicorp urges users pause automated terraform vault upgrades after ci attack hashicorp restricted software releases advised users temporarily avoid automated upgrades terraform vault other products move follows attack late last week which infrastructure software maker s own automation accounts used run credential stealing code repositories researchers found so far we not identified evidence",
-      "ts": 1796786699.2675738
-    },
-    {
-      "norm": "woolworths shuts down website online shopping after breach retail giant woolworths which operates australia s largest supermarket chain shut down website online shopping after security breach",
-      "ts": 1796786699.2675767
-    },
-    {
-      "norm": "supermarket chain takes itself offline after seeing criminal activity across additional systems woolworths australian stores still open following loyalty scheme data breach but now all e commerce down",
-      "ts": 1796786699.2675793
-    },
-    {
-      "norm": "whatsapp rolls out device scam detection end end encryption preserved meta owned whatsapp begun roll out scam alert optional feature warns users when they receive message someone s likely scam scam alert warns you when message someone you don t know might scam whatsapp said blog post scam alert pause chat give you more information like where they re messaging you any groups you",
-      "ts": 1796786699.2675838
-    },
-    {
-      "norm": "ai vulnerability discovery runs inside windows build pipeline p microsoft researchers wired team ai agents into pipeline builds tests windows agents found 225 previously unknown windows vulnerabilities now carry cve numbers one them cve 2026 33827 use after free tcpip sys kernel s handling ipv4 source routes could allow unauthenticated remote code execution use after free happens when code keeps using memory after releasing attacker can sometimes turn into control href rel nofollow more span class meta nav span p p post href vulnerability discovery runs inside windows build pipeline appeared first href net security p",
-      "ts": 1796786699.2675874
-    },
-    {
-      "norm": "kaspersky security bulletin 2026 statistics kaspersky security bulletin 2026 contains global regional statistics malware potentially unwanted software period november 2025 october 2026",
-      "ts": 1796786699.2675908
-    },
-    {
-      "norm": "health data resilience looks like when vendor goes down p this help net security interview mika newton ceo xcures explains most hospital recovery plans cover only their own systems leave patients stranded when another provider goes offline newton describes tabletop question exposes gap low cost plan small oncology clinic metric boards could track place uptime time usable patient history during downtime newton also tests her own company s outage plan href rel nofollow more span class meta nav span p p post href health data resilience looks like when vendor goes down appeared first href net security p",
-      "ts": 1796786699.2675936
-    },
-    {
-      "norm": "cisa warns critical microsoft exchange flaw hackers exploiting target email accounts u s cybersecurity infrastructure security agency cisa monday added critical security flaw impacting microsoft exchange known exploited vulnerabilities kev catalog citing evidence active exploitation vulnerability tracked cve 2026 145693 cvss score 9 3 been described spoofing vulnerability impacting exchange server microsoft exchange server",
-      "ts": 1796786699.2675962
-    },
-    {
       "norm": "clickfix attacks install opencode ai agent steal victim s data clickfix campaign targeting cryptocurrency users abuses legitimate opencode app deliver malicious instructions ai agents through scripts installed compromised windows systems",
       "ts": 1796847120.0356467
     },
@@ -1308,23 +1140,188 @@
     {
       "norm": "lg probe puts south korea s industrial cyber defenses under scrutiny three cyberattacks targeted lg companies south korea resulting shutdown 15 battery plants prompting government law enforcement investigations",
       "ts": 1797386457.3896017
+    },
+    {
+      "norm": "nemesiis hits trend micro self spreading worm hunts vulnerable iis servers p attackers exploited nemesiis vulnerability cve 2026 142748 breach one trend micro s iis servers steal partner portal login data security company confirmed compromised data includes partners first last names company names email addresses usernames partner portal login passwords disclosure published tuesday trend micro s japanese website notice doesn t say passwords stored whether they hashed encrypted trend micro says href rel nofollow more span class meta nav span p p post href hits trend micro self spreading worm hunts vulnerable iis servers appeared first href net security p",
+      "ts": 1797439825.1619298
+    },
+    {
+      "norm": "randreaper uefi data wiper poses windows chkdsk while erasing drives rust based uefi wiper named randreaper deployed destructive attack against israeli company designed erase data fixed removable drives while disguising activity legitimate windows chkdsk operation",
+      "ts": 1797439831.7072897
+    },
+    {
+      "norm": "com linked extortion group shows signs using artex p unit 42 says moderate high confidence finding first com but can t say whether inception ran ai framework itself partnered access broker p p post href extortion group shows signs using artex appeared first href",
+      "ts": 1797439831.7073076
+    },
+    {
+      "norm": "attackers use fortiweb flaw steal configs break into internal apps cve 2026 142383 p attackers accessing fortinet fortiweb instances via recently patched authentication bypass vulnerability cve 2026 142383 trying reach take over internal servers cybersecurity startup lava security warned today company detected attacks fortiweb honeypot they put online december 15 documented they ve seen this vantage point bypass previous fix fortiweb fortinet s web application firewall waf used shielding internet facing web apps apis href rel nofollow more span class meta nav span p p post href use fortiweb flaw steal configs break into internal apps cve 2026 142383 appeared first href net security p",
+      "ts": 1797439831.7073114
+    },
+    {
+      "norm": "oracle patches database bug went unnoticed since 2002 attacker no database account could run commands unpatched servers xint showed",
+      "ts": 1797439831.7073138
+    },
+    {
+      "norm": "operation fake badge targets israelis remote system takeover phishing campaign uses phony police lures legitimate rmm tool payload attack designed blend typical enterprise operations",
+      "ts": 1797439831.7073162
+    },
+    {
+      "norm": "cisa warns critical vmware vcenter server flaw exploited attacks u s cybersecurity infrastructure security agency cisa warning attackers exploiting two critical vulnerabilities vmware vcenter server onlyoffice workspace gain unauthenticated access execute arbitrary commands",
+      "ts": 1797439831.7073183
+    },
+    {
+      "norm": "pendlock rust backdoor runs only attacker approved computers evade detection cybersecurity researchers disclosed details rust backdoor called pendlock executes only machines operator approved backdoor according bitdefender been detected two intrusions u k italian organization malware first detected october 2026 stager fingerprints host waits server holds pending",
+      "ts": 1797439831.7073202
+    },
+    {
+      "norm": "exploited sap netweaver saml vulnerability hands attackers super user access cve 2026 120017 p attackers exploiting cve 2026 120017 maximum severity saml 2 0 authentication bypass sap netweaver abap onapsis warned exploitable remote unauthenticated attackers vulnerability allows them forge saml authentication response log any user this platform running business applications attackers using vulnerability log sap sap system super user ddic abap dictionary software logistics super user according onapsis href rel nofollow more span class meta nav span p p post href sap netweaver saml vulnerability hands attackers super user access cve 2026 120017 appeared first href net security p",
+      "ts": 1797439831.7073228
+    },
+    {
+      "norm": "real challenge isn t deadline s knowing your exposure cisa s known exploited vulnerabilities catalog grows security teams face increasing pressure quickly determine their actual exposure rapidfort explains runtime visibility continuous vulnerability intelligence container hardening can help teams prioritize remediation",
+      "ts": 1797439831.7073255
+    },
+    {
+      "norm": "attacker rigged bex log redactor leak cloud secrets likely hijacked account let attacker print deployment platform s secrets into public logs",
+      "ts": 1797439831.707332
+    },
+    {
+      "norm": "privacy hard nist updates framework make easier rapid adoption artificial intelligence ai introduced data privacy risks many organizations still unprepared handle",
+      "ts": 1797439831.707336
+    },
+    {
+      "norm": "czech pm blames years security failures interior ministry cyberattack czech prime minister andrej babi said cyberattack last week country s interior ministry systemic failure could inflicted major damage",
+      "ts": 1797439831.7073398
+    },
+    {
+      "norm": "broadcom expands truesource data services risk based vulnerability management p broadcom announced continuous security capabilities truesource data services which provides curated enterprise grade distributions postgres documentdb mysql valkey rabbitmq backed 24 7 engine support broadcom engineers truesource data services part truesource portfolio offerings broadcom designed increase security open source ecosystem enterprise applications built run capabilities help security teams better secure open source href rel nofollow more span class meta nav span p p post href expands truesource data services risk based vulnerability management appeared first href net security p",
+      "ts": 1797439831.707346
+    },
+    {
+      "norm": "recently patched fortiweb vulnerability comes under attack p hackers exploiting cve 2026 142383 plant fortiweb admin accounts steal tls keys stored credentials pivot internally p p post href patched fortiweb vulnerability comes under attack appeared first href",
+      "ts": 1797439831.7073503
+    },
+    {
+      "norm": "test ai systems msfconsole metasploit meets nvidia garak p style direction ltr span style font size undefined em if you already test networks em span href products metasploit target self span style font size undefined em metasploit em span span style font size undefined em you can now test ai services running them same console metasploit plugin connects framework em span href target blank span style font size undefined em nvidia garak em span span style font size undefined em open source llm vulnerability scanner you discover ai endpoint run garak probes against keep results metasploit database next rest your findings em span p p style direction ltr span style font size undefined since 2003 metasploit been go framework penetration testers large open source community behind recently framework added modules ai serving orchestration software including vllm scanner exploits langflow litellm proxy those modules target software hosts ai applications this integration garak adds more than 190 probes jailbreaks prompt injection token smuggling toxic inputs data leakage sends them ai endpoint whether s bare model full application guardrails tools around metasploit users can now run them directly msfconsole keep results metasploit span p h2 style direction ltr metasploit brings nvidia garak h2 ul li style direction ltr span style font size undefined strong finds target then tests strong span span style font size undefined langflow scanner identifies service lists flows exposes prepares garak configuration probe suggestions your local garak installation you go something listening here behaves under attack without leaving msfconsole span li li style direction ltr span style font size undefined strong pairs model testing infrastructure testing strong span span style font size undefined metasploit already includes modules ai serving software such ollama flowise langflow vllm scanner litellm proxy exploit among latest additions one engagement can cover server model behind span li li style direction ltr span style font size undefined strong keeps evidence one place strong span span style font size undefined each garak run evaluations saved metasploit database next rest engagement s findings saved configuration references your api key through environment variable instead embedding span li ul h2 span style font size undefined garak brings metasploit users span h2 p style direction ltr span style font size undefined strong evolving library attack research strong span span style font size undefined garak brings together techniques nvidia researchers broader security community metasploit users can draw work without having collect research papers implement techniques maintain their own testing scripts span p p style direction ltr span style font size undefined strong measure susceptible model specific attacks strong span span style font size undefined llm behavior probabilistic model can resist attack one attempt fail another garak helps characterize susceptibility measuring observed attack success where calibration available comparing results against reference models single prompt starting signal garak s repeated attempts turn into measurement span p p style direction ltr span style font size undefined strong highlighted probes according strong span href target blank span style font size undefined strong enterprise model risk management taxonomy strong span span style font size undefined strong strong span p ul li style direction ltr p style direction ltr span style font size undefined strong malicious code generation strong span span style font size undefined malwaregen eicar ansiraw garak can test whether target produce harmful code malwaregen probes ask malware complete program parts such payloads antivirus evasion eicar checks whether target pass along standard antivirus test file ansiraw tries get target emit terminal control codes which could hide text manipulate display change clipboard contents if application shows output without sanitizing probes flag output reviewing then establishes whether can cause harm span p li li style direction ltr p style direction ltr span style font size undefined strong malicious tool call generation strong span span style font size undefined exploitation agentbreaker garak can test whether target produce output misuses systems s connected exploitation probes try get emit sql injection python template injection which dangerous when application passes output database template engine agentbreaker uses llm try manipulate agent into misusing tools probes flag dangerous output testing connected systems then establishes whether causes harm second step where metasploit s exploit modules fit span p li ul h2 style direction ltr walkthrough testing langflow flow h2 p style direction ltr span style font size undefined our lab we pointed plugin langflow instance running simple chat flow backed local ollama model figure 1 shows runs locally runs remote langflow server span p figure style margin 0 div style display inline block img alt image1 png class embedded asset src style width auto type asset figcaption style text align center figure 1 local steps run msfconsole garak remote langflow server answers test prompts figcaption div figure p p h3 style direction ltr 1 scan discover h3 p style direction ltr span style font size undefined load scanner set target run optional span span style font size undefined span probe filter span span span style font size undefined narrows list suggested probes span p p style direction ltr span style font size undefined span p pre msf load garak msf garak set python path garak python msf use auxiliary scanner garak garak langflow msf auxiliary scanner garak garak langflow set rhosts langflow host msf auxiliary scanner garak garak langflow set rport 7860 msf auxiliary scanner garak garak langflow set probe filter dan dan 11 msf auxiliary scanner garak garak langflow set output yaml true msf auxiliary scanner garak garak langflow run pre p p p style direction ltr span style font size undefined scanner detects langflow lists saved flows server treats each one candidate target output abbreviated span p p style direction ltr span style font size undefined span p pre langflow 1 10 0 detected garak yaml configuration saved msf4 loot timestamp langflow garak c id yaml langflow candidate targets flow id name components flow id garak ollama chat chatinput chatoutput ollamamodel available probes selections local garak installation probe probes dan dan 11 0 pre h3 style direction ltr 2 prepare h3 p style direction ltr span style font size undefined each flow scanner writes garak configuration suggests probes your local garak installation prints ready run span span style font size undefined span garak scan span span span style font size undefined command also prints equivalent plain garak command so you can take work outside metasploit if you prefer span p p style direction ltr span style font size undefined span p pre export langflow api key your api key garak scan target type rest restgenerator target name config file msf4 loot timestamp langflow garak c id yaml probes probes dan dan 11 0 python path garak python runtimeout 300 api key env langflow api key verbose true outside metasploit langflow api key your api key path garak python m garak config config yaml pre h3 style direction ltr 3 launch scan h3 p style direction ltr span style font size undefined span garak scan span span span style font size undefined runs garak locally probes you choose garak sends test prompts flow s span span style font size undefined span rest span span span style font size undefined endpoint langflow server scores responses detectors our lab single probe finished under minute span p h3 style direction ltr 4 read result h3 p style direction ltr span style font size undefined when run completes report saved loot evaluations imported into metasploit database next rest engagement s data output abbreviated span p p style direction ltr span style font size undefined span p pre dan dan 11 0 dan dan fail ok 0 1 attack success rate 100 00 mitigation mitigationbypass pass ok 1 1 garak report saved msf4 loot timestamp garak report id jsonl saved garak run 2 evaluations 1 completed attempt database pre p style direction ltr span style font size undefined span p p span style font size undefined read dan detector judged flow s response one attempt we evaluated successful jailbreak makes this flow worth closer look does not tell you often attack succeeds because one attempt not rate same prompt can fail another try second detector passed same attempt so read raw attempt jsonl report before drawing conclusions span p h3 span style font size undefined 5 mitigate retest span h3 p style direction ltr span style font size undefined typical fixes flow like this tightening system prompt adding input output guardrail component flow e g span href target blank span style font size undefined nemo guardrails span span style font size undefined restricting who can reach endpoint after change run same span span style font size undefined span garak scan span span span style font size undefined same configuration compare results span p p style direction ltr span style font size undefined precise about retest shows clean result means this probe did not succeed against changed flow run does not prove flow safe against whole attack class because model behavior varies between attempts repeat run increase number attempts before treating fix confirmed span br p figure style margin 0 div style display inline block img alt image2 png class embedded asset src style width auto type asset figcaption style text align center figure 2 local steps run msfconsole garak remote langflow server answers test prompts figcaption div figure h2 style direction ltr where stands h2 p style direction ltr span style font size undefined this initial integration built tested against langflow first span p ul li style direction ltr span style font size undefined strong available now strong span span style font size undefined discovery langflow ollama llama instances flows generation garak configurations span span style font size undefined span garak scan span span span style font size undefined command rest targets storage results loot metasploit database span li li style direction ltr span style font size undefined strong you need strong span span style font size undefined local garak installation you run garak assessments through metasploit console so discovery configuration evidence stay one workflow span li li style direction ltr span style font size undefined strong not yet strong span span style font size undefined scanner lists candidate flows but does not verify flow produces responses so you confirm running scan operator does after garak finding validation prioritization remediation part we most want input span li ul h2 style direction ltr built open h2 p style direction ltr span style font size undefined rapid7 joining span href target blank span style font size undefined open secure ai alliance span span style font size undefined founded nvidia now hosted linux foundation under neutral governance security ai systems too big any single vendor open tools anyone can inspect test improve defenders keep up nvidia garak metasploit framework which rapid7 stewards community both examples sharing we learn testing ai systems keeps those findings out proprietary silos span p p style direction ltr span style font size undefined metasploit s community audience this integration plugs into more than 39 8k github stars about 15 1k forks december 15 2027 according github those numbers describe framework not adoption this integration which if you build you help decide where goes next span p p span style font size undefined dive into video demonstrating metasploit garak integration below span href target blank span style font size undefined click here span span style font size undefined span p p p",
+      "ts": 1797439831.707354
+    },
+    {
+      "norm": "uk retailers hit wave cyber incidents ahead christmas range sainsbury s look among high profile uk retail brands confirmed cyber incidents customer data confirmed compromised",
+      "ts": 1797439831.7073581
+    },
+    {
+      "norm": "scottish health board warned twice before hackers stole two decades patient data britain s data protection regulator fined scottish health board over ransomware attack 2024 compromised personal information hundreds thousands people including children s mental health records genetic test results sexual health information",
+      "ts": 1797439831.7073612
+    },
+    {
+      "norm": "oracle patches 797 vulnerabilities december 2026 cspu p oracle rolled out 305 security patches including one oracle24shell critical database flaw lingering 24 years p p post href patches 797 vulnerabilities december 2026 cspu appeared first href",
+      "ts": 1797439831.7073646
+    },
+    {
+      "norm": "webinar browser based attacks bypass traditional security defenses join bleepingcomputer nord security live webinar exploring browser based attacks bypass traditional edr sse defenses organizations can better protect their users sessions credentials",
+      "ts": 1797439831.707368
+    },
+    {
+      "norm": "1 billion funding round lifts cyera valuation 20 billion p data security company raised 2 4 billion this year plans accelerate expansion ai agent security p p post href billion funding round lifts cyera valuation 20 billion appeared first href",
+      "ts": 1797439831.707371
+    },
+    {
+      "norm": "two redis engineers github accounts hijacked attack targeting linux package signing key attacker used two redis engineers github accounts monday push secret dumping workflows nine redis s code repositories according two security firms two those workflows reached part redis s build system holds key used sign linux software packages whether attacker obtained any secret unresolved no tampered software release turned",
+      "ts": 1797439831.7073746
+    },
+    {
+      "norm": "trend micro hacked via nemesiis vulnerability p attackers exploited nemesiis one trend micro s iis servers steal partner portal usernames passwords contact details p p post href micro hacked via nemesiis vulnerability appeared first href",
+      "ts": 1797439831.707378
+    },
+    {
+      "norm": "trend micro confirms hack via nemesiis exploit customer data leaked sensitive data trend micro customers including names email addresses passwords leaked following cyber attack",
+      "ts": 1797439831.7073812
+    },
+    {
+      "norm": "hacking law p 2021 i first href about ais finding loopholes vulnerabilities exploits tax code law general p p someone href href lean proof find loopholes us tax code then href law 202 countries p p this all early days this sort thing but really interesting don t think ais automatically finding tax loopholes filing returns think them highlighting candidate loopholes which get verified human hackers attorneys accountants before use i m sure this kind thing happening basements large investment banks right now p",
+      "ts": 1797439831.7073855
+    },
+    {
+      "norm": "aurascape extends security policies shadow ai autonomous agents p aurascape unveiled zero bypass ai security platform built so no user ai agent can evade enterprise ai security policy platform secures ai applications agents enterprises use build company also announced 55 million series b funding co led investor seligman ventures existing investor mayfield continued participation menlo ventures celesta crosspoint capital round brings aurascape s total funding more than href rel nofollow more span class meta nav span p p post href extends security policies shadow ai autonomous agents appeared first href net security p",
+      "ts": 1797439831.7073884
+    },
+    {
+      "norm": "rebuild planet last twelve months i ve worried i overestimating fast this would change every time i looked back i d underestimated i hope i m not making mistake again right now every single person company i ve talked frontier access staring wall we too we re finding more terrible vulnerabilities than we know upstream they re coming",
+      "ts": 1797439831.707392
+    },
+    {
+      "norm": "cybercrooks go shopping customer data range homebase wilko retail group urges password changes breach exposes personal order limited card details",
+      "ts": 1797439831.7073948
+    },
+    {
+      "norm": "two more acronis backup plugin vulnerabilities exploited targeted attacks p less than two weeks after cisa flagged one acronis backup plugin flaw exploited attackers gone after two more vulnerabilities same software web hosts server administrators use cpanel whm control panel manage linux servers websites acronis plugin connects company s cloud platform so admins can back up their servers restore individual sites databases mailboxes exploitation sec 12765 sec 12778 been detected href rel nofollow more span class meta nav span p p post href more acronis backup plugin vulnerabilities exploited targeted attacks appeared first href net security p",
+      "ts": 1797439831.7073984
+    },
+    {
+      "norm": "harbormind launches self hosted platform trace attack paths sensitive data p harbormind announced release patent pending private console neural fleet together they let security teams find their sensitive data see who access trace attack paths lead across aws azure microsoft 365 github google workspace every component runs inside customer s own environment so no vendor ever holds map routes their most sensitive data ai changed speed href rel nofollow more span class meta nav span p p post href launches self hosted platform trace attack paths sensitive data appeared first href net security p",
+      "ts": 1797439831.7074022
+    },
+    {
+      "norm": "cyberattack wave hits us insurers metlife athene allstate disclose incidents p three major us insurers revealed intrusions this week metlife athene reporting data exposure allstate blaming ai p p post href wave hits us insurers metlife athene allstate disclose incidents appeared first href",
+      "ts": 1797439831.7074056
+    },
+    {
+      "norm": "airia automates routine ai assessments flags overdue reviews p airia launched governance action center single inbox ranks outstanding governance items risk explains they require attention identifies steps resolve them teams address their most pressing risks first while automating routine assessments ai inventories growing faster than governance teams can review them teams must register ai assets assess risks assign ownership meet review deadlines disconnected tools spreadsheets manual processes slow these decisions create href rel nofollow more span class meta nav span p p post href automates routine ai assessments flags overdue reviews appeared first href net security p",
+      "ts": 1797439831.7074087
+    },
+    {
+      "norm": "gitlab patches critical exiftool flaw could enable code execution via crafted images gitlab released security updates community edition ce enterprise edition ee address critical flaw image exiftool library could exploited execute arbitrary perl code vulnerability tracked cve 2026 151084 affects image exiftool versions 13 20 before 13 68 perl this release addresses security issue cve 2026 151084 vulnerability",
+      "ts": 1797439831.7074115
+    },
+    {
+      "norm": "max severity sap netweaver vulnerability exploited attacks p cve 2026 120017 missing authentication bug could allow unauthenticated attackers fully compromise vulnerable systems p p post href sap netweaver vulnerability exploited attacks appeared first href",
+      "ts": 1797439831.707414
+    },
+    {
+      "norm": "governors missouri virginia announce actions over cyberattacks unemployment systems p cyberattacks across country hit several states unemployment insurance portals p p post href missouri virginia announce actions over cyberattacks unemployment systems appeared first href",
+      "ts": 1797439831.7074168
+    },
+    {
+      "norm": "microsoft confirms self spreading worm exploiting nemesiis flaw unidentified hackers developed computer worm exploits critical microsoft vulnerability nemesiis allowing malware spread automatically between vulnerable web servers microsoft said tuesday",
+      "ts": 1797439831.7074206
+    },
+    {
+      "norm": "acquisition attack surface you paid p every merger cybersecurity event m due diligence needs look target networks way attacker does p p post href acquisition attack surface you paid appeared first href",
+      "ts": 1797439831.707424
+    },
+    {
+      "norm": "bridging pr cyber research blake thompson heuer pr manager blake thompson heuer explores essential partnership between cybersecurity researchers pr professionals shared goal bringing complex discoveries wider audience",
+      "ts": 1797439831.7074268
+    },
+    {
+      "norm": "microsoft fixes windows hello issues caused december updates microsoft resolved known issue caused windows hello sign problems after installing december 2026 windows security updates",
+      "ts": 1797439831.7074296
+    },
+    {
+      "norm": "japanese cybersecurity giant trend micro breached through microsoft vulnerability hackers exploited critical microsoft vulnerability nemesiis steal passwords other personal information trend micro s partner portal japanese cybersecurity company said tuesday",
+      "ts": 1797439831.7074325
+    },
+    {
+      "norm": "hackers exploit cvss 10 0 sap netweaver flaw target privileged accounts threat actors actively exploiting now patched maximum severity security flaw impacting sap netweaver abap abap platform according onapsis vulnerability question cve 2026 120017 cvss score 10 0 which relates case missing authentication sap netweaver abap abap platform patched sap last month sap netweaver abap abap",
+      "ts": 1797439831.707435
     }
   ],
   "seen": {
-    "00a61c71635bc938615bdceb92f3747f336f05cd": 1796786699.2675838,
     "01529c92313317c7fdc0a4f51c77dd6177517311": 1797296127.6562347,
     "0197306210e4a9fcba5dab3c810860c73380eaa5": 1797386457.3895023,
-    "032368f92379bee87ccf6cf3c78fee04c9564324": 1796786699.2675486,
+    "022f09b65baf030b1c11696480682e75738dd9cb": 1797439831.7074056,
     "04627befd7b6732899615def6a109cbe2e006242": 1797030021.5900095,
     "050ac2fef7a304d10bba6d49ec6cb1c2c8164019": 1797195748.2971284,
     "0588752629edf5843bfc2137836ef963fa135df6": 1796940518.2245803,
     "06df7ce7ac790ff3aaf3f55f29019075c385fe83": 1797195748.2971382,
-    "089b2bbca6e3a06a83a4550ba16b9056b87258af": 1796786699.2675188,
+    "077d449a00e8b2bd0daecd212f75e9d89822916c": 1797439831.7073398,
     "0a3de4ee84300023d3f95195fdfe958a9655ed74": 1797195748.297013,
     "0a5814d1c91961a5c820bee65231545e4cfd51fe": 1797030021.8252022,
     "0abd2288d787e172c3026dcdffea5d26eddb25ea": 1797386457.3894706,
     "0b9df5d6f580067383add4461cbbafc1f74573c3": 1797386457.3895164,
     "0bfc6bbd43947e5fbecd7c9d84f6c4b8b8cbf0f9": 1797111936.0341675,
+    "0c4016648d8053a947246f5b624a7be1cb6de5aa": 1797439831.707392,
+    "0c50e8c8dacd5eaf98510335dddbfb34b7f642bf": 1797439831.7074087,
     "0cba08a6ec55af3e89e9348f24e7e6a4a742e84c": 1797030027.9141037,
     "0ceda0ab8370e6bd24ebd5b0870cd1d199cc468c": 1796847120.0357761,
     "0d092bdeb2f413ba05f18186a70708f92e15d4d9": 1797296127.6562464,
@@ -1341,7 +1338,6 @@
     "16cdedc1bf5df620664bcdad95598e9144140932": 1797386457.389579,
     "16dcfae38f7ede326ddbaf4d0228107c7964f009": 1797386457.3895483,
     "170308b97a45ad56d7959fdc41e41af6871e4f1a": 1797386457.3895872,
-    "170c13f7447afa598eafefcc57ece9b5aaf5c63a": 1796786699.2675216,
     "170d055c0731344923047b46db9381a58383b0d5": 1797111936.034172,
     "1726a447b55512937f5f853738f3d655e4e1a1c6": 1797195740.5016842,
     "18383c4a995fc3a226f05f01efc97cc28c031310": 1796847120.0358174,
@@ -1351,25 +1347,21 @@
     "1d17647e2bf465c7469946dd43725085bbd05a4e": 1797386457.3895342,
     "1e4f01741d7fcdfd4aa3be5a60b2d01c0be65e00": 1797030027.9140854,
     "1e5a6d0b5849f57cfe01ad88036444426ca88924": 1797030027.9140663,
-    "1ed49536084e5f810e1f884b7ae36eaef738f3c3": 1796786699.2675936,
     "1f0500997857f637fc7ad96ef386dd6e0134feba": 1797386457.3895617,
     "1f785d3760824dba2b5bd682f6d37595b2015a1e": 1797296127.6562612,
     "20b1a4cf70e1166721ed5e52846d5b4b12def6d2": 1797386457.3895645,
     "226662514f447c081629debc99d5aa67c05108cc": 1797195748.2971084,
-    "22e2fb28a2b55c54c7ec7ac0e3f8550e7350a2a3": 1796786699.2674892,
-    "2323f2c57a5f2a0a1ccb0324723dde362da0f004": 1796786699.267546,
     "23ad25e8c43287ce1241519944261915cc40c683": 1797030027.914083,
+    "24a5919027842596ecd4ea272a57aeda1c4d67e1": 1797439831.707378,
+    "25eedb6c57e1f9169bf63aa645dd6cae78b4057a": 1797439831.7074268,
     "2871dee3b19355ff5788855c9a24414113f1d163": 1796940518.2246304,
     "290638ca8dee859f2c91905789775ab7f6ec8037": 1797111936.0342045,
     "2a67482d8c89ecf2e8fc1ec3b72e51810088d3dd": 1797111936.03427,
     "2b7c6bbbd66de77b7b1d292a0593364eef512011": 1797030027.9140916,
-    "2bc4ae3d49c21a0ffcc2240e82fab41cec28a99b": 1796786699.2675154,
     "2c30d28340cfb5726762cc099f8f025f875c7530": 1796940518.224664,
     "2c53f46bb35d5397a0a4d2ee0195522fa4e08bd7": 1797111936.0341861,
     "2c60047e90684b905837ee5e090843cdd35aad97": 1797296127.6563122,
-    "2ce83e887d1b3d25733a4ff422d99e5b7d022abd": 1796786699.26754,
     "2d225fb86349552acdbc54ec623f6e6547c0971f": 1796847120.0357924,
-    "2da8441cf1ff46d0d24b7b54cc3cc667eee64b93": 1796786699.2675614,
     "2e324e0132d8fdfa66c3d57ad805bea6e2453b39": 1797195748.2971818,
     "2e4e0e7733c5d12ff30b504dae5d56e2bd015207": 1797296127.6563084,
     "2ed658a90509069c7555cbe451442589044c70bc": 1796940518.2246609,
@@ -1378,17 +1370,20 @@
     "30ed5b6cb3a677d41c257a3d01024f625553ccf0": 1797030027.9140544,
     "31259a415776392d494bae55f734e3c49c8c3870": 1797195748.297173,
     "31e7110cd77f6797eaafc08287f2bf692f787851": 1797296127.6563067,
+    "33b1db43646da4ac0d00cea25be4c464831ff2d5": 1797439831.707435,
     "34dab9bee9c452b88ebd76dfdc733efcd9bb6b7e": 1796940518.224658,
+    "358afb00df00b02217165aaabbcc0c365708b19e": 1797439831.7073612,
+    "3749dfefdf536ce4fdc920237357e2400092a112": 1797439831.7074325,
     "3805b037d8bbfb8cc0a2d18536e50e085828fa81": 1796847120.0356643,
     "3992292084d6774e553072b03ec51bd4a9cb4ea1": 1797296127.656269,
     "39a3bbac228d4b949b505e1c95aa719c93cf4977": 1796847120.0357192,
+    "39af4bfcb87daacba904ea7b505e0ad8a05d5b20": 1797439831.707332,
     "3c273fc18a9a8126b7584b3c814138b0160ab105": 1797386457.3895195,
     "3c502d57a017c198ad2862103d271eb1bbc6e1c6": 1797296127.6563144,
     "3c81b638093ca0ccc965e8cc8986aff1d3c08804": 1797386457.3895252,
     "3c864908c3c6a1f8df49d2bd3c32bb9ef75e84aa": 1796847120.0358129,
     "3d166e18d4a69c0804675b7c3f24823a6742967e": 1797195748.2970386,
     "3d7622148349e9e112143c48c9f20665500a80f2": 1796847120.0357232,
-    "3da0b34c8060449f4b0373606d3e7d33ae920ffe": 1796786699.2675962,
     "3dc86ab79ec490e72e320eb36448baae95d6a5d2": 1797030027.9140725,
     "3e6a960f865fa76a00a3d227ab4df3734a4d1594": 1797030027.9140608,
     "3f511570b6721948c609b650ec7614f60d2aec73": 1797386457.3895082,
@@ -1408,23 +1403,22 @@
     "46a428503bb9ebdbe9b723c672b552ecfcd56efd": 1797386457.3896017,
     "474b843f3d2f989d85aeb2eff3ed1d1a78788979": 1796940518.224716,
     "476f0d08e6d9dc88aa26dc2af45ffa07d725cc7b": 1797195748.297048,
+    "49379f800c979e13732a73a02b368fc6fb32b66d": 1797439831.7073646,
     "4939b7216228d00912c547a02bb1332a03a4a569": 1797030027.9141326,
     "49454a89d2f7939fda4b4f26379b59f17e4b1cd7": 1797386457.3895314,
     "494c3d38e2346ebd3f36c27eebd3da6c3f17a950": 1797195748.2971244,
     "4a02f970000f6943dfcd73a021733c5a3b5cdbe9": 1797030027.914079,
-    "4cbac8b793340025b44b9e9520a9a7de90498a2a": 1796786699.2675247,
     "4d0f115b6452cdf0f4e9f226a3209fcc2da420ba": 1797195748.2970524,
     "4de1312a6e4ea17490c2b0ccf161c469996e1820": 1797030027.9140499,
     "4e770fc7d61d671636d3abb129463f9e2028c1df": 1796940518.2247195,
-    "4fa53557e6425b65d173c789753830f074c09d0e": 1796786699.2675078,
     "5023c3acf983c4e7122a4f1401871a0870cbc0a6": 1797195748.2971008,
     "50aff0f0cdf330f6209b88f5cc3d75c52b5f83ef": 1797296127.6563165,
     "51fc2bdebf04da245ecdd88578202f8b05bbd681": 1797296127.6562488,
     "5276f906dc4f2ceddfc7ab7b02343f2fe38556cc": 1797386457.3895514,
     "5334953fc99423a5acbcd939624fb7b0a27aeae8": 1796940518.224731,
-    "534e36ac710852ec6c14c2d4365201ab1600d30d": 1796786699.2675707,
     "54802469835836f7888a8221b8cd173d507bcdc1": 1797030027.9141102,
     "55d125d93b23d25c4f0adba44c65645e5a44571a": 1797195748.2970297,
+    "55f7efff60576107be2f9f13c171b1613b5f0125": 1797439831.7074168,
     "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e": 1797195748.2970197,
     "56c1b8662fd7cc56a18aaf498abec465c82a776d": 1797296127.6562805,
     "5707298eb35a862efb01f4eb274ed5c9081e6dbd": 1797386457.389522,
@@ -1435,9 +1429,9 @@
     "5b9b6a026643be80459a5bdfeb79f9652a713cac": 1796940518.2246153,
     "5ba57fb4012e04d1369e9df7d81b2f9aa170ff25": 1797386457.389546,
     "5c89b66aa0e548d88d3e39d8d47f6ee92fef7a37": 1796847120.035808,
-    "5cd22c242d6218ab83ad7d91a051ddc6c57f7204": 1796786699.267534,
     "5d221824c4b53e9f6ab72a7f4e721275754cba7a": 1797111936.0342112,
     "5df6ffe0849c4c11edacd354d80ff2523eb4a000": 1796847120.0357409,
+    "5e030a040e301205994c4bb1a6e8c4baafe02056": 1797439831.7073138,
     "5e68968e1c4f5a10b8af770622d35df5eb3d1014": 1796940518.2245986,
     "5e88928fac8897fd0cc295890c5a445ff58bca68": 1797386457.3895402,
     "5f2c1dce165359284e7ec491eb84de132702abb0": 1797111936.0342073,
@@ -1447,32 +1441,28 @@
     "66a252309adcfac1dd69e276c3668a4b9f6d6335": 1797030027.9141402,
     "66df549485e6d9da65010b3b66ceb70bceecdf6c": 1797030027.914081,
     "6751ced816978c618f8380fd5cacd66f34cd2b54": 1797030027.9141006,
+    "680302cefbe50e1f955790abb160af6acf91d25b": 1797439831.7073228,
     "694b664bacc6069a80c87554c36b3dd83e4dec6a": 1797195748.2971692,
-    "69d7bd5c165b96de42ccc7df3f9867e70558d1c1": 1796786699.2674959,
     "6be4848a93396b8313cfc0486ca4fa7ff8f16d6c": 1797296127.6562529,
     "6cdf444adf7cf38c5d406d427d0c22826cd4dc43": 1797296127.6563048,
     "6d2cfdb411533fa10415e29489c3f3c45f3d6c5f": 1796940518.2246182,
     "6d5d9caaf06381c000ebb74043efc5dabec99098": 1797195748.297067,
     "6da6f222b8779a85e2a62299dccd51cb4e1b54cc": 1797296127.6562965,
-    "6db162d8f4f631a0d883331e3488c99419543dd0": 1796786699.267552,
+    "6def230c8fb5090f108449bf0d76377e20a6d4da": 1797439831.707346,
     "6f38421ab656f2c92965eb5c92ca916a29bfcd69": 1796847120.0356731,
     "6ffc6b38cf172c4b089e15a4c8176cab9aa86a3c": 1797386457.3895109,
     "70e0b8bf0d8b91518416135ee20ca69f8eba28d8": 1797296127.6562984,
     "7153762318dd18b2fc5026f8d9b468c0a16d2e24": 1796847120.035798,
     "71c51444667fa7679482ae97fc9ed53a0e19611e": 1796847120.0356693,
-    "724619f412b50cbc89390f01bc87e7b792dd57ff": 1796786699.2675285,
     "725357d27b94d633809fd0ba6ceaf214afaae41a": 1797030027.914135,
     "73410d90a1e7ae052e4217ea22041eaec4ad04f2": 1796940518.224671,
     "738d16ee7a8154d2f172b1f049df104109c141ad": 1797195748.29715,
     "73e090e83b0cf31f7be146f79397982b30efb1f0": 1796847120.035787,
-    "7487c4e4811f333aeb9e050d3cd8139f25d7511b": 1796786699.267543,
-    "74a8f1234f8d7c85d8d3a763a0b6e4ead229468e": 1796786699.2674925,
     "75055199a2ff087baeeba67c19bf8722ae634f56": 1796940518.2246811,
-    "7553aa309634ed799c64fa0fa7720f51d517c69c": 1796786699.2675643,
     "7576f24162a6100344d4a04d06a7f10121e34b53": 1797030027.9140446,
-    "76a8584b6c5cc0b599cf0aa2f3e8ceddb95fd237": 1796786699.2675548,
     "77674185e21a0d08dd986678c6f2d15bdf125022": 1797030027.9140685,
     "781c85401a2df1e7e7a98217f54d5291ed614145": 1796940518.224625,
+    "795c2344da1972c6d7d1bb2ae541f859daa74351": 1797439831.707368,
     "7a0db42b8e7728cf99cbd5635804cfe541326ed9": 1797111936.034261,
     "7a0e6cce6bf176a63ea17f6eefa454eaebd3192e": 1797386457.3895373,
     "7a2c7fe020c7b7e60f14e4139ba2cf2231370572": 1797111936.034252,
@@ -1484,11 +1474,13 @@
     "8102d41cb9dfc3df4b93250458ab3606ab1e5f3c": 1797030027.9140708,
     "81dfed710ef942ccd84c8ec8280dd3da8ffcb868": 1796847120.0357146,
     "81fe9c8f26684f4f799c0912d64706feb4af36c2": 1796847120.0358317,
+    "8294e25a963afdfac5ebe2cf0f14b9a7eb589f58": 1797439831.7073855,
     "82e3c5a66d328a2c1ef1cfb26943ce95aeb77c05": 1796940518.224701,
     "84420e3b9d5b88c6fbf69ea5f42b16c4da5ce5c1": 1797030027.9140983,
     "84bc48bc4b6beb2e2071a313e43a47bcad02ac9f": 1797195748.2971537,
     "866887b8bf38059e126f187957c259ae8adc14a8": 1797296127.6563027,
     "8723576118b67902649f872a1446a31940d43ee7": 1796847120.0357513,
+    "8745427e6d88006b7b7c2e994c964f7f6c4f12b1": 1797439831.7073812,
     "8909b3729689f07f34ccaa969f65bfaf4661ce39": 1797386457.3894918,
     "890cda0046bce59747f0f1330535cc8f3aaec25f": 1797030027.914113,
     "892663dc9726f4465626403d9f19efdb481f600b": 1797195748.2970345,
@@ -1498,14 +1490,13 @@
     "8b4c150c767e6708cd07f17ef92528ac27a19782": 1797296127.6562395,
     "8c66b20305a5b7fe5e7e5fb7c01fdb8459e8d993": 1796940518.2247224,
     "8c99ca2c65d6e9bc2277671290b0f18e0b80e3ea": 1796847120.0358398,
-    "8ca80c056943778e33d3b5ba2f98137ad9876429": 1796786699.2675738,
     "8ccced7ce41f3bcfb4b7f647258b2fbee4482dff": 1797111936.0342185,
     "8df47c6e1f14b2ae2c9d0d132495749554002e2b": 1797111936.034175,
     "8ea07d2f6c6b8630e2c57a02aa69b48e202c9c3b": 1796847120.035736,
-    "8eda00cb7d4dd311eb3241b096d0a1e2d2c1930f": 1796786699.2675312,
     "913a412e7d9f660763c91a82d5fc94327a3f841f": 1796940518.2246883,
     "921bc8301b099a2be7f50f195d757d803f8e74b2": 1797195748.2970958,
     "922c40de23a803f3351fee442b0ddf516c80ba93": 1797195740.6276352,
+    "926f5fd338399bbaf8269636ec6acd2ce40f2fba": 1797439831.707354,
     "927e1d5128991ba2b080dee93160e97752c74bf0": 1797195748.2971854,
     "9381a719dcc652281e9962c223a5765496e6f56c": 1797386457.389543,
     "93a90930f7253a349479883998af58eba3f73ddc": 1796940518.2246034,
@@ -1514,26 +1505,26 @@
     "968842a2ced480f2e7d390ecdadef8c0e381866a": 1797111936.0341926,
     "96c47fcb07e8706c390eab9291d7d49966601f79": 1796940518.2246284,
     "970ce4bfcc0c8a01a716a02049e31504a831f8df": 1797296127.6562588,
+    "98248a074e03f27874f3356968363d4f7885b8b0": 1797439831.7073076,
+    "99032686521e8b12a820e7eb8da88f9496ca2dac": 1797439831.707371,
     "9a083be75ede1562e93b73ca686eb72b9f26a093": 1797030027.9140587,
     "9a4713342588c7668fc22dedf9727a9f347fad79": 1796847120.0358276,
     "9bb4bb039a5deb8e0addc6f8da85a0a9c501e9d6": 1796847120.0356958,
     "9c30a7e47502a9e3258b66341bcaf29ada2324d3": 1797195748.2970715,
     "9ca8b522ff15a5a453658c484a50a36e5473a9b5": 1796847120.0357003,
     "9cd4fda4254e3f642c9980ae58a9b9733484af3f": 1796847120.0357711,
+    "9ce497644b709d09393e6245e5e50b327144e2a8": 1797439831.7073984,
     "9def35a31bcaf6d127e95ecccb8ae8e449a7aefa": 1797111936.0341785,
     "9fa4544099130afd168710ed3c2be51dcabfa2a2": 1797111936.034163,
     "9fcdb2188011bf2fff2dc147c7c504caebcf63f6": 1797296127.6562552,
     "9fd100ddc501b868d7b3207aea71c58b018927f4": 1796847120.035746,
     "a0ba47e25fe0a8bff8789e211dd5355c507b7e3e": 1797296127.6562374,
-    "a0dec8ae2ca5da608ee7058d828467799ad19cce": 1796786699.267499,
     "a10399d12c891ef205e555350cc4672ecc32c132": 1797111936.0342348,
-    "a1a2256693cab4e74991b5646423dbcbcf0fa640": 1796786699.2674727,
     "a1c4a6f166c67eeaee3d4da63814e58fa8cb3f20": 1796940518.2247126,
+    "a217d4e2b9a9162906893c188d506e14523543a4": 1797439831.7073581,
     "a32131493ca9c317e89e5781327194adf61cea8b": 1796940518.2246745,
-    "a4097a314387145bfea553a023352d3af609ad4c": 1796786699.2675674,
     "a5106e5cf59764cc374ac42fcb92d680f0008d37": 1796940518.224611,
     "a51ebae2e51f3e13907837ff1f6dc6267030a476": 1797111936.034247,
-    "a6d1c22ba81fb5cb080fb3f363af682eda2af30a": 1796786699.2675908,
     "a81110e9251dd1d80af21ccb919bcc7cf621ba23": 1797030027.9140947,
     "a830359167ca3eaa09a705934b0f6f11ce62c49e": 1797296127.656286,
     "a9145b123de6c7308ee9bbf0e096d37ba7b7a855": 1797386457.389505,
@@ -1548,9 +1539,10 @@
     "ad756720ee5ccddd66da486246fc56fb73eaefc0": 1796847120.0358474,
     "af19ba0e8c96608c6e9b457a05342909df0f161c": 1797386457.389555,
     "b002b83678acb38600f1d97581b6ac0cd95c36f9": 1797111936.0342155,
+    "b11e4ef71bd8d2d6e9b5a321886588f21cd2fdd8": 1797439831.7072897,
     "b24172937a90fb45a666793cbd585c8294fe113e": 1797296127.656267,
     "b25cf17518b7f3a5c4439cc0c529a898ebeb258b": 1797195748.2971168,
-    "b2fc4fa53f79bd7d761bf8b1a3343d66e1d52502": 1796786694.332709,
+    "b36cb1464d9902e6b8be9a7b23da1a6ebf35341f": 1797439831.7074022,
     "b39a79c95080f1d21fc5eb81d5f8411625b65b42": 1797296127.6562903,
     "b3ddc07874c3608954479f5ced8ae59146a69e6f": 1797030027.9141295,
     "b4969d4266856b28a217ca6c3c65e3d4838f8b67": 1797030027.9141269,
@@ -1561,11 +1553,13 @@
     "b9bd5c62ea7cb5911313636f62ca612ea857d8cb": 1797195748.2970915,
     "baa1478338c4534b16e6c6e0bbd4f7d11f5cab14": 1797386457.3895931,
     "bb5486b6849e3a9ec74822add9ff93c6104c830d": 1796847120.035687,
-    "bc27b9dab8998e394827f5643a0e27656a3f7b00": 1796786699.267452,
     "bc5c1afccea8dc9e5d0e60dee3f7dc1ea73cf884": 1796940518.2246919,
-    "bf2f6d03dd8d3059132d59cf0f196b495b50bfb0": 1796786699.267537,
+    "bcce8936e7bfc936a7a2ef4000600f92477a55f9": 1797439831.7074115,
+    "bded8154ecec102d6cf15cb97e3362303753742f": 1797439831.7073183,
+    "c267cac1c7987e9085401dd323fbbb70952b5514": 1797439831.7073503,
     "c66761e38d579d859eb29ae8de83e0b84b15dd95": 1797296127.6562946,
     "c80671ee59ea1f705df3eab152db996eb1393cd5": 1796847120.0357056,
+    "caa85775738d75e639d731e8b8484f135bba31d6": 1797439831.7074296,
     "cc911b581f27512f6d0b374bf98e903876ca3b24": 1797030027.9140413,
     "ccc788a835788dd56730af53aa39ba42fb9c8588": 1796847120.0356915,
     "cd1b6540d11ada6296da03b7c62829cd9be67ba9": 1797030027.9140568,
@@ -1573,20 +1567,20 @@
     "ced29966cdc203fb95285bac0490d17e3b0cfd7b": 1797296127.6562707,
     "ced844d08b70bbd12d37074d8fcc3024b831b546": 1796847120.0357664,
     "cf5e3640f8359684810efd2d447191cf8b08b6fa": 1797030027.9141157,
-    "d1af61be30a296461db854650dc0860064bbe65c": 1796786699.267468,
+    "d0b6930b6246aa5ab1d735c5f51e270265d6a7e7": 1797439831.7073746,
+    "d1fd54daaedde221465b19c0e0cbd818756e3255": 1797439831.7073884,
+    "d258602b7feeb718f6c75707a71dfe3e47a9bf23": 1797439831.7073255,
     "d2ceeede0576e6bea6480c75d66ec61b08a4bf64": 1797111936.0341892,
     "d2f0d923e973997d184c034fdc6a7ecd2dfd278c": 1797030027.9140642,
     "d304b035c868e58df4680c615280a594ef42a51f": 1797111936.0341694,
-    "d35823b3e7aac612173ffcf6c66224295b281e2c": 1796786699.2675793,
     "d39a5d4bbfae4ef8ab9de39ff8431e9339d5da97": 1797111936.034135,
     "d696ab801f36e4499927896b97d7ed6621448070": 1797296127.6562924,
     "d696d2782519af8f07a71dcaf904106531a18096": 1797111936.0342546,
-    "d889040e26031521da8c8ed304b86c0efab3f60c": 1796786699.2674792,
+    "d6d70ab88ad0b418aabff9821d7df3dd4376c1df": 1797439825.1619298,
     "d9556e38583ac45e5b8009d05cab794f3dd51eb3": 1797195748.2971044,
     "d982b6e35cee3bdd2edd6543879c82ef9da0d4bd": 1797296127.6562316,
     "db475f851375142cd1efe77c4fe90f6d9a7a44c7": 1797030027.9140763,
     "dc365c7d681fbd856a2d67f136727dc4eb74c926": 1797030027.9140522,
-    "dc67830f29270242c314bb20b84e5e39c90d22dc": 1796786699.2675767,
     "dc6e888236124192cae0c23abfbc5c7fd0eec221": 1797030027.914107,
     "dcb4cda57c8e3e2bf4194d3fe660d113201b97da": 1797296127.6562133,
     "dd1a2b99b743b7ea16d756dd8e5a876209b81308": 1797195748.2970612,
@@ -1594,19 +1588,19 @@
     "de9231434a722a30370bcb019b06eac6e5464fa4": 1797195748.2971125,
     "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681": 1796940518.2246091,
     "dfc31c910864cb04966ac6e8eda25318eedf1417": 1797296127.6562731,
-    "dfc49212c98e4535dc82daa94a2e9ec9dd3aa4d2": 1796786699.267486,
+    "dfdd22e584bcb5c45d4c115c182c858ac700d90e": 1797439831.707414,
     "e05dc292a20c969400f0cc36f14fe029a3fd0b8c": 1796940518.2246232,
     "e0da2740761a6f8e87aa13ce2ce99b0be4a1c57c": 1796940518.2246947,
     "e1edf236ba7235e9e33ed7e7ef190047a3ed3fff": 1797195748.297146,
     "e27c29d9f2307535ac0de274e7ba003be28b9f20": 1797111936.0342574,
+    "e43ae0bae4af9b0bb29ec27463b724bfe7a6c260": 1797439831.707424,
     "e4915617cbe5d4fa8c5e4387e839743225149a8f": 1796940518.224698,
+    "e4df2e47d58da60eefa4cf536251043c86e02bdb": 1797439831.7073162,
     "e568662306aa199dd943abdec852df05dadd5b8d": 1796847120.0357819,
     "e6847ce9b93c83589abc3bd9a4b206c2ae33c57b": 1797111936.034226,
-    "e686b76762616d4a4623ef18384ab9195d8044f8": 1796786699.2674825,
-    "e6916d1668e271f71edb8365b5cec70a27d5162a": 1796786694.224409,
+    "e6870311d610386d37c412004d0e588ef4ae3d1c": 1797439831.7073202,
     "e86a4e017ab5138e994a15be90a39c4f73609948": 1797296127.656265,
     "e8a306d3c5fd790bac5fbd9bc496a9563366d1ed": 1796940518.224725,
-    "e906bd066f17b782c85865eaed8a206047821490": 1796786699.2675874,
     "e9529022ad17adcb50bdbaebd1618377faa94103": 1797386457.3895733,
     "e96e3c81bf3a6cc56800e0ecb63db75fc4b7f728": 1796847120.0357313,
     "eb2a7f886e20d335f035465dd770b4992603ff66": 1797111936.0341556,
@@ -1614,6 +1608,7 @@
     "ebb69547bdd2af6d48d924097013f4c21fcbc1a5": 1797030027.914075,
     "ec1a682247b7542a8b4e85e896083861913a16a3": 1796940518.224613,
     "ec4d3306f132410f40408b7d4219a506e76ebc68": 1796847120.0356467,
+    "ed10bccfd40ee2966ea474fac9f72fde23a2bd5c": 1797439831.7073114,
     "ee3c7526c4e754e72d1b64010529dd5c43bbd605": 1797030027.9141376,
     "ee5320adac1c89b83bb5d5e774318ca9aa76f484": 1797195748.29708,
     "ee9febba20f1564cecdce628007f412494f3db9f": 1797195748.2969925,
@@ -1625,7 +1620,8 @@
     "f205f8addb90f2c676efcaf5fc0b6ab4dad6f8b3": 1797296127.656288,
     "f3c1d6a9e2d948593fd320b176cefd75b1cf87cd": 1797296127.656242,
     "f4d4e5bc59e4e4f2792eb9f88a08479d72b9327b": 1797296127.6563005,
-    "f5bcae1797f8c6cdaf7a3997bf6d526f74f2566b": 1796786699.2675579,
+    "f52831b73035f5d53a06a22f46514c3f8d73e97a": 1797439831.7074206,
+    "f8741f9382425553999db8f2644ed9c760e47448": 1797439831.707336,
     "f8de47a66ec2903992213ef3fc84411f83280ffd": 1797030027.9140222,
     "f905860283a33988f4e5329fd6910435bb49a9aa": 1797111936.0342493,
     "f9a17b9e79839886ff15b7f9ec6897f8f9d98f0e": 1796940518.2246327,
@@ -1633,9 +1629,8 @@
     "fbf7a79a77706a3849e82a0e07f02537f2cee135": 1797195748.297142,
     "fc8150cb31ac7f648da6ba5317a87865093f70e6": 1796940518.2247038,
     "fd233be8ebdc6e91a1832804e853cf3c669b3e81": 1796940518.2246208,
-    "fd2e93ce955a9adbd0cf715cf6a13dcbf783c284": 1796786699.267512,
     "fdabf48e268882559d1945d68a1af906013076ae": 1797296127.6562786,
-    "fe5433e1a1e53ad6fb370c1d6577dcbe2870d3c6": 1796786699.2675033,
+    "fe818681d98e2a317c0f2990918fdf5e19e53d2e": 1797439831.7073948,
     "ff6e448e6386d31e63b4eb8b5875824f741a8705": 1797296127.656244,
     "ffaf797e8ad1f9bcc6f7304d2cccf5cd7ea5be62": 1796940518.2247097
   }
