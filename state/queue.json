@@ -1,459 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "e3f0981b1217c80102d5d80a5aaf79c013911ae0",
-      "link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
-      "published": 1797595500.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "FBI reports North Korean actor TraderTraitor used a fake company to lure crypto developers into installing malware. The operation targeted job seekers in the crypto industry.\nThe scheme involved advertising positions under a fabricated company name.",
-      "tags": [],
-      "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "2328275b7d044f19ad93b2bd6718c11bc6cac498",
-      "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "published": 1797595315.0,
-      "source": "Schneier on Security",
-      "summary": "AI tool 6.3 Astra can reconstruct shredded documents from a single overhead scan. Four documents were shredded and recovered in 20 minutes without prior context.\nThe demonstration shows AI can reverse secure shredding.",
-      "tags": [
-        "#opinion"
-      ],
-      "title": "AI Used to Recover Shredded Documents"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "52eb28b41ea437e9dea207856c0aecd5acf44703",
-      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "published": 1797594117.0,
-      "source": "SecurityWeek",
-      "summary": "An improper validation flaw in default, unhardened PingAM installations allows attackers to gain elevated access. The vulnerability has been actively exploited in recent attacks.\nPing Identity has issued a patch.",
-      "tags": [],
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "6536eaddc32dd109d4d2b6f53a968d5af4556550",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": 1797593088.0,
-      "source": "BleepingComputer",
-      "summary": "Barracuda Networks released patches for an Email Security Gateway vulnerability that was used in command‑injection attacks. The flaw allowed attackers to execute arbitrary code on the gateway.\nThe update addresses the issue.",
-      "tags": [],
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "e1dc9bae8138cb85e9ddf3b1b8ff20cb9ad81372",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "published": 1797592415.0,
-      "source": "The Hacker News",
-      "summary": "Apache Software Foundation fixed 39 security bugs in Traffic Server, including two critical CVSS 3.1 10.0 flaws that let attackers bypass request filtering and IP‑based access rules. Updated versions 9.2.17 and 10.2.2 are available.",
-      "tags": [],
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "22db0beff313f3a83f56b50d546908e09df41d6b",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-      "published": 1797591952.0,
-      "source": "Help Net Security",
-      "summary": "Persona added Voice Attestation, where users read random digits aloud to confirm identity and approve actions. The feature builds on existing liveness detection and helps prevent phishing and injection attacks.\nIt is available for integration.",
-      "tags": [],
-      "title": "Persona introduces spoken authorization to defend against phishing and injection attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "c738d75e21f66357e06181ab1f6d1e4a78f22a06",
-      "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "published": 1797591855.0,
-      "source": "SecurityWeek",
-      "summary": "CVE‑2026‑154269 in Drupal’s JSON:API module lets unauthenticated users read restricted data. The vulnerability is actively exploited and a patch is available.",
-      "tags": [],
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "551c0f154cc36aaea4548e938ead2ab7817797be",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-      "published": 1797591369.0,
-      "source": "Help Net Security",
-      "summary": "Red Hat Consulting provides a free Post‑Quantum Cryptography Readiness Review to help organizations assess their infrastructure and plan quantum‑ready strategies. The service is globally available.",
-      "tags": [],
-      "title": "Red Hat offers free readiness review to kick-start post-quantum migration"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "5a757784d60f53c8fd3cad4a433ccec9f3d5272c",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-      "published": 1797591329.0,
-      "source": "Help Net Security",
-      "summary": "A Russian cybercriminal who paid a state‑backed group to breach oil and gas SCADA systems and attempted to sell the attack was sentenced to 100 months in U.S. federal prison. The individual, known as Digit, was arrested in 2025.",
-      "tags": [],
-      "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "bece2f2d5e40845a612b3c6af5b765e1f77b8423",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-      "published": 1797590998.0,
-      "source": "Help Net Security",
-      "summary": "Fiorano Software launched Fiorano AI Shield, an on‑premise AI‑based threat protection that sits beside API gateways and applications. It detects prompt injection, jailbreaks, and data leakage before they reach critical systems.",
-      "tags": [],
-      "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "48dc054715387ee9a35c4674467fe747433bb6e4",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-      "published": 1797590422.0,
-      "source": "Help Net Security",
-      "summary": "GitLab 19.7 introduces more than 270 new features to enhance agent-driven development, including governance of coding agent skills, pre-merge breaking change detection, improved secret leakage detection, and daily agent spend control.",
-      "tags": [],
-      "title": "GitLab 19.7 adds safeguards for agent-driven software development"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "f23de44869f1aedaec212f5a9dd0ec0770b459a3",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "published": 1797589240.0,
-      "source": "BleepingComputer",
-      "summary": "Deloitte disclosed that attackers accessed payroll data for about 390,000 employees in a September hack, exposing personal and financial information.",
-      "tags": [],
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "e45d0a08b13aacb04fbc593d69d0117a05a75207",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-      "published": 1797588756.0,
-      "source": "Help Net Security",
-      "summary": "A phishing kit that serves pages only after human operator approval is targeting customers of roughly 40 U.S. and U.K. banks, impersonating major institutions such as Chase, Wells Fargo, and Bank of America.",
-      "tags": [],
-      "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "fa6c219e721ce656e305c2950f03dce30dac0b6c",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-      "published": 1797588081.0,
-      "source": "Help Net Security",
-      "summary": "NIST launched the Guardians of Forensic Evidence initiative to develop a framework and best practices that strengthen deepfake detection and ensure forensic findings are admissible in court.",
-      "tags": [],
-      "title": "NIST wants forensic labs’ deepfake findings to stand up in court"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "d5da60d94907f32ac19e524f32e783ed513e1868",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-      "published": 1797587434.0,
-      "source": "Help Net Security",
-      "summary": "Amid acquisitions of Zenity and Noma, Upwind is focusing on integrating AI security directly into its platform rather than acquiring specialized vendors.",
-      "tags": [],
-      "title": "Upwind positions itself for the next phase of AI security as the market consolidates"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "a9c06c4df1df728f62cb1299f9bceb2ec4acaa14",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-      "published": 1797587165.0,
-      "source": "Help Net Security",
-      "summary": "Booking.com notified users that an independent identity verification service provider was breached, exposing customers' ID verification data, though the provider was not named.",
-      "tags": [],
-      "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "97f36e1c9b01a024d4a5c224041d9d03e6145edb",
-      "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
-      "published": 1797587100.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "A Fortinet survey found that IT leaders are increasingly concerned about employees using AI tools and their ability to detect AI-driven attacks, indicating a gap in readiness.",
-      "tags": [],
-      "title": "Employee Readiness for AI Cyber Threats Falls Short"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "0edb06220525942d430392b70970144e9424ef3d",
-      "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-      "published": 1797586200.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "APCOA reported a breach of its parking supplier that exposed addresses, vehicle registrations, and transaction histories of Blue Badge holders, while payment data remained secure.",
-      "tags": [],
-      "title": "Blue Badge holders' personal details exposed in parking supplier breach"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "3a41d3cb0e15f7b308d57774ded3423d4a84e29a",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "published": 1797585392.0,
-      "source": "BleepingComputer",
-      "summary": "SonicWall warned customers that attackers are exploiting a critical SMA1000 authentication bypass vulnerability that was patched earlier in the week.",
-      "tags": [],
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "ad4e33f9e9d76f0364df907c9ea92b01ba048bca",
-      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "published": 1797585150.0,
-      "source": "SecurityWeek",
-      "summary": "Barracuda reported that attackers have exploited CVE-2026-151754 on ESG appliances since November, allowing root access, log deletion, and persistence installation.",
-      "tags": [],
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "8dd5a2defac949e19134393096170ad3f2d274f5",
-      "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "published": 1797584791.0,
-      "source": "SecurityWeek",
-      "summary": "SonicWall released a patch for the SMA 1000 appliance after suspected attacks. The flaw was an authentication bypass that could let attackers read configuration and gain OS control.",
-      "tags": [],
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "73d77e45cf9bd7fb14f080b5e149bb6aba97b627",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "published": 1797584168.0,
-      "source": "The Hacker News",
-      "summary": "CISA added 21 vulnerabilities to its Known Exploited Vulnerabilities list, including new flaws in Ping Identity PingAM, Barracuda ESG, and Drupal Core, citing active exploitation.",
-      "tags": [],
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "d188e5713effe4b44cee108c0627d071bfeec69e",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "published": 1797581631.0,
-      "source": "BleepingComputer",
-      "summary": "1Password traced its November breach to malware introduced through a fake job interview that infected a developer’s personal computer, enabling attackers to access customer data.",
-      "tags": [],
-      "title": "1Password links November security breach to fake job interview"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "1817df35820351f16ddcdceaee42b9d26f2399ba",
-      "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
-      "published": 1797580820.0,
-      "source": "Securelist",
-      "summary": "Kaspersky identified a new Linux backdoor variant, Rekoobe, built on Tiny Shell, employing XOR and AES encryption and altering SELinux context to evade detection.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "A new Rekoobe variant seen in the wild"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "6932a3b5a7f7a9b116d1ff747edfeff9f8b66499",
-      "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
-      "published": 1797575404.0,
-      "source": "Help Net Security",
-      "summary": "A sophisticated scam sent fake permit invoices to a high-net-worth family office, using authentic municipal names, addresses, and letterhead to appear legitimate.",
-      "tags": [],
-      "title": "The scam invoice that got almost everything right"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
-      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "published": 1797574276.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Three critical VMware vulnerabilities, including a VM escape via a virtual SVGA device, allow attackers to execute code on the host system.",
-      "tags": [],
-      "title": "Three critical VMware vulns allow attackers to execute code on the host"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "1cd8a463c6b19422f2f542f4370dfcf193f19d7e",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "published": 1797573898.0,
-      "source": "The Hacker News",
-      "summary": "An attacker used a stolen developer token to push malicious code to 1Password’s production service, enabling download of customer account records before the service was rolled back.",
-      "tags": [],
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "2621a255233d0a9a834720edae2609933d45959e",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "published": 1797573654.0,
-      "source": "The Hacker News",
-      "summary": "Two high‑severity privilege‑escalation flaws in the Acronis Backup plugin for cPanel & WHM were exploited in targeted attacks, letting attackers raise privileges on affected Linux hosting servers.",
-      "tags": [],
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "e20f692d93d667d9d57333727668f5048a9aad9f",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "published": 1797571303.0,
-      "source": "The Hacker News",
-      "summary": "ServiceNow released patches for three flaws in its AI Platform, including CVE-2026-138442, a sandbox escape that could let unauthenticated users execute arbitrary code.",
-      "tags": [],
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "7ad7d1ad5b6798697dea49bcac351e7f3f497280",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "published": 1797571286.0,
-      "source": "The Hacker News",
-      "summary": "SonicWall warned of suspected exploitation attempts against a critical SMA 1000 vulnerability (CVE-2026-152654), an authentication bypass in the management API, and issued security fixes.",
-      "tags": [],
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "559a1aa04ff3deee7b41919fd5cb4e78f5ec2c8c",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "published": 1797571099.0,
-      "source": "The Hacker News",
-      "summary": "Broadcom released patches for 13 VMware vulnerabilities, including three critical flaws that could allow attackers to escape virtual machines and execute arbitrary code on hosts.",
-      "tags": [],
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "bbec9b24ca7905a7cbb89755d4d934aa650ee459",
-      "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-      "published": 1797555600.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "A sponsored explainer introduces Frontier Virtual Patching, a method to reduce the dual exposure window by proactively applying security updates.",
-      "tags": [],
-      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "8fc324294cac6f6d7d11d8ab09c552939282be1d",
-      "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
-      "published": 1797552060.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "A sponsored explainer discusses next‑generation software firewalls that secure hybrid clouds and AI workloads by providing unified protection against evolving threats.",
-      "tags": [],
-      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "da5dc26b98a40bdea7fc26a744015bb3b0617b99",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "published": 1797552000.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "Over 20 British brands reported cyber incidents in a 10‑day period, with attackers accessing personal data through breaches at shared technology suppliers.",
-      "tags": [
-        "#news"
-      ],
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "8f64ba1416ff1ce70b7afb0d188065c3d29e05df",
-      "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-      "published": 1797552000.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "In 2026, cryptocurrency thefts exceeded $10 billion, a record, with North Korean hacking groups responsible for the majority of the losses.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "bfad511bbafd771646e3b7cdabe1e91121c3fbaf",
-      "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-      "published": 1797552000.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to cyberattacks on U.S. and European energy infrastructure and hotels.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "60eecbf2d5b026634598cc482a77821a493746ee",
-      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "published": 1797550450.0,
-      "source": "The GitHub Blog",
-      "summary": "GitHub blog answers questions from Copilot Day, explaining how Copilot Fusion selects models and covering topics like code review automation and AI cost management.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
-      "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-      "published": 1797550340.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "CVE‑2026‑131524, a 10.0‑rated flaw in Cisco firewalls, allows attackers to gain root privileges and execute arbitrary code; the vulnerability is already being exploited.",
-      "tags": [],
-      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "3101a052be741207df48ba3f79f30c3b27409f35",
-      "link": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
-      "published": 1797549614.0,
-      "source": "CyberScoop",
-      "summary": "A 31‑year‑old Russian was sentenced to 100 months for conspiring with a state‑sponsored group to attack U.S. and European oil and gas infrastructure and for a credit‑card fraud scheme.",
-      "tags": [],
-      "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy"
-    },
-    {
-      "added_at": 1797595902.932817,
-      "ai": true,
-      "id": "45b9ec9960f02c633b589eb7a4017ab5ebb50d44",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "published": 1797546932.0,
-      "source": "darkreading",
-      "summary": "Abbott reported a data breach affecting more than 14 million records across two divisions and announced a recall of Class 1 medical devices.",
-      "tags": [],
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall"
-    },
-    {
       "added_at": 1797630102.5634453,
       "ai": true,
       "id": "96d4e41f6a10f0a7a98949d4a3ec353034f568ef",
@@ -2386,6 +1933,480 @@
       "summary": "The article explains how one‑ring phone scams, or 'wangiri', lure victims with a single ring and then attempt to scam them, and offers tips to avoid them.",
       "tags": [],
       "title": "Who was that trying to phone me just now? How one-ring phone scams work"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "a94fb8c50225ac4762e66ad0d493d8fd4f35e8c1",
+      "link": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+      "published": 1797799957.0,
+      "source": "CyberScoop",
+      "summary": "Senate withdrew cloture on Kirsten Davies, ending her confirmation for national cyber director.\nIncoming Democrats oppose the nomination.",
+      "tags": [],
+      "title": "Senate GOP signals Davies’ nomination for national cyber director is dead"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "e31a255f46a91cf2596011bfe7b463bcebc94b30",
+      "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "published": 1797784980.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of FISA.\nBill sent to President Trump before Democrats take control.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Senate approves FISA renewal, sending it to Trump"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "9b26e0db57448aeef75db1a228516d860753ac55",
+      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "published": 1797783720.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Kirsten Davies' nomination was not taken up before Congress adjourned.\nHer confirmation remains uncertain until Democrats regain majority.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "published": 1797780404.0,
+      "source": "BleepingComputer",
+      "summary": "A hacker received a 100‑month sentence for collaborating with a Russian state‑sponsored group to breach U.S. oil and gas infrastructure.\nThe case highlights ongoing cyber threats to energy sector.",
+      "tags": [],
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "d01a38becf658f0f5cf5337e15bb314b6782913a",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "published": 1797624716.0,
+      "source": "darkreading",
+      "summary": "Security leaders accelerate post‑quantum cryptography migration due to cryptographic weakness warnings.\nRapid transition risks operational disruptions.",
+      "tags": [],
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "892663dc9726f4465626403d9f19efdb481f600b",
+      "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+      "published": 1796906700.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "ITRC data shows SMB breach volumes fell in 2026, yet 44% of small businesses still face higher costs from data breaches.\nPrice hikes persist despite lower breach rates.",
+      "tags": [],
+      "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "3d166e18d4a69c0804675b7c3f24823a6742967e",
+      "link": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
+      "published": 1796905800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "HashiCorp suspended HCP Terraform while investigating unauthorized access within the service.\nThe move follows security concerns.",
+      "tags": [],
+      "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "18bd58b2a1f4a02ed4cff13d54017f39b87bc1a2",
+      "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "published": 1796904223.0,
+      "source": "Schneier on Security",
+      "summary": "Character.ai, in bankruptcy, seeks to sell millions of chat transcripts.\nState attorneys general sue to block the sale.",
+      "tags": [
+        "#opinion"
+      ],
+      "title": "Character.ai Wants to Sell Its Personal Data"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "476f0d08e6d9dc88aa26dc2af45ffa07d725cc7b",
+      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+      "published": 1796903100.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Orange Cyberdefense reports a 60% increase in ransomware attacks.\nPayment rates are falling.",
+      "tags": [],
+      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "4d0f115b6452cdf0f4e9f226a3209fcc2da420ba",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+      "published": 1796901600.0,
+      "source": "darkreading",
+      "summary": "Diabetes monitors can be hacked; Chinese IoT vendors are slow to patch.\nRisk to patients using automatic insulin pumps.",
+      "tags": [],
+      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "dd1a2b99b743b7ea16d756dd8e5a876209b81308",
+      "link": "https://grahamcluley.com/smashing-security-podcast-496/",
+      "published": 1796900517.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "Router manufacturer exposed customer data, prompting a podcast discussion on the incident and cryptographic terminology.",
+      "tags": [],
+      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "6d5d9caaf06381c000ebb74043efc5dabec99098",
+      "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+      "published": 1796899860.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Nestlé confirmed a data breach involving unauthorized third‑party access to employee, consumer, and partner information.",
+      "tags": [],
+      "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "ee5320adac1c89b83bb5d5e774318ca9aa76f484",
+      "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+      "published": 1796896800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "The National Cyber Security Centre warned that the NemesIIS vulnerability in the .NET Framework is being widely exploited.",
+      "tags": [],
+      "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "b9bd5c62ea7cb5911313636f62ca612ea857d8cb",
+      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "published": 1796889600.0,
+      "source": "Project Zero",
+      "summary": "The author reviews methods for auditing and testing compression libraries such as zlib, combining manual checks with LLM assistance.",
+      "tags": [
+        "#vulnerability",
+        "#0day"
+      ],
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "b25cf17518b7f3a5c4439cc0c529a898ebeb258b",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "published": 1796866601.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub reported five incidents in November 2026 that caused degraded performance across its services.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "151c951ed8f922ffa5649e77016e20d46a8fef90",
+      "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "published": 1796862139.0,
+      "source": "Cisco Talos Blog",
+      "summary": "Cisco Talos tracks two Microsoft vulnerabilities, CVE‑2026‑142748 and CVE‑2026‑145705, disclosed and patched on December 8, 2026.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "050ac2fef7a304d10bba6d49ec6cb1c2c8164019",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "published": 1796856725.0,
+      "source": "darkreading",
+      "summary": "CVE‑2026‑142748, a remote code execution flaw in Microsoft IIS, is actively exploited and poses broad risk.",
+      "tags": [],
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "06df7ce7ac790ff3aaf3f55f29019075c385fe83",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "published": 1796850847.0,
+      "source": "darkreading",
+      "summary": "Fortra identified the revocation of Cobalt Strike licenses and server shutdown as a cyberattack that included AI‑assisted components.",
+      "tags": [],
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "922c40de23a803f3351fee442b0ddf516c80ba93",
+      "link": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+      "published": 1796813097.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Microsoft issued a December 8, 2026 advisory for CVE‑2026‑142748, a critical unauthenticated RCE in ASP.NET with a CVSS score of 9.8.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "c5599644421883df76515a3f1b22650dce0b2d79",
+      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "published": 1794970324.0,
+      "source": "Krebs on Security",
+      "summary": "A vulnerability in Optimizely enabled attackers to inject malware into at least 178 top websites, including BBC, CNN, Equifax, and Ledger.",
+      "tags": [],
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "3b1ebac31945534a7879bf8c7b7b488525904280",
+      "link": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
+      "published": 1794822900.0,
+      "source": "WeLiveSecurity",
+      "summary": "Uploading passports or IDs online exposes sensitive personal data. Use secure, reputable services, verify encryption, and limit sharing to essential parties.",
+      "tags": [],
+      "title": "Is it safe to upload my passport or ID online?"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "e9579899f60ddf7f4f917cc0eae03b289baefaba",
+      "link": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
+      "published": 1794564000.0,
+      "source": "WeLiveSecurity",
+      "summary": "Cybercriminals are exploiting the hype around GTA VI by offering malware‑laden downloads and fake early access. Fans are lured into installing malicious software that can compromise their systems.",
+      "tags": [],
+      "title": "GTA VI isn’t out yet – and the scams are already in full swing"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "1838248a60d9044040f647fbae585a096108889a",
+      "link": "https://projectzero.google/2026/11/disclosure-policy.html",
+      "published": 1794556800.0,
+      "source": "Project Zero",
+      "summary": "Project Zero’s 90+30 disclosure policy gives vendors 90 days to patch vulnerabilities plus 30 days for rollout. AI‑assisted discovery has altered the threat landscape, prompting a review of the policy.",
+      "tags": [
+        "#vulnerability",
+        "#0day"
+      ],
+      "title": "Policy and Disclosure: 2026 Edition"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "b6cd1d92c2adabec4272eca987e16b3ad7120051",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/whitearmor-gang-cyberattack-maersk",
+      "published": 1794496349.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "Maersk confirmed a data breach in one system, with the WhiteArmor gang claiming responsibility. The gang stole data, highlighting ongoing threats to shipping industry infrastructure.",
+      "tags": [],
+      "title": "WhiteArmor gang claims responsibility for latest cyber attack on shipping giant Maersk"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "453a571c3295ab4cc781fa4c1a142b5055249570",
+      "link": "https://grahamcluley.com/smashing-security-podcast-492/",
+      "published": 1794443575.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "A scheme used deepfakes of company leaders to extort $130 million, involving three men charged. The incident demonstrates the risk of deepfake‑based fraud in automotive and other sectors.",
+      "tags": [],
+      "title": "Smashing Security podcast #492: How hackers turned Russian cars into pumpkins"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "8cdc4a0f74c83bb256d98b7cb3f31c2e65c9d9c3",
+      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "published": 1794420361.0,
+      "source": "Krebs on Security",
+      "summary": "Qilin, a ransomware affiliate program, has targeted at least 365 organizations in three months. Its administrator is a 36‑year‑old man from St. Petersburg, Russia, who has made operational security mistakes.",
+      "tags": [],
+      "title": "Who Runs the Ransomware Group Qilin?"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "cca2595a4842309021f45cd1622694cd9071760d",
+      "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
+      "published": 1794407161.0,
+      "source": "PortSwigger Research",
+      "summary": "Content Security Policy can fail when it allows a malicious domain. Attackers can steal credentials through CSP bypass, highlighting the need for stricter policy configuration.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Blind trust: stealing credentials through CSP"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "9364f9baac682a403f1c97475f193825c3bbc7d9",
+      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "published": 1794347703.0,
+      "source": "Krebs on Security",
+      "summary": "Microsoft released patches for nearly 1,100 security vulnerabilities, including 63 critical flaws and a zero‑day in Outlook. The update follows similar releases from Adobe, Apple, Google, and Mozilla.",
+      "tags": [],
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "a726f2ce6dd2d51bdda4071abe0e503c03568e7b",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hackers-supermarket-freezers-france",
+      "published": 1794326750.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "France accuses Iran of cyberattacks that disrupted supermarket freezers, causing fires. The incident underscores the geopolitical dimension of supply‑chain attacks.",
+      "tags": [],
+      "title": "Iranian hackers turned up the heat on French supermarket freezers, says France"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "a731319ae302ffd3ffffa01ec066e4adfb6e1621",
+      "link": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+      "published": 1794304620.0,
+      "source": "WeLiveSecurity",
+      "summary": "ESET Research identified Turla’s Cereal toolset, featuring a new Exchange email collection module, a unique C&C mechanism, and advanced .NET execution tricks. The toolset demonstrates Turla’s evolving capabilities.",
+      "tags": [],
+      "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "9ad18cf8e21e4bbb8cb1d87af789a69a68131b46",
+      "link": "https://www.intigriti.com/blog/business-insights/what-a-live-hacking-event-with-intigriti-can-do",
+      "published": 1794268800.0,
+      "source": "Intigriti",
+      "summary": "Intigriti offers live hacking events where selected ethical hackers target a specific company's systems, and conference events bring the program to hackers at industry gatherings. The article discusses the benefits for businesses.",
+      "tags": [
+        "#bugbounty"
+      ],
+      "title": "The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "16f17e0f718480e7d3328f05399de3da4fce6e90",
+      "link": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+      "published": 1793913598.0,
+      "source": "watchTowr Labs",
+      "summary": "Barracuda Email Security Gateway has two CVE‑2026 vulnerabilities that allow pre‑auth remote root RCE. The article highlights the risk and the need for patching, noting Barracuda ESG’s widespread deployment.",
+      "tags": [
+        "#research",
+        "#exploit"
+      ],
+      "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "49bf8b366c47018c1d1bdf4296ebe734f0161304",
+      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "published": 1793853377.0,
+      "source": "Krebs on Security",
+      "summary": "White House staff are using residential proxy services to rent out their IP addresses. A Russian company involved has ties to past election system attacks, prompting security experts to warn of the practice.",
+      "tags": [],
+      "title": "Want to Rent an Internet Address at the White House?"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "8c3b50d164d98c781c40f207a1cf560dec425d1d",
+      "link": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+      "published": 1793805149.0,
+      "source": "PortSwigger Research",
+      "summary": "A new scan check can exploit HTTP header injection via CRLF desynchronization, redirecting users to a collaborator in a single prompt. The article explains the exploitation method.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Making HTTP header injection critical with one prompt"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "a9c6a0863b5f39e8291ee2f4e6479c3c87885dbb",
+      "link": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+      "published": 1793786100.0,
+      "source": "WeLiveSecurity",
+      "summary": "SlippyNunchucks hijacked Sogou Input Method’s brand promotion mechanism to deliver malware, using DNS hijacking and insecure HTTP in Windows versions. ESET Research details the operation.",
+      "tags": [],
+      "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "967a6a914dcf3b177071647af43573947c7fd18b",
+      "link": "https://www.intigriti.com/blog/business-insights/the-ai-pentesting-wave-pay-for-effort-vs-pay-for-impact",
+      "published": 1793750400.0,
+      "source": "Intigriti",
+      "summary": "The AI pentesting debate focuses on pay for effort versus pay for impact. The author argues AI pentesting will not replace bug bounty programs and discusses the limitations of AI in security testing.",
+      "tags": [
+        "#bugbounty"
+      ],
+      "title": "The AI Pentesting wave. Pay for effort vs pay for impact."
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "9327bd5edc1203684233a98db4101deb0ce7b189",
+      "link": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+      "published": 1793699400.0,
+      "source": "WeLiveSecurity",
+      "summary": "ESET researchers identified Gorbag, a Russia‑aligned group using infostealers to harvest data from Ukrainian organizations near the front line. The report outlines their simple data‑collection tactics.",
+      "tags": [],
+      "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "3b6a51103bfae25be68d30f23111518e435ce9ed",
+      "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+      "published": 1793672671.0,
+      "source": "Krebs on Security",
+      "summary": "Google and partners dismantled a botnet of 1.3 million Android TV boxes used as proxies for advertising fraud. The malicious software rented users’ connections, cutting access to over 10 million devices.",
+      "tags": [],
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "662466985d9efc929e758ac381203d7f3704b1c5",
+      "link": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
+      "published": 1793613300.0,
+      "source": "WeLiveSecurity",
+      "summary": "SMB customers need guided onboarding and supervised protection to optimize security investments. The article emphasizes the role of trusted vendors in providing clear direction during confusion.",
+      "tags": [],
+      "title": "When confusion reigns, trusted vendors must guide their SMB customers"
+    },
+    {
+      "added_at": 1797801243.4354346,
+      "ai": true,
+      "id": "f2444df018d924bc0af531fbd7b0048d1f345052",
+      "link": "https://www.intigriti.com/blog/news/php2shell-revisited-real-world-risk",
+      "published": 1793577600.0,
+      "source": "Intigriti",
+      "summary": "Intigriti revisits PHP2Shell, noting its 9.2 severity but variable real‑world impact. Crowd‑sourced data offers a clearer view of risk, and the article stresses patching PHP assets.",
+      "tags": [
+        "#bugbounty"
+      ],
+      "title": "PHP2Shell revisited: What Intigriti’s insights tell us about real-world risk"
     }
   ],
   "posted": []

@@ -2,174 +2,6 @@
   "counts": {},
   "history": [
     {
-      "norm": "hackers poison wordpress plugin notification feeds plant hidden admin accounts cybersecurity researchers disclosed details software supply chain attack targeting extendthemes ecosystem poisoning notification feeds associated eight wordpress plugins run malicious javascript create rogue administrator accounts attackers did not modify plugin source code wordpress org instead threat actors poisoned remote notification feeds",
-      "ts": 1797195740.5016842
-    },
-    {
-      "norm": "nemesiis cve 2026 142748 critical unauthenticated remote code execution microsoft net framework h2 style direction ltr overview h2 p style direction ltr span style font size undefined december 8 2026 microsoft span href style font size undefined published span span style font size undefined security advisory span href style font size undefined cve 2026 142748 span span style font size undefined critical code injection vulnerability affecting asp net microsoft net framework vulnerability dubbed nemesiis cvssv3 1 score span href style font size undefined 9 8 span span style font size undefined classified improper control generation code span href style font size undefined cwe 94 span span style font size undefined unauthenticated attacker can send specially crafted http request affected application uses asp net runtime compilation execute code permissions web application without user interaction cve 2026 142748 added cisa kev december 9 2026 span p p style direction ltr span style font size undefined issue asp net runtime compilation pipeline rather than specific application microsoft notes third party applications frameworks use this pipeline may also affected microsoft s span href style font size undefined cve faq span span style font size undefined states span span style color rgb 24 128 56 font size undefined net 5 span span style font size undefined net core not affected span href style font size undefined searchlight cyber span span style font size undefined separately identifies asp net core outside vulnerability s scope span p p style direction ltr span style font size undefined microsoft s span href style font size undefined december 8 advisory span span style font size undefined states exploitation had not been detected time publication but assesses future exploitation more likely december 9 span href style font size undefined greynoise span span style font size undefined reported wild exploitation while span href style font size undefined previdian span span style font size undefined span href style font size undefined watchtowr span span style font size undefined reported exploitation attempts searchlight cyber released full span href style font size undefined technical analysis span span style font size undefined after greynoise s observation span href style font size undefined vulncheck s publication proof concept poc material span span style font size undefined span p p style direction ltr span style font size undefined according span href style font size undefined microsoft span span style font size undefined specially crafted characters request path can escape compiler directives source generated during asp net dynamic compilation enabling unauthenticated remote code execution against vulnerable systems span p p style direction ltr span style font size undefined given critical severity unauthenticated network attack vector public technical details reported exploitation span span style font size undefined strong rapid7 recommends applying microsoft s security updates emergency basis outside normal patch cycles investigating affected internet facing systems signs compromise strong span p p em december 9 rapid7 intelligence s christiaan beek douglas mckee went live discuss vulnerability share they ve seen customer environments offer actionable next steps watch replay linkedin em href style direction ltr rapid7 observed exploitation h2 p style direction ltr span style font size undefined all impacted customers rapid7 observed execution enumeration commands confirmation exploitation span p pre cmd c whoami echo rce set 8 digits 1 cmd c echo nemesiis rce token host whoami pre p style direction ltr span style font size undefined rapid7 observed threat actors target machine keys impacted servers establish persistence after patch span p p style direction ltr span style font size undefined rapid7 observed activity after execution original enumeration commands wherein request sent target endpoint which responsible enumeration collection asp net machine keys see sample command line below span p pre c windows system32 cmd exe c echo nemesiistzfn900 findstr s i c machinekey c windows microsoft net framework64 v4 0 30319 config config echo nemesiistzfn901 findstr s i c machinekey c windows microsoft net framework v4 0 30319 config config echo nemesiistzfn902 whoami user echo nemesiistzfn903 query hklm software microsoft asp net 4 0 30319 0 autogenkeys s c windows temp o yvsho6 txt 2 1 pre p span style font size undefined output file retrieved confirmed hold data such sid compromised entity along full autogenkeyv4 machine key which could used further exploitation persistence within target network span p pre findstr s i c machinekey c windows microsoft net framework64 v4 0 30319 config config reg query hklm software microsoft asp net 4 0 30319 0 autogenkeys s c windows temp o 6 chars txt pre h3 style direction ltr span style color rgb 67 67 67 cobalt strike deployment span h3 p style direction ltr span style font size undefined some environments rapid7 observed threat actor execute powershell initiate connection remote server span p pre iex object net webclient downloadstring hxxp 38 33 137 165 30858 wmdrb pre p span style font size undefined rapid7 acquired script observed obfuscated loader which designed execute second stage powershell script memory rapid7 acquired second stage payload determined shellcode runner responsible injecting cobalt strike beacon into following processes span p pre spawnto x86 windir syswow64 svchost exe k wksvc pawnto x64 windir sysnative werfault exe pre p span style font size undefined rapid7 determined this specific beacon communicates via post requests command control c2 server span span style font size undefined span 38 33 1 37 165 swagger define ver2 v4 01 cloud xlnz7 span span span style font size undefined get requests span span style font size undefined span 38 33 1 37 165 swagger display ver2 v9 26 cloud 2a8ge span span span style font size undefined using user agent span span style font size undefined span mozilla 5 0 windows u windows nt 5 1 fr rv 1 9 2 gecko 20100115 firefox 3 6 span span span style font size undefined full beacon configuration available indicators compromise ioc section this blog post span p h2 style direction ltr affected products h2 p style direction ltr span style font size undefined microsoft s span href style font size undefined affected product matrix span span style font size undefined includes following net framework branches depending underlying windows release span p ul li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 3 5 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 8 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p li ul p style direction ltr span style font size undefined supported operating systems listed microsoft include windows 10 versions span span style color rgb 24 128 56 font size undefined 1607 span span style font size undefined span span style color rgb 24 128 56 font size undefined 1809 span span style font size undefined span span style color rgb 24 128 56 font size undefined 21h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 22h2 span span style font size undefined windows 11 versions span span style color rgb 24 128 56 font size undefined 23h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 24h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 25h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 26h1 span span style font size undefined span span style color rgb 24 128 56 font size undefined 26h2 span span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2019 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2022 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2025 span span style font size undefined span p p style direction ltr span style font size undefined affected net framework version alone does not establish remote reachability application must use asp net runtime compilation span p h2 style direction ltr mitigation guidance h2 p style direction ltr span style font size undefined microsoft released security updates cve 2026 142748 december 8 organizations should install applicable net framework security update affected windows windows server systems then restart those systems organizations using third party asp net based applications should also obtain application version includes security fix where vendor supplies one span p p style direction ltr span style font size undefined applicable update depends exact windows release installed net framework combination following table summarizes microsoft s windows server update matrix span p table thead tr th p style direction ltr span style font size undefined strong windows server release strong span p th th p style direction ltr span style font size undefined strong net framework versions strong span p th th p style direction ltr span style font size undefined strong security update strong span p th th p style direction ltr span style font size undefined strong fixed builds strong span p th tr thead tbody tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p td td p style direction ltr href style font size undefined kb5134786 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 8990 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 4152 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137295 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2019 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p td td p style direction ltr href style font size undefined kb5137290 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9077 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 4152 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2019 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137289 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9077 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2022 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137287 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2022 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p td td p style direction ltr href style font size undefined kb5137284 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 9366 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2025 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p td td p style direction ltr href style font size undefined kb5137282 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 9366 0 span span p td tr tbody table p style direction ltr span style font size undefined organizations should use microsoft s advisory select updates windows client systems any other affected combinations span p p style direction ltr span style font size undefined organizations unable patch immediately should configure custom rules span href style font size undefined microsoft s azure web application firewall guidance span span style font size undefined their azure front door azure application gateway application gateway containers deployment select instructions matching service ruleset version these rules target known exploitation patterns provide supplementary protection while security updates deployed they not substitute patching span p p style direction ltr span style font size undefined latest affected product matrix security updates remediation guidance refer span href style font size undefined microsoft s security advisory span span style font size undefined span p h2 style direction ltr rapid7 customers h2 h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command vulnerability management nexpose customers can assess exposure cve 2026 142748 authenticated vulnerability checks available december 8 2026 content release span p h3 style direction ltr span style color rgb 67 67 67 intelligence hub span h3 p style direction ltr span style font size undefined customers leveraging rapid7 s intelligence hub can access suricata sigma detection rules cve 2026 142748 span p h3 style direction ltr span style color rgb 67 67 67 insightidr managed detection response span h3 p style direction ltr span style font size undefined insightidr managed detection response customers existing detection coverage through span href style font size undefined rapid7 s expansive library detection rules span span style font size undefined rapid7 recommends installing insight agent all applicable hosts ensure visibility into suspicious processes proper detection coverage following detection rules deployed alerting activity related exploitation span p ul li style direction ltr p style direction ltr span style font size undefined span webshell discovery user enumeration span span p li li style direction ltr p style direction ltr span style font size undefined span webshell commands launched webserver span span p li li style direction ltr p style direction ltr span style font size undefined span webshell iis spawns cmd reconnaissance span span p li ul h2 style direction ltr indicators compromise h2 h3 style direction ltr span style color rgb 67 67 67 ip addresses span h3 p style direction ltr span style font size undefined threat actor source ip addresses span p ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 107 226 234 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 228 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 168 29 23 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 72 79 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 28 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 114 120 119 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 91 106 108 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 75 137 171 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 168 29 21 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 129 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 169 197 142 15 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 73 34 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 143 66 60 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 85 202 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 164 5 119 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 91 107 112 span span p li li p span 91 224 92 155 span p li li p span 211 167 49 15 span p li li p span 104 248 167 239 span p li li p span 64 227 29 56 span p li ul p style direction ltr span style font size undefined cobalt strike beacon c2 span p ul li style direction ltr p style direction ltr span style color rgb 27 34 48 font size undefined span 38 33 137 165 span span p li ul h3 style direction ltr span style color rgb 67 67 67 cobalt strike config span h3 pre beacon version cobalt strike 4 4 payload type windows beacon http reverse http license id 987654321 c2 network server 38 33 137 165 port 21053 get uri swagger display ver2 v9 26 cloud 2a8ge post uri swagger define ver2 v4 01 cloud xlnz7 user agent mozilla 5 0 windows u windows nt 5 1 fr rv 1 9 2 gecko 20100115 firefox 3 6 sleep jitter 3000ms 18 jitter max get size 16777854 proxy type 2 ie settings http traffic artifacts get headers accept application xhtml xml image application xml accept language sv fi accept encoding gzip cookie 8vn 9uclrgujlnxy5v9dbpgq9grk18akheby xor netbios uppercase metadata post headers accept application json application xhtml xml application xml accept language accept encoding identity br post parameter sagvrqvd xor base64url sessionid host injection behavior spawnto x64 windir sysnative werfault exe spawnto x86 windir syswow64 svchost exe k wksvc inject perms page readwrite initial page execute read final inject method ntmapviewofsection rtluserthreadstart loadlibrarya stage cleanup enabled bstagecleanup 1 pre h3 style direction ltr span style color rgb 67 67 67 file hashes span h3 ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined wmdrb span p li ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined sha256 span span style color rgb 67 67 67 font size undefined span 49802358d111c1e28a9919f50cc3e42f146381ec27bf3135c32035866ff3f377 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined sha1 span span style color rgb 67 67 67 font size undefined span 184c24db0ae29cc0411c4e69675a94f40c16c224 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined md5 span span style color rgb 67 67 67 font size undefined span 46c4c75c8187157b3ba1fdfa649a0ed0 span span p li ul ul h3 style direction ltr span style color rgb 67 67 67 user agents span h3 ul li style direction ltr p style direction ltr span style font size undefined span nemesiis cve 2026 142748 weaponized span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis poc span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis killworld go 1 0 span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis key go 1 0 span span p li ul h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong december 9 2026 strong span span style font size undefined initial publication span p li li span style font size undefined strong december 9 2026 strong span span style font size undefined added intelligence hub coverage span li li span style font size undefined strong december 9 2026 strong span span style font size undefined added rapid7 observed exploitation indicators compromise section added insightidr managed detection response coverage span li li span style font size undefined strong december 9 2026 strong span span style font size undefined updated overview section reflect cve addition cisa kev span li li span style font size undefined strong december 11 2026 strong span span style font size undefined updated iocs ips user agents span li li span style font size undefined strong december 11 2026 strong span span style font size undefined corrected ioc changing span span style font size undefined span 67 220 7 79 span span span style font size undefined become span span style font size undefined span 67 220 72 79 span span span style font size undefined span li li span style font size undefined strong december 11 2026 strong span span style font size undefined added link rapid7 s blog exploit agnostic webshell detections span li ul p p",
-      "ts": 1797195740.6276352
-    },
-    {
-      "norm": "cloudflare stop 1 1 1 1 dns service belgium january 2 cloudflare withdraw 1 1 1 1 public dns resolver belgium january 2 2027 following court order requiring block access copyright infringing websites",
-      "ts": 1797195748.2969925
-    },
-    {
-      "norm": "week review microsoft rushes fix iis flaw under attack hcp terraform breached p here s overview some last week s most interesting news articles interviews videos most risky ai agent behavior needs no attacker most trouble ai agents work starts without attacker agents take shortcuts permissions they legitimately given pluto security s data shows common often safety prompts off same data leaves two questions open whether non developers running coding agents href rel nofollow more span class meta nav span p p post href review microsoft rushes fix iis flaw under attack hcp terraform breached appeared first href net security p",
-      "ts": 1797195748.297013
-    },
-    {
-      "norm": "china linked hackers use nepal tibet flood lures sliver phishing campaign targeting over 200 china nexus threat actor been observed leveraging lures related august 2026 nepal tibet floods target tibetan organizations aim deliver sliver implant targeted spear phishing campaigns been attributed cyber espionage group volexity tracks stormbamboo formerly stormcloud which overlaps clusters known bronze highland",
-      "ts": 1797195748.2970197
-    },
-    {
-      "norm": "microsoft issues emergency iis patch two days after patch tuesday p company pushing out band update critical web server flaw just two days after regular monthly patch release p p post href issues emergency iis patch two days after patch tuesday appeared first href",
-      "ts": 1797195748.2970252
-    },
-    {
-      "norm": "update may 2026 github security incident p we completed our review this incident this post we re sharing root cause impact we re changing p p post href may 2026 github security incident appeared first href github blog p",
-      "ts": 1797195748.2970297
-    },
-    {
-      "norm": "data breaches drive price hikes 44 small businesses itrc data finds smb breach volumes decreased 2026 but customers still paying price",
-      "ts": 1797195748.2970345
-    },
-    {
-      "norm": "hashicorp halts hcp terraform over unauthorized access hashicorp suspended hcp terraform while investigates unauthorized access inside service",
-      "ts": 1797195748.2970386
-    },
-    {
-      "norm": "character ai wants sell personal data p company character ai now bankruptcy proceedings wants href millions chat transcripts coalition state attorneys general suing block sale p p this not first time we ve seen data valuable asset bankruptcy proceeding p",
-      "ts": 1797195748.297044
-    },
-    {
-      "norm": "ransomware attacks up 60 despite sharp drop payments according orange cyberdefense s annual threat report cyber extortion victims jumped 60 while ransomware payment rates falling",
-      "ts": 1797195748.297048
-    },
-    {
-      "norm": "glucose monitor bugs could open door fatal overdoses diabetes monitors can hacked but certain chinese iot vendors aren t rushing fix them this poses real if not likely risk diabetes patients especially those using automatic insulin pumps",
-      "ts": 1797195748.2970524
-    },
-    {
-      "norm": "hacker s toolkit already your endpoints this webinar shows spot your security team sees powershell running endpoint s legitimate windows utility used every day administrators but this time could attacker would your team tell difference bitdefender s 2025 analysis 700 000 incidents living off land lotl binaries appeared 84 attacks yet malicious activity represents only tiny fraction everyday",
-      "ts": 1797195748.2970567
-    },
-    {
-      "norm": "smashing security podcast 496 did router maker just burgle own customers your house burgled so you call locksmith they fix lock everything seems fine two weeks later your video doorbell shows someone letting themselves again s locksmith they ve only just got round mentioning s basically router maker did own customers meanwhile we ask when bit not bit does cryptography s alphabet soup numbers everyone panicking about wrong things all this more episode 496 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest paul ducklin",
-      "ts": 1797195748.2970612
-    },
-    {
-      "norm": "nestl confirms cyber incident affecting employee consumer information nestl confirmed data breach involving unauthorized third party access company data impacting employee consumer partner information",
-      "ts": 1797195748.297067
-    },
-    {
-      "norm": "hackers turn opencode ai coding agent into attack tool using fake captchas microsoft ha disclosed details clickfix campaign targeting cryptocurrency users install malicious browser extension abuse legitimate artificial intelligence ai coding agent campaign uses fake captcha instruct targets paste powershell command into windows run dialog box tech giant said command downloads installer adds malicious pdf",
-      "ts": 1797195748.2970715
-    },
-    {
-      "norm": "e tailer tied 2fa employee s phone then lost access accounts after they quit make sure you don t your business accounts ping individual employee",
-      "ts": 1797195748.2970762
-    },
-    {
-      "norm": "ncsc issues warning critical nemesiis flaw exploited en masse critical vulnerability net framework dubbed nemesiis being exploited wild",
-      "ts": 1797195748.29708
-    },
-    {
-      "norm": "testing ubiquitous binary formats part 1 zlib s some most ubiquitous attack surfaces complex low level binary parsers like compression libraries media decoders tedious manually audit test over past few years i spent lot time manually auditing using llms audit these codebases both these methods i noticed verifying assumptions i had about codebase writing tests proofs concept took unreasonable amount time oftentimes deep code paths llms trouble verifying vulnerability hypotheses these codebases often dense constructing input reaches target branch can take hours thousands lines code improve testability we experimented using agents build two sets tools these types binary targets synthesizers these complex binary formats can output syntactically valid but semantically invalid bitstreams package synthesizer libraries behind simple apis fuzzers can decode lift bitstreams intermediate language can then mutated lowered back into bitstream creating output syntactically valid can both semantically valid invalid",
-      "ts": 1797195748.2970915
-    },
-    {
-      "norm": "apache patches critical http 2 flaw could allow rce servers using reverse dns lookups critical flaw apache http server s http 2 module allows remote attacker corrupt server s memory crash one child processes potentially lead remote code execution only servers http 2 turned perform reverse dns lookups client s address affected version 2 4 72 released yesterday fixes flaw apache software foundation",
-      "ts": 1797195748.2970958
-    },
-    {
-      "norm": "attackers target ivanti itsm just one day after patch released cvss 10 0 rce flaw threat actors been observed attempting break into ivanti service management itsm execute arbitrary code according telemetry data previdian threat intelligence firm said observed exploitation attempt targeting ivanti itsm through global honeypot network activity took form crafted http post request containing json based net",
-      "ts": 1797195748.2971008
-    },
-    {
-      "norm": "f5 warns two actively exploited flaws including critical big ip rce vulnerability two security vulnerabilities impacting f5 big ip access policy manager apm ai guardrails ai red team come under active exploitation f5 said wednesday first two flaws cve 2026 144435 cvss v3 score 6 5 cvss v4 score 8 5 which affects web interface f5 ai guardrails f5 ai red team when cai moderator allow workflow private url configuration set",
-      "ts": 1797195748.2971044
-    },
-    {
-      "norm": "hackers exploit cisco secure email gateway flaw can grant full root access cisco released security updates critical severity security flaw impacting secure email gateway come under active exploitation wild vulnerability tracked cve 2026 131530 cvss score 6 5 case code injection impacting anti spam engine cisco asyncos software cisco secure email gateway could allow unauthenticated remote attacker",
-      "ts": 1797195748.2971084
-    },
-    {
-      "norm": "australian minister likens cyberattacks wildfires manageable but inevitable more hacks roil nation after woolworths closed web stores told people shop doordash which got attacked",
-      "ts": 1797195748.2971125
-    },
-    {
-      "norm": "github availability report november 2026 p november we experienced five incidents resulted degraded performance across github services p p post href availability report november 2026 appeared first href github blog p",
-      "ts": 1797195748.2971168
-    },
-    {
-      "norm": "cve 2026 142748 nemesiis cve 2026 145705 iis2bleed cisco talos tracking two vulnerabilities disclosed patched microsoft december 8th 2026",
-      "ts": 1797195748.2971206
-    },
-    {
-      "norm": "nvidia blames ransomware gang s leak third party supplier gentlemen came calling ai chipmaker didn t answer",
-      "ts": 1797195748.2971244
-    },
-    {
-      "norm": "critical microsoft nemesiis flaw under active exploitation cve 2026 142748 remote code execution flaw affecting microsoft s internet information services iis could broad reach across tech ecosystem",
-      "ts": 1797195748.2971284
-    },
-    {
-      "norm": "advocates press congress include stop csam act defense bill p bill would allow lawsuits against other social media sites when users post share child sexual assault material digital rights groups say weaken encryption p p post href press congress include stop csam act defense bill appeared first href",
-      "ts": 1797195748.2971327
-    },
-    {
-      "norm": "fortra confirms cobalt strike disruption cyberattack company said unspecified incident where revoked all cobalt strike licenses took download server offline cyberattack ai assisted component",
-      "ts": 1797195748.2971382
-    },
-    {
-      "norm": "critical microsoft nemesiis bug under widespread attack just hours after disclosure thanks ai",
-      "ts": 1797195748.297142
-    },
-    {
-      "norm": "top 5 predictions ai penetration testing 2027 most past decade enterprises could treat penetration testing annual checkpoint because their infrastructure changed slowly enough once year snapshot stay roughly accurate no longer true gap between discovery exploitation narrows three days less mismatch shows security teams need greater validation capabilities continual",
-      "ts": 1797195748.297146
-    },
-    {
-      "norm": "critical asp net nemesiis flaw draws exploitation attempts just hours after disclosure newly patched critical security flaw impacting classic asp net already witnessing active exploitation efforts wild less than 24 hours public disclosure vulnerability question cve 2026 142748 cvss score 9 8 case unauthenticated remote code execution affecting microsoft internet information services iis servers asp net enabled net 5 net core",
-      "ts": 1797195748.29715
-    },
-    {
-      "norm": "uk government unveils national cyber action plan urgent call action uk s national cyber action plan includes ransomware payment ban legislative reforms",
-      "ts": 1797195748.2971537
-    },
-    {
-      "norm": "microsoft ends year patches 1541 cves including four zero days microsoft fixed 1541 vulnerabilities final patch tuesday 2026 including four zero days taking year s total security fixes beyond 6600",
-      "ts": 1797195748.2971573
-    },
-    {
-      "norm": "iis2bleed researchers turn 7 5 rated windows flaw into unauthenticated rce iis servers flaw http sys windows driver answers web requests iis can leak server s memory anyone who can reach over network researchers security companies hwg sababa equixly demonstrated lab leak can expose asp net application s cryptographic keys allowing attacker run commands without logging microsoft fixed flaw tracked",
-      "ts": 1797195748.2971618
-    },
-    {
-      "norm": "microsoft patches critical asp net flaw 9 8 enabling unauthenticated rce via one http request critical vulnerability classic asp net web framework runs net framework allows attackers run code without logging unpatched internet information services iis servers asp net enabled microsoft fixed flaw tracked cve 2026 142748 called nemesiis yesterday s monthly security updates researchers since published full technical",
-      "ts": 1797195748.2971656
-    },
-    {
-      "norm": "microsoft patches record 1 329 security flaws hackers actively exploit two them microsoft closed out 2026 fixes record 1 329 security flaws products including two vulnerabilities been flagged publicly known time release these vulnerabilities 811 security flaws been addressed windows 220 office 104 sql server 78 developer tools 43 sharepoint server addition updates also address 197",
-      "ts": 1797195748.2971692
-    },
-    {
-      "norm": "ivanti sap watchguard patch critical flaws including three cvss 10 0 bugs requiring no login ivanti sap watchguard released patches yesterday critical flaws their enterprise software firewalls including three rated maximum 10 0 cvss scale need no login exploit most severe allows remote attacker run code ivanti service management itsm servers while other two allow outsiders read change protected data sap commerce cloud",
-      "ts": 1797195748.297173
-    },
-    {
-      "norm": "openwrt shrinks security support window citing small part time team this not great news given open source router os widely used commercial vendors",
-      "ts": 1797195748.2971776
-    },
-    {
-      "norm": "anthropic bans use claude ai develop attacks widely used cryptography anthropic tuesday announced safeguards updated usage policy bar claude artificial intelligence ai models being used develop methods could used break cryptography starting today our usage policy prohibit using claude develop novel improved methods break widely used cryptography solve mathematical problems security",
-      "ts": 1797195748.2971818
-    },
-    {
-      "norm": "korea s national ai datacenter cracked through insecure nvidia driver hypervisor breached guest vms started do odd things nhn cloud",
-      "ts": 1797195748.2971854
-    },
-    {
       "norm": "house rules tees up full vote ndaa fisa renewal p committee passed both bills over objection democrats who seeking changes language both bills p p post href rules tees up full vote ndaa fisa renewal appeared first href",
       "ts": 1797296127.6562133
     },
@@ -1968,6 +1800,170 @@
     {
       "norm": "who trying phone me just now one ring phone scams work sometimes only takes one ring get your attention here s keep wangiri scammers bay",
       "ts": 1797767241.169027
+    },
+    {
+      "norm": "update may 2026 github security incident p we completed our review this incident this post we re sharing root cause impact we re changing p p post href may 2026 github security incident appeared first href github blog p",
+      "ts": 1797801237.1838534
+    },
+    {
+      "norm": "senate gop signals davies nomination national cyber director dead p senate withdrew cloture ending her chances confirmation this year incoming majority democrats signal their opposition p p post href gop signals davies nomination national cyber director dead appeared first href",
+      "ts": 1797801243.4354432
+    },
+    {
+      "norm": "senate approves fisa renewal sending trump lawmakers voted 73 25 reauthorize section 702 foreign intelligence surveillance act final flurry legislating before democrats retake control congress next month",
+      "ts": 1797801243.435463
+    },
+    {
+      "norm": "cyber czar nominee jeopardy lawmakers adjourn year kirsten davies nominee national cyber director wasn t taken up congress s unclear whether she before democrats retake majority january",
+      "ts": 1797801243.435467
+    },
+    {
+      "norm": "hacker sentenced russian backed attacks u s energy sector hacker been sentenced 100 months prison working russian state sponsored attack group breach disrupt systems oil gas infrastructure facilities united states",
+      "ts": 1797801243.4354708
+    },
+    {
+      "norm": "cisos compressing post quantum migration plans recent warnings about cryptographic weaknesses security leaders accelerating their post quantum cryptography migration plans but moving faster without breaking things hard",
+      "ts": 1797801243.4354746
+    },
+    {
+      "norm": "data breaches drive price hikes 44 small businesses itrc data finds smb breach volumes decreased 2026 but customers still paying price",
+      "ts": 1797801243.4354787
+    },
+    {
+      "norm": "hashicorp halts hcp terraform over unauthorized access hashicorp suspended hcp terraform while investigates unauthorized access inside service",
+      "ts": 1797801243.4354832
+    },
+    {
+      "norm": "character ai wants sell personal data p company character ai now bankruptcy proceedings wants href millions chat transcripts coalition state attorneys general suing block sale p p this not first time we ve seen data valuable asset bankruptcy proceeding p",
+      "ts": 1797801243.4354866
+    },
+    {
+      "norm": "ransomware attacks up 60 despite sharp drop payments according orange cyberdefense s annual threat report cyber extortion victims jumped 60 while ransomware payment rates falling",
+      "ts": 1797801243.4354897
+    },
+    {
+      "norm": "glucose monitor bugs could open door fatal overdoses diabetes monitors can hacked but certain chinese iot vendors aren t rushing fix them this poses real if not likely risk diabetes patients especially those using automatic insulin pumps",
+      "ts": 1797801243.4354925
+    },
+    {
+      "norm": "smashing security podcast 496 did router maker just burgle own customers your house burgled so you call locksmith they fix lock everything seems fine two weeks later your video doorbell shows someone letting themselves again s locksmith they ve only just got round mentioning s basically router maker did own customers meanwhile we ask when bit not bit does cryptography s alphabet soup numbers everyone panicking about wrong things all this more episode 496 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest paul ducklin",
+      "ts": 1797801243.4354963
+    },
+    {
+      "norm": "nestl confirms cyber incident affecting employee consumer information nestl confirmed data breach involving unauthorized third party access company data impacting employee consumer partner information",
+      "ts": 1797801243.4354994
+    },
+    {
+      "norm": "ncsc issues warning critical nemesiis flaw exploited en masse critical vulnerability net framework dubbed nemesiis being exploited wild",
+      "ts": 1797801243.435503
+    },
+    {
+      "norm": "testing ubiquitous binary formats part 1 zlib s some most ubiquitous attack surfaces complex low level binary parsers like compression libraries media decoders tedious manually audit test over past few years i spent lot time manually auditing using llms audit these codebases both these methods i noticed verifying assumptions i had about codebase writing tests proofs concept took unreasonable amount time oftentimes deep code paths llms trouble verifying vulnerability hypotheses these codebases often dense constructing input reaches target branch can take hours thousands lines code improve testability we experimented using agents build two sets tools these types binary targets synthesizers these complex binary formats can output syntactically valid but semantically invalid bitstreams package synthesizer libraries behind simple apis fuzzers can decode lift bitstreams intermediate language can then mutated lowered back into bitstream creating output syntactically valid can both semantically valid invalid",
+      "ts": 1797801243.4355066
+    },
+    {
+      "norm": "github availability report november 2026 p november we experienced five incidents resulted degraded performance across github services p p post href availability report november 2026 appeared first href github blog p",
+      "ts": 1797801243.43551
+    },
+    {
+      "norm": "cve 2026 142748 nemesiis cve 2026 145705 iis2bleed cisco talos tracking two vulnerabilities disclosed patched microsoft december 8th 2026",
+      "ts": 1797801243.4355135
+    },
+    {
+      "norm": "critical microsoft nemesiis flaw under active exploitation cve 2026 142748 remote code execution flaw affecting microsoft s internet information services iis could broad reach across tech ecosystem",
+      "ts": 1797801243.4355168
+    },
+    {
+      "norm": "fortra confirms cobalt strike disruption cyberattack company said unspecified incident where revoked all cobalt strike licenses took download server offline cyberattack ai assisted component",
+      "ts": 1797801243.4355202
+    },
+    {
+      "norm": "nemesiis cve 2026 142748 critical unauthenticated remote code execution microsoft net framework h2 style direction ltr overview h2 p style direction ltr span style font size undefined december 8 2026 microsoft span href style font size undefined published span span style font size undefined security advisory span href style font size undefined cve 2026 142748 span span style font size undefined critical code injection vulnerability affecting asp net microsoft net framework vulnerability dubbed nemesiis cvssv3 1 score span href style font size undefined 9 8 span span style font size undefined classified improper control generation code span href style font size undefined cwe 94 span span style font size undefined unauthenticated attacker can send specially crafted http request affected application uses asp net runtime compilation execute code permissions web application without user interaction cve 2026 142748 added cisa kev december 9 2026 span p p style direction ltr span style font size undefined issue asp net runtime compilation pipeline rather than specific application microsoft notes third party applications frameworks use this pipeline may also affected microsoft s span href style font size undefined cve faq span span style font size undefined states span span style color rgb 24 128 56 font size undefined net 5 span span style font size undefined net core not affected span href style font size undefined searchlight cyber span span style font size undefined separately identifies asp net core outside vulnerability s scope span p p style direction ltr span style font size undefined microsoft s span href style font size undefined december 8 advisory span span style font size undefined states exploitation had not been detected time publication but assesses future exploitation more likely december 9 span href style font size undefined greynoise span span style font size undefined reported wild exploitation while span href style font size undefined previdian span span style font size undefined span href style font size undefined watchtowr span span style font size undefined reported exploitation attempts searchlight cyber released full span href style font size undefined technical analysis span span style font size undefined after greynoise s observation span href style font size undefined vulncheck s publication proof concept poc material span span style font size undefined span p p style direction ltr span style font size undefined according span href style font size undefined microsoft span span style font size undefined specially crafted characters request path can escape compiler directives source generated during asp net dynamic compilation enabling unauthenticated remote code execution against vulnerable systems span p p style direction ltr span style font size undefined given critical severity unauthenticated network attack vector public technical details reported exploitation span span style font size undefined strong rapid7 recommends applying microsoft s security updates emergency basis outside normal patch cycles investigating affected internet facing systems signs compromise strong span p p em december 9 rapid7 intelligence s christiaan beek douglas mckee went live discuss vulnerability share they ve seen customer environments offer actionable next steps watch replay linkedin em href style direction ltr rapid7 observed exploitation h2 p style direction ltr span style font size undefined all impacted customers rapid7 observed execution enumeration commands confirmation exploitation span p pre cmd c whoami echo rce set 8 digits 1 cmd c echo nemesiis rce token host whoami pre p style direction ltr span style font size undefined rapid7 observed threat actors target machine keys impacted servers establish persistence after patch span p p style direction ltr span style font size undefined rapid7 observed activity after execution original enumeration commands wherein request sent target endpoint which responsible enumeration collection asp net machine keys see sample command line below span p pre c windows system32 cmd exe c echo nemesiistzfn900 findstr s i c machinekey c windows microsoft net framework64 v4 0 30319 config config echo nemesiistzfn901 findstr s i c machinekey c windows microsoft net framework v4 0 30319 config config echo nemesiistzfn902 whoami user echo nemesiistzfn903 query hklm software microsoft asp net 4 0 30319 0 autogenkeys s c windows temp o yvsho6 txt 2 1 pre p span style font size undefined output file retrieved confirmed hold data such sid compromised entity along full autogenkeyv4 machine key which could used further exploitation persistence within target network span p pre findstr s i c machinekey c windows microsoft net framework64 v4 0 30319 config config reg query hklm software microsoft asp net 4 0 30319 0 autogenkeys s c windows temp o 6 chars txt pre h3 style direction ltr span style color rgb 67 67 67 cobalt strike deployment span h3 p style direction ltr span style font size undefined some environments rapid7 observed threat actor execute powershell initiate connection remote server span p pre iex object net webclient downloadstring hxxp 38 33 137 165 30858 wmdrb pre p span style font size undefined rapid7 acquired script observed obfuscated loader which designed execute second stage powershell script memory rapid7 acquired second stage payload determined shellcode runner responsible injecting cobalt strike beacon into following processes span p pre spawnto x86 windir syswow64 svchost exe k wksvc pawnto x64 windir sysnative werfault exe pre p span style font size undefined rapid7 determined this specific beacon communicates via post requests command control c2 server span span style font size undefined span 38 33 1 37 165 swagger define ver2 v4 01 cloud xlnz7 span span span style font size undefined get requests span span style font size undefined span 38 33 1 37 165 swagger display ver2 v9 26 cloud 2a8ge span span span style font size undefined using user agent span span style font size undefined span mozilla 5 0 windows u windows nt 5 1 fr rv 1 9 2 gecko 20100115 firefox 3 6 span span span style font size undefined full beacon configuration available indicators compromise ioc section this blog post span p h2 style direction ltr affected products h2 p style direction ltr span style font size undefined microsoft s span href style font size undefined affected product matrix span span style font size undefined includes following net framework branches depending underlying windows release span p ul li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 3 5 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 8 span span p li li style direction ltr p style direction ltr span style font size undefined microsoft net framework span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p li ul p style direction ltr span style font size undefined supported operating systems listed microsoft include windows 10 versions span span style color rgb 24 128 56 font size undefined 1607 span span style font size undefined span span style color rgb 24 128 56 font size undefined 1809 span span style font size undefined span span style color rgb 24 128 56 font size undefined 21h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 22h2 span span style font size undefined windows 11 versions span span style color rgb 24 128 56 font size undefined 23h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 24h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 25h2 span span style font size undefined span span style color rgb 24 128 56 font size undefined 26h1 span span style font size undefined span span style color rgb 24 128 56 font size undefined 26h2 span span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2019 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2022 span span style font size undefined span span style color rgb 24 128 56 font size undefined 2025 span span style font size undefined span p p style direction ltr span style font size undefined affected net framework version alone does not establish remote reachability application must use asp net runtime compilation span p h2 style direction ltr mitigation guidance h2 p style direction ltr span style font size undefined microsoft released security updates cve 2026 142748 december 8 organizations should install applicable net framework security update affected windows windows server systems then restart those systems organizations using third party asp net based applications should also obtain application version includes security fix where vendor supplies one span p p style direction ltr span style font size undefined applicable update depends exact windows release installed net framework combination following table summarizes microsoft s windows server update matrix span p table thead tr th p style direction ltr span style font size undefined strong windows server release strong span p th th p style direction ltr span style font size undefined strong net framework versions strong span p th th p style direction ltr span style font size undefined strong security update strong span p th th p style direction ltr span style font size undefined strong fixed builds strong span p th tr thead tbody tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p td td p style direction ltr href style font size undefined kb5134786 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 8990 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 4152 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2016 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137295 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2019 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 6 2 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 1 span span span style color rgb 24 128 56 font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 2 span span p td td p style direction ltr href style font size undefined kb5137290 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9077 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 7 4152 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2019 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137289 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9077 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2022 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 span span p td td p style direction ltr href style font size undefined kb5137287 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 4813 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2022 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p td td p style direction ltr href style font size undefined kb5137284 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 9366 0 span span p td tr tr td p style direction ltr span style font size undefined windows server span span style color rgb 24 128 56 font size undefined 2025 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 3 5 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 1 span span p td td p style direction ltr href style font size undefined kb5137282 span p td td p style direction ltr span style color rgb 24 128 56 font size undefined span 2 0 50727 9192 span span span style font size undefined span span style color rgb 24 128 56 font size undefined span 4 8 9366 0 span span p td tr tbody table p style direction ltr span style font size undefined organizations should use microsoft s advisory select updates windows client systems any other affected combinations span p p style direction ltr span style font size undefined organizations unable patch immediately should configure custom rules span href style font size undefined microsoft s azure web application firewall guidance span span style font size undefined their azure front door azure application gateway application gateway containers deployment select instructions matching service ruleset version these rules target known exploitation patterns provide supplementary protection while security updates deployed they not substitute patching span p p style direction ltr span style font size undefined latest affected product matrix security updates remediation guidance refer span href style font size undefined microsoft s security advisory span span style font size undefined span p h2 style direction ltr rapid7 customers h2 h3 style direction ltr span style color rgb 67 67 67 exposure command vulnerability management nexpose span h3 p style direction ltr span style font size undefined exposure command vulnerability management nexpose customers can assess exposure cve 2026 142748 authenticated vulnerability checks available december 8 2026 content release span p h3 style direction ltr span style color rgb 67 67 67 intelligence hub span h3 p style direction ltr span style font size undefined customers leveraging rapid7 s intelligence hub can access suricata sigma detection rules cve 2026 142748 span p h3 style direction ltr span style color rgb 67 67 67 insightidr managed detection response span h3 p style direction ltr span style font size undefined insightidr managed detection response customers existing detection coverage through span href style font size undefined rapid7 s expansive library detection rules span span style font size undefined rapid7 recommends installing insight agent all applicable hosts ensure visibility into suspicious processes proper detection coverage following detection rules deployed alerting activity related exploitation span p ul li style direction ltr p style direction ltr span style font size undefined span webshell discovery user enumeration span span p li li style direction ltr p style direction ltr span style font size undefined span webshell commands launched webserver span span p li li style direction ltr p style direction ltr span style font size undefined span webshell iis spawns cmd reconnaissance span span p li ul h2 style direction ltr indicators compromise h2 h3 style direction ltr span style color rgb 67 67 67 ip addresses span h3 p style direction ltr span style font size undefined threat actor source ip addresses span p ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 107 226 234 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 228 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 168 29 23 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 72 79 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 28 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 114 120 119 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 91 106 108 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 75 137 171 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 168 29 21 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 23 166 88 129 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 169 197 142 15 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 73 34 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 143 66 60 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 67 220 85 202 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 68 164 5 119 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined span 38 91 107 112 span span p li li p span 91 224 92 155 span p li li p span 211 167 49 15 span p li li p span 104 248 167 239 span p li li p span 64 227 29 56 span p li ul p style direction ltr span style font size undefined cobalt strike beacon c2 span p ul li style direction ltr p style direction ltr span style color rgb 27 34 48 font size undefined span 38 33 137 165 span span p li ul h3 style direction ltr span style color rgb 67 67 67 cobalt strike config span h3 pre beacon version cobalt strike 4 4 payload type windows beacon http reverse http license id 987654321 c2 network server 38 33 137 165 port 21053 get uri swagger display ver2 v9 26 cloud 2a8ge post uri swagger define ver2 v4 01 cloud xlnz7 user agent mozilla 5 0 windows u windows nt 5 1 fr rv 1 9 2 gecko 20100115 firefox 3 6 sleep jitter 3000ms 18 jitter max get size 16777854 proxy type 2 ie settings http traffic artifacts get headers accept application xhtml xml image application xml accept language sv fi accept encoding gzip cookie 8vn 9uclrgujlnxy5v9dbpgq9grk18akheby xor netbios uppercase metadata post headers accept application json application xhtml xml application xml accept language accept encoding identity br post parameter sagvrqvd xor base64url sessionid host injection behavior spawnto x64 windir sysnative werfault exe spawnto x86 windir syswow64 svchost exe k wksvc inject perms page readwrite initial page execute read final inject method ntmapviewofsection rtluserthreadstart loadlibrarya stage cleanup enabled bstagecleanup 1 pre h3 style direction ltr span style color rgb 67 67 67 file hashes span h3 ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined wmdrb span p li ul li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined sha256 span span style color rgb 67 67 67 font size undefined span 49802358d111c1e28a9919f50cc3e42f146381ec27bf3135c32035866ff3f377 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined sha1 span span style color rgb 67 67 67 font size undefined span 184c24db0ae29cc0411c4e69675a94f40c16c224 span span p li li style direction ltr p style direction ltr span style color rgb 67 67 67 font size undefined md5 span span style color rgb 67 67 67 font size undefined span 46c4c75c8187157b3ba1fdfa649a0ed0 span span p li ul ul h3 style direction ltr span style color rgb 67 67 67 user agents span h3 ul li style direction ltr p style direction ltr span style font size undefined span nemesiis cve 2026 142748 weaponized span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis poc span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis killworld go 1 0 span span p li li style direction ltr p style direction ltr span style font size undefined span nemesiis key go 1 0 span span p li ul h2 style direction ltr updates h2 ul li style direction ltr p style direction ltr span style font size undefined strong december 9 2026 strong span span style font size undefined initial publication span p li li span style font size undefined strong december 9 2026 strong span span style font size undefined added intelligence hub coverage span li li span style font size undefined strong december 9 2026 strong span span style font size undefined added rapid7 observed exploitation indicators compromise section added insightidr managed detection response coverage span li li span style font size undefined strong december 9 2026 strong span span style font size undefined updated overview section reflect cve addition cisa kev span li li span style font size undefined strong december 11 2026 strong span span style font size undefined updated iocs ips user agents span li li span style font size undefined strong december 11 2026 strong span span style font size undefined corrected ioc changing span span style font size undefined span 67 220 7 79 span span span style font size undefined become span span style font size undefined span 67 220 72 79 span span span style font size undefined span li li span style font size undefined strong december 11 2026 strong span span style font size undefined added link rapid7 s blog exploit agnostic webshell detections span li ul p p",
+      "ts": 1797801243.435523
+    },
+    {
+      "norm": "attackers used optimizely b test malware top websites least 178 top web destinations unwittingly served variety malware exploits against visitors over past 24 hours thanks security vulnerability involving optimizely company helps websites customize user experiences test out features experts say incident which saw data stealing malicious software silently injected into sites like bbc cnn equifax ledger zoom exacerbated reality few popular websites enforce strict rules sources third party content",
+      "ts": 1797801243.435526
+    },
+    {
+      "norm": "safe upload my passport id online sometimes we no choice but share some our most sensitive identification documents biometrics third party services here s minimize risk",
+      "ts": 1797801243.4355288
+    },
+    {
+      "norm": "gta vi isn t out yet scams already full swing cybercriminals attempt cash hype around game luring fans malware laced downloads early access doesn t exist",
+      "ts": 1797801243.435535
+    },
+    {
+      "norm": "policy disclosure 2026 edition since 2021 project zero followed 90 30 vulnerability disclosure policy allowing vendors up 90 days remediate vulnerability plus extra 30 days soak time patch rollout our goal encourage faster patching give vendors time deliver patches users advent ai assisted vulnerability discovery exploitation changed threat landscape such vulnerability remediation timeline encouraged our disclosure policy clearly insufficient llms increased speed which attackers can find exploit vulnerabilities alongside risk multiple parties including malicious ones discover same bug vulnerability reported today presents much higher immediate risk users than one reported last year this environment crucial vendors move towards remediating vulnerabilities faster",
+      "ts": 1797801243.4355383
+    },
+    {
+      "norm": "whitearmor gang claims responsibility latest cyber attack shipping giant maersk shipping giant maersk confirmed one systems broken into hackers who stolen data whitearmor gang claimed responsbility attack read more my article hot security blog",
+      "ts": 1797801243.4355412
+    },
+    {
+      "norm": "smashing security podcast 492 hackers turned russian cars into pumpkins you re driving your chinese suv when dashboard goes dark ten minutes later your phone rings stranger says they ve got digital key your car would you like back course you would ll 550 meanwhile three men been charged over scheme used deepfakes company bosses steal around 130 million hear more about happened simple human trick can foil fakes all this more episode 492 smashing security podcast cybersecurity expert keynote speaker graham cluley special guest danny palmer",
+      "ts": 1797801243.4355445
+    },
+    {
+      "norm": "who runs ransomware group qilin cybercrime group qilin emerged world s most active ransomware affiliate program claiming least 365 victim organizations past three months alone but even top russian hackers make operational security mistakes administrator qilin made few key missteps over last decade all point 36 year old man living st petersburg russia",
+      "ts": 1797801243.4355483
+    },
+    {
+      "norm": "blind trust stealing credentials through csp content security policy supposed safety net stops html injection turning into xss usually works but sometimes doesn t because policy allows lists domain h",
+      "ts": 1797801243.4355516
+    },
+    {
+      "norm": "microsoft fixes nearly 1 100 security vulnerabilities microsoft did another four digit patch drop today releasing updates fix almost 1 100 security vulnerabilities windows operating systems supported software this month s patch tuesday addresses 63 critical flaws including zero day microsoft outlook comes amid important security updates other software makers including adobe apple google mozilla",
+      "ts": 1797801243.435554
+    },
+    {
+      "norm": "iranian hackers turned up heat french supermarket freezers says france iran been officially accused france being responsible cyber attacks last month meddled supermarket freezers causing some catch fire read more my article hot security blog",
+      "ts": 1797801243.4355564
+    },
+    {
+      "norm": "exchange breakfast turla s cereal tricks not kids eset research describes turla s cereal toolset featuring novel exchange email collection module unique c c mechanism sophisticated net execution tricks",
+      "ts": 1797801243.4355586
+    },
+    {
+      "norm": "pinnacle crowdsourced security live hacking event intigriti can do businesses intigriti typically runs two types hacking events live hacking events targeted engagements where hand picked ethical hackers invited hunt vulnerabilities specific company s systems conference hacking events take place site existing industry gatherings bringing company s program hackers who already vicinity this article first two parts we focus live hacking events understand they involve they mean companies",
+      "ts": 1797801243.435564
+    },
+    {
+      "norm": "barracuda networks your best friend barracuda email security gateway pre auth remote root rce cve 2026 116606 cve 2026 111560 p yes s right today we re aquarium p p strong welcome back yet another watchtowr labs blog post you can begin preparing your comments now strong p figure class kg card kg video card kg width regular div class kg video container video controls controls height 2160 poster preload metadata src width 3840 video div figure h3 id barracuda must we barracuda must we h3 p barracuda s email security gateway solution esg href stranger love p",
+      "ts": 1797801243.4355676
+    },
+    {
+      "norm": "want rent internet address white house several staffers white house using computers mobile devices equipped residential proxy services render their internet address available others rent security experts warned today one proxy services russian company whose founder s web hosting business ground zero cyberattacks against election systems arizona illinois 2016",
+      "ts": 1797801243.4355707
+    },
+    {
+      "norm": "making http header injection critical one prompt you can now escalate http header injection crlf powered desync exploit serve random users redirect your collaborator single prompt we ve just introduced scan check",
+      "ts": 1797801243.435574
+    },
+    {
+      "norm": "slippynunchucks hijacks sogou input method s brand promotion mechanism distribute malware eset research analyzes dns hijacking operation abusing insecure http communications windows versions sogou input method",
+      "ts": 1797801243.4355774
+    },
+    {
+      "norm": "ai pentesting wave pay effort vs pay impact last year version same conversation followed me customer calls conference hallways back into internal meetings i get asked usually mix both curiosity anxiety ai pentesting about replace bug bounty i keep giving same answer which resounding no this not because i think ai weak because i think hype harmless i say no because comparison usually misframed most people comparing tool category",
+      "ts": 1797801243.4355805
+    },
+    {
+      "norm": "gorbag orcs border harvesting intelligence ukraine eset researchers uncover gorbag russia aligned group using simple infostealers harvest data ukrainian organizations near front line",
+      "ts": 1797801243.4355838
+    },
+    {
+      "norm": "tech firms dismantle botnet turned 1 3m tv boxes into proxies google said today worked industry partners dismantle botnet made up more than 1 3 million android tv set top boxes ship malicious software which secretly rents user s internet connection out strangers conducts advertising fraud experts involved takedown say action likely sever botnet s access more than 10 million additional compromised systems including other internet things iot products such android based healthcare devices karaoke machines",
+      "ts": 1797801243.435587
+    },
+    {
+      "norm": "when confusion reigns trusted vendors must guide their smb customers smbs need guided onboarding supervised protection optimize their investments",
+      "ts": 1797801243.4355896
+    },
+    {
+      "norm": "php2shell revisited intigriti s insights tell us about real world risk php2shell made organizations all over world scramble inventory all their php assets advice consistent patch your instances but severity score 9 2 only tells you bad php2shell could not whether crowd sourced security platform we ability view events like php2shell log4shell through much clearer lens we process reports validate findings get analyze real world outcomes scale this insights report w",
+      "ts": 1797801243.435593
     }
   ],
   "seen": {
@@ -1980,11 +1976,11 @@
     "02aab09c59176a55608955b8c648b24823b1b838": 1797544386.928255,
     "03ae1b5cd9473d939bfcba065cac8595b3eef462": 1797544386.9282055,
     "04627befd7b6732899615def6a109cbe2e006242": 1797680331.6911676,
-    "050ac2fef7a304d10bba6d49ec6cb1c2c8164019": 1797195748.2971284,
+    "050ac2fef7a304d10bba6d49ec6cb1c2c8164019": 1797801243.4355168,
     "05223b703a89e957e0a66eb6f5371de11d035249": 1797465045.8689241,
     "0588752629edf5843bfc2137836ef963fa135df6": 1797680337.150914,
     "06bbc34dee48f38c5af4f4031cd3aecc0d56b67c": 1797544386.9282126,
-    "06df7ce7ac790ff3aaf3f55f29019075c385fe83": 1797195748.2971382,
+    "06df7ce7ac790ff3aaf3f55f29019075c385fe83": 1797801243.4355202,
     "077d449a00e8b2bd0daecd212f75e9d89822916c": 1797439831.7073398,
     "088f77620a6084c58a546b48e9a990a3abad7891": 1797630102.5635617,
     "099115c88672f3f058b6c349d1c65d60d6eb40df": 1797544386.928228,
@@ -1992,7 +1988,6 @@
     "09daa46bdf04485bef93f48470d6159a1a05c560": 1797630102.5635712,
     "0a1c7cc621e620b34a0e61d9db3acbdf95e1e66b": 1797767241.168944,
     "0a2deefea7204723ca72ca6f34e2fccb0109ea06": 1797544386.9282517,
-    "0a3de4ee84300023d3f95195fdfe958a9655ed74": 1797195748.297013,
     "0a5814d1c91961a5c820bee65231545e4cfd51fe": 1797680337.1508899,
     "0ab00b40e01f0da8ee78bceb0ea35d82e8c537da": 1797767241.1690197,
     "0abd2288d787e172c3026dcdffea5d26eddb25ea": 1797386457.3894706,
@@ -2010,29 +2005,26 @@
     "0edb06220525942d430392b70970144e9424ef3d": 1797595902.9329445,
     "1113dd1161d76edb7c2d7b2763bbe6389b69728d": 1797680337.1508317,
     "116eeedaf5fab3f05a972189be64be9f9e19f54a": 1797386457.3895583,
-    "11f6e9ca51d759691e639f505d258da96f5f8a5d": 1797195748.2970567,
     "12db1dfe5357769ff5ff69dae21ad56afb041cc5": 1797630102.5635548,
     "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a": 1797544386.9282243,
-    "134cf6f58fbcfa18a922c689b35ec41a1bb02ed9": 1797195748.2971656,
     "13cb8a387c28fb83392486472a55308455c17ab9": 1797510986.2398875,
     "14465fb702c69ef85287a0ac00c63cdcb6b57f8d": 1797465045.8690073,
     "147f053cda64f0a92432816dac698766586a0b52": 1797296127.6562757,
-    "151c951ed8f922ffa5649e77016e20d46a8fef90": 1797195748.2971206,
-    "1524b9421b00937a641f1aef52f79135ed521504": 1797195748.2971573,
+    "151c951ed8f922ffa5649e77016e20d46a8fef90": 1797801243.4355135,
     "15568c30b1427a152ad7c646a30f5d28e3553b47": 1797465045.868917,
     "166f2de1005adfa4930321d32517ea09441334d5": 1797544386.92818,
     "16cdedc1bf5df620664bcdad95598e9144140932": 1797386457.389579,
     "16dcfae38f7ede326ddbaf4d0228107c7964f009": 1797386457.3895483,
+    "16f17e0f718480e7d3328f05399de3da4fce6e90": 1797801243.4355676,
     "170308b97a45ad56d7959fdc41e41af6871e4f1a": 1797386457.3895872,
     "170c13f7447afa598eafefcc57ece9b5aaf5c63a": 1797713922.7002902,
-    "1726a447b55512937f5f853738f3d655e4e1a1c6": 1797195740.5016842,
     "1817df35820351f16ddcdceaee42b9d26f2399ba": 1797595902.9329703,
+    "1838248a60d9044040f647fbae585a096108889a": 1797801243.4355383,
     "1841d98a15da8fdf6d78ceb95415db0e95487cb5": 1797630102.5635648,
-    "18bd58b2a1f4a02ed4cff13d54017f39b87bc1a2": 1797195748.297044,
+    "18bd58b2a1f4a02ed4cff13d54017f39b87bc1a2": 1797801243.4354866,
     "197e0a2fee386db4e9489d7d83deb82237e6e17d": 1797680337.1508734,
     "1a005abb1af7f51945a944a198689541a82b4214": 1797510986.2398787,
     "1a7483ef2441f01814e13e8a7d2c0553ff8256eb": 1797465045.8690023,
-    "1b0613e4cbb1786497cee07adaee71bbfa791597": 1797195748.2971776,
     "1c7c6dd2f39fa172476a890f3c7ab98cdf630386": 1797767241.1689396,
     "1cd8a463c6b19422f2f542f4370dfcf193f19d7e": 1797595902.932979,
     "1d17647e2bf465c7469946dd43725085bbd05a4e": 1797386457.3895342,
@@ -2043,7 +2035,6 @@
     "20121af2d2fe63d04611209be23b71a895ef782a": 1797544386.9282827,
     "20b1a4cf70e1166721ed5e52846d5b4b12def6d2": 1797386457.3895645,
     "21ab7510fabbc415847e3930f6bfdb0cb7ba6b28": 1797630102.563506,
-    "226662514f447c081629debc99d5aa67c05108cc": 1797195748.2971084,
     "22d90cee03e72968d8e45d72113889c4e614c28a": 1797465045.8689642,
     "22db0beff313f3a83f56b50d546908e09df41d6b": 1797595902.9328701,
     "2328275b7d044f19ad93b2bd6718c11bc6cac498": 1797595902.9328501,
@@ -2058,13 +2049,11 @@
     "2bccd793874989e351b880acb8e61987e6b9c705": 1797680337.1508055,
     "2c60047e90684b905837ee5e090843cdd35aad97": 1797296127.6563122,
     "2dd4c3192c332eabb412d12582873621815816d8": 1797544386.928215,
-    "2e324e0132d8fdfa66c3d57ad805bea6e2453b39": 1797195748.2971818,
     "2e4e0e7733c5d12ff30b504dae5d56e2bd015207": 1797296127.6563084,
     "2fe24b4cf8563273bb6206abe02469bacb59b8bb": 1797386457.389582,
     "301d059be026c8d72a7e04a583dfbccc7eb417af": 1797630102.563478,
     "309bc5a2a14516ed944d2854695bb07429f97237": 1797630102.5635378,
     "3101a052be741207df48ba3f79f30c3b27409f35": 1797595902.933012,
-    "31259a415776392d494bae55f734e3c49c8c3870": 1797195748.297173,
     "31e7110cd77f6797eaafc08287f2bf692f787851": 1797296127.6563067,
     "32734f7b53187acf14d2e5a8eecd92edc1b60a19": 1797510986.2398746,
     "33b1db43646da4ac0d00cea25be4c464831ff2d5": 1797439831.707435,
@@ -2084,11 +2073,13 @@
     "3a41d3cb0e15f7b308d57774ded3423d4a84e29a": 1797595902.9329488,
     "3ac01d71b079942d5376b9dcfbda18dc2ced2b9e": 1797465045.8688745,
     "3ae866dfddc080fb02529b96941378c2a7803b02": 1797630102.5635483,
+    "3b1ebac31945534a7879bf8c7b7b488525904280": 1797801243.4355288,
     "3b5d7b12b89d1b4ddf830f8f65063f467e783899": 1797767241.168974,
+    "3b6a51103bfae25be68d30f23111518e435ce9ed": 1797801243.435587,
     "3c273fc18a9a8126b7584b3c814138b0160ab105": 1797386457.3895195,
     "3c502d57a017c198ad2862103d271eb1bbc6e1c6": 1797296127.6563144,
     "3c81b638093ca0ccc965e8cc8986aff1d3c08804": 1797386457.3895252,
-    "3d166e18d4a69c0804675b7c3f24823a6742967e": 1797195748.2970386,
+    "3d166e18d4a69c0804675b7c3f24823a6742967e": 1797801243.4354832,
     "3ddfa12122c340c8153f9d371e42b0fc35c48a02": 1797630102.5635514,
     "3f511570b6721948c609b650ec7614f60d2aec73": 1797386457.3895082,
     "3f7cfb7c7d371236277dbea9f91624c176076197": 1797630102.5634844,
@@ -2102,25 +2093,26 @@
     "44ad4690a7ff2106214f0da311606bf3690d17b0": 1797630102.5635867,
     "44d4ce5377d12013f6a0c3213cbad08d1c324809": 1797296127.6563106,
     "44d51d4265d82579be1ee690315a98770af7948a": 1797386457.389514,
+    "453a571c3295ab4cc781fa4c1a142b5055249570": 1797801243.4355445,
     "456de3d588dc7b5cccc1bb53625b86603d0eb96c": 1797680337.1509316,
     "4594d1823f371c3d279ce37f5b3e7dd065867f6c": 1797296127.6562834,
     "45b9ec9960f02c633b589eb7a4017ab5ebb50d44": 1797595902.9330142,
     "466457f0581582e326f0b25057be3d6a11542609": 1797510986.2399144,
     "46a428503bb9ebdbe9b723c672b552ecfcd56efd": 1797386457.3896017,
-    "476f0d08e6d9dc88aa26dc2af45ffa07d725cc7b": 1797195748.297048,
+    "476f0d08e6d9dc88aa26dc2af45ffa07d725cc7b": 1797801243.4354897,
     "47e946e8474111da13238ae4e8660e9e8be033dc": 1797544386.9282806,
     "488f7b79062cb857f1266d9de0a3118aae9fadf3": 1797680337.1508265,
     "48dc054715387ee9a35c4674467fe747433bb6e4": 1797595902.932891,
     "49379f800c979e13732a73a02b368fc6fb32b66d": 1797439831.7073646,
     "49454a89d2f7939fda4b4f26379b59f17e4b1cd7": 1797386457.3895314,
-    "494c3d38e2346ebd3f36c27eebd3da6c3f17a950": 1797195748.2971244,
+    "49bf8b366c47018c1d1bdf4296ebe734f0161304": 1797801243.4355707,
+    "4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96": 1797801243.4354708,
     "4c319c4a75e37a72cea278ed72fccf473da50bc1": 1797630102.5635164,
     "4c405e0a3b38b9bd0a224b1b1454de5f8ca9461f": 1797544386.928235,
     "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45": 1797544386.9282856,
-    "4d0f115b6452cdf0f4e9f226a3209fcc2da420ba": 1797195748.2970524,
+    "4d0f115b6452cdf0f4e9f226a3209fcc2da420ba": 1797801243.4354925,
     "4f3db81319a7bfac495c79b5c88550a82101bac7": 1797465045.868908,
     "4f7f45e5eaae10511a0700289d8db781c6e3025b": 1797510986.2398648,
-    "5023c3acf983c4e7122a4f1401871a0870cbc0a6": 1797195748.2971008,
     "50aff0f0cdf330f6209b88f5cc3d75c52b5f83ef": 1797296127.6563165,
     "50b8b790f8a4be80b8196e829902ea3da2cc216a": 1797767241.1689768,
     "5166107a9cd14637c053ce8e8b4cf0f8568445d6": 1797767241.169017,
@@ -2135,13 +2127,11 @@
     "551f0b5fd33cc48e47503cb63f036141aad860a6": 1797544386.9282455,
     "559a1aa04ff3deee7b41919fd5cb4e78f5ec2c8c": 1797595902.9329891,
     "55b8958df30e57598e8cc2cb39fb97858e03fa0f": 1797680337.1508472,
-    "55d125d93b23d25c4f0adba44c65645e5a44571a": 1797195748.2970297,
+    "55d125d93b23d25c4f0adba44c65645e5a44571a": 1797801237.1838534,
     "55f7efff60576107be2f9f13c171b1613b5f0125": 1797439831.7074168,
     "5647344ed0c6eaa75262b64222f5cd63d5402492": 1797544386.928203,
-    "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e": 1797195748.2970197,
     "56c1b8662fd7cc56a18aaf498abec465c82a776d": 1797296127.6562805,
     "5707298eb35a862efb01f4eb274ed5c9081e6dbd": 1797386457.389522,
-    "5751aed121e8517a861419d4a010e7837492640b": 1797195748.2970252,
     "58079d2cbe56325c24e17f706526217d7b89329e": 1797296127.6562512,
     "5a757784d60f53c8fd3cad4a433ccec9f3d5272c": 1797595902.9328818,
     "5a7ed17eceba38beb8b2ee9fd2dd3a78a73d3a2b": 1797767241.1689918,
@@ -2158,17 +2148,16 @@
     "60eaf6ccf8c83ea71d00ee02db1108901f794776": 1797630102.5634735,
     "60eecbf2d5b026634598cc482a77821a493746ee": 1797595902.9330063,
     "6183de788c54d1c264c27b4bdb4dc15f55c230ef": 1797544386.9283109,
-    "6348a63569da729d07854ad2e6583d781a136add": 1797195748.2971618,
     "647656fb94105549360e6f96fdc32739cae49cc5": 1797386457.3895288,
     "6484cc7b2e05d9550ee1f221a0a15e7b62f1df50": 1797465045.8689744,
     "6536eaddc32dd109d4d2b6f53a968d5af4556550": 1797595902.9328613,
     "6538180a1b239eaba811cb09a1fb27eaa2d78164": 1797630102.5635087,
+    "662466985d9efc929e758ac381203d7f3704b1c5": 1797801243.4355896,
     "6723a0685732526685fa76079525c19a7dad09ff": 1797767241.1689644,
     "680302cefbe50e1f955790abb160af6acf91d25b": 1797439831.7073228,
     "688d34085c16818f44f54f4fcb2ced49ab68f449": 1797767241.169003,
     "6898a3568c20d7f9d0c6fe93bc327000862af5d3": 1797767241.1689205,
     "6932a3b5a7f7a9b116d1ff747edfeff9f8b66499": 1797595902.9329734,
-    "694b664bacc6069a80c87554c36b3dd83e4dec6a": 1797195748.2971692,
     "69d7bd5c165b96de42ccc7df3f9867e70558d1c1": 1797713922.7002811,
     "69f115acb15eaa536b32a84685233bb8e3bec1c1": 1797465045.8689332,
     "6a366f3553a6751cedda01bd0b0ea0fb5068bd7e": 1797767241.1689672,
@@ -2178,7 +2167,7 @@
     "6cdf444adf7cf38c5d406d427d0c22826cd4dc43": 1797296127.6563048,
     "6ced31b4e431bab6db47c6848f4b356cd127bb99": 1797544386.9282107,
     "6d181fbae688407776d2f95e4f745b1b80b3d71f": 1797465045.8689616,
-    "6d5d9caaf06381c000ebb74043efc5dabec99098": 1797195748.297067,
+    "6d5d9caaf06381c000ebb74043efc5dabec99098": 1797801243.4354994,
     "6da5018ecf07d4c027244068ba90ecdd579902dc": 1797767241.1689582,
     "6da6f222b8779a85e2a62299dccd51cb4e1b54cc": 1797296127.6562965,
     "6db162d8f4f631a0d883331e3488c99419543dd0": 1797713922.7002985,
@@ -2198,7 +2187,6 @@
     "725357d27b94d633809fd0ba6ceaf214afaae41a": 1797680337.1509078,
     "733c287799f3e71ee54746c8b19abd0ba4815b29": 1797465045.868966,
     "73562f1d93a25fb8095f586925234776d18ae591": 1797630102.5635202,
-    "738d16ee7a8154d2f172b1f049df104109c141ad": 1797195748.29715,
     "73d77e45cf9bd7fb14f080b5e149bb6aba97b627": 1797595902.9329627,
     "74203c763715972eabb3ca7130e6cc832a129aec": 1797713922.7003748,
     "74a8f1234f8d7c85d8d3a763a0b6e4ead229468e": 1797713922.700278,
@@ -2227,7 +2215,6 @@
     "83a90eff1cbad6b0284e3ff82b3699db7f57b0a2": 1797713922.7003646,
     "83b023a059dd12c19b6b31b304d10f69aaf2fa4a": 1797767236.0291102,
     "842f889b3c367a9fdb0a67306465c9b92317b73c": 1797630102.5634754,
-    "84bc48bc4b6beb2e2071a313e43a47bcad02ac9f": 1797195748.2971537,
     "85687e72b8a432eacac12d14b9cacbf6d52903d8": 1797713922.700372,
     "85e7263061ac3e81b3e66bf2afb301b42b0db95a": 1797465045.8689413,
     "866887b8bf38059e126f187957c259ae8adc14a8": 1797296127.6563027,
@@ -2236,7 +2223,7 @@
     "8863e1e6f33b0b86a993e1525089ec4d8f0b4aad": 1797465045.8689919,
     "8909b3729689f07f34ccaa969f65bfaf4661ce39": 1797386457.3894918,
     "890f0950b343834387a041d1f5eff2b96e1b8014": 1797630102.5635133,
-    "892663dc9726f4465626403d9f19efdb481f600b": 1797195748.2970345,
+    "892663dc9726f4465626403d9f19efdb481f600b": 1797801243.4354787,
     "894bc85362a93226f6b104b415291abcbac7b291": 1797767241.1689236,
     "898ba13ce58d7a3c9aafa482cb6f5d251961df9e": 1797296127.6562629,
     "8a086d7abc3495e411e0e051fdca0437213ca0c6": 1797630102.563558,
@@ -2244,7 +2231,9 @@
     "8b06de24739f252f54b193af9cb106b0d3eb1531": 1797544386.9282672,
     "8b4c150c767e6708cd07f17ef92528ac27a19782": 1797296127.6562395,
     "8bd7b2454b82103019a207fe2d0d237b2d0ee3fa": 1797713922.7003562,
+    "8c3b50d164d98c781c40f207a1cf560dec425d1d": 1797801243.435574,
     "8cc63523ba5cc823e0bacb794ebf0f847f4aceca": 1797767241.168971,
+    "8cdc4a0f74c83bb256d98b7cb3f31c2e65c9d9c3": 1797801243.4355483,
     "8d05e35d6bc5176e42167fa4c887dea3b24beb0a": 1797510986.239853,
     "8d286c5d2a39445bcab46f505a86fb94b0ec46a0": 1797630102.563578,
     "8dd5a2defac949e19134393096170ad3f2d274f5": 1797595902.9329574,
@@ -2253,16 +2242,17 @@
     "8f64ba1416ff1ce70b7afb0d188065c3d29e05df": 1797595902.9330013,
     "8fc324294cac6f6d7d11d8ab09c552939282be1d": 1797595902.9329944,
     "90ac76e5f96e3e84dc3ec47c1c87a5b8e3449ddb": 1797713922.7003796,
-    "921bc8301b099a2be7f50f195d757d803f8e74b2": 1797195748.2970958,
-    "922c40de23a803f3351fee442b0ddf516c80ba93": 1797195740.6276352,
+    "922c40de23a803f3351fee442b0ddf516c80ba93": 1797801243.435523,
     "92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9": 1797630102.5634942,
     "926f5fd338399bbaf8269636ec6acd2ce40f2fba": 1797439831.707354,
-    "927e1d5128991ba2b080dee93160e97752c74bf0": 1797195748.2971854,
     "93138fbb4db250e2f971440df834d5bcb0c62785": 1797767241.1690004,
+    "9327bd5edc1203684233a98db4101deb0ce7b189": 1797801243.4355838,
+    "9364f9baac682a403f1c97475f193825c3bbc7d9": 1797801243.435554,
     "9381a719dcc652281e9962c223a5765496e6f56c": 1797386457.389543,
     "94b0f5e33b2f4b6133b712cdedf4b4d3cdea3b85": 1797510986.2398577,
     "9616900b4a35fef01222c2fd9604b2bbfc6cd3df": 1797630102.5635443,
     "9620e9e43540e5d530d4a14b3c9fd12ff554b572": 1797544386.9282417,
+    "967a6a914dcf3b177071647af43573947c7fd18b": 1797801243.4355805,
     "96c47fcb07e8706c390eab9291d7d49966601f79": 1797680337.1508803,
     "96d4e41f6a10f0a7a98949d4a3ec353034f568ef": 1797630102.5634527,
     "970ce4bfcc0c8a01a716a02049e31504a831f8df": 1797296127.6562588,
@@ -2271,8 +2261,9 @@
     "9835bd683d9853eeaf1c3fb84354d9d2e3173afc": 1797713922.7003248,
     "99032686521e8b12a820e7eb8da88f9496ca2dac": 1797439831.707371,
     "9a083be75ede1562e93b73ca686eb72b9f26a093": 1797680337.1508868,
+    "9ad18cf8e21e4bbb8cb1d87af789a69a68131b46": 1797801243.435564,
     "9aeecdebea99c6ef139d8dbbcdceeb72652e96ad": 1797465045.8689594,
-    "9c30a7e47502a9e3258b66341bcaf29ada2324d3": 1797195748.2970715,
+    "9b26e0db57448aeef75db1a228516d860753ac55": 1797801243.435467,
     "9ca8b522ff15a5a453658c484a50a36e5473a9b5": 1797713922.7002482,
     "9ce497644b709d09393e6245e5e50b327144e2a8": 1797439831.7073984,
     "9d9cf3cfc7c3046436cc259feb21aa64fba171a1": 1797510986.23986,
@@ -2291,6 +2282,8 @@
     "a44ba87e2d30880e2e4a9d4e6f17f57fddaca8ec": 1797767241.169027,
     "a4cbce35b16860cf6eacb994d97e0089a30cd452": 1797510986.2398455,
     "a6d1c22ba81fb5cb080fb3f363af682eda2af30a": 1797713922.7003298,
+    "a726f2ce6dd2d51bdda4071abe0e503c03568e7b": 1797801243.4355564,
+    "a731319ae302ffd3ffffa01ec066e4adfb6e1621": 1797801243.4355586,
     "a7fa6db1575b04a9d9bbdf14336d8b4505e5a9fe": 1797510986.2399004,
     "a81110e9251dd1d80af21ccb919bcc7cf621ba23": 1797680337.1508944,
     "a82e564db209e945f641c3edc275f49c9e378bbb": 1797544386.9282603,
@@ -2298,8 +2291,9 @@
     "a8640d952ec0055ecae58a98a068f07cf9f5d533": 1797630102.563531,
     "a8fd15d0d40951bcd5073d4a7d7bb310ba25a89a": 1797465045.868981,
     "a9145b123de6c7308ee9bbf0e096d37ba7b7a855": 1797386457.389505,
+    "a94fb8c50225ac4762e66ad0d493d8fd4f35e8c1": 1797801243.4354432,
     "a9c06c4df1df728f62cb1299f9bceb2ec4acaa14": 1797595902.932935,
-    "ab24608abde8fb1d5366e4451a5c5b8ba0a00e65": 1797195748.2971327,
+    "a9c6a0863b5f39e8291ee2f4e6479c3c87885dbb": 1797801243.4355774,
     "ab60c85c03ff18a40c9d88985304a33f69b19098": 1797465045.8689144,
     "abbda4a40d39b1474d308247469430c6e600e18b": 1797510986.2399178,
     "abc6c2fe5d52cfc4475a38d59a03a3307a3df3e5": 1797544386.9282079,
@@ -2311,17 +2305,18 @@
     "b11e4ef71bd8d2d6e9b5a321886588f21cd2fdd8": 1797439831.7072897,
     "b1aec8f624958a1152cc8fb15f2f29ffb88597b7": 1797465045.8690102,
     "b24172937a90fb45a666793cbd585c8294fe113e": 1797296127.656267,
-    "b25cf17518b7f3a5c4439cc0c529a898ebeb258b": 1797195748.2971168,
+    "b25cf17518b7f3a5c4439cc0c529a898ebeb258b": 1797801243.43551,
     "b36cb1464d9902e6b8be9a7b23da1a6ebf35341f": 1797439831.7074022,
     "b386514133bf9aeb72f5938ec7b1b54f62c3faa6": 1797544386.9282773,
     "b39a79c95080f1d21fc5eb81d5f8411625b65b42": 1797296127.6562903,
     "b4969d4266856b28a217ca6c3c65e3d4838f8b67": 1797680337.150905,
     "b5ee0d0d921da30f0ab72976d4db9a37baebe338": 1797386457.3895674,
     "b697dcf65ea1b054ef60b0e0530cc5c02d1bc3ca": 1797386450.504559,
+    "b6cd1d92c2adabec4272eca987e16b3ad7120051": 1797801243.4355412,
     "b83d745e274a024d02d654a21c4148263e025b5f": 1797510986.2399118,
     "b8d645fae3361806bc38f3c1ef4bfa3f36156d31": 1797465045.8689358,
     "b98f2ea6a5881610f4b8634faa56af5b64edfecc": 1797713922.7003512,
-    "b9bd5c62ea7cb5911313636f62ca612ea857d8cb": 1797195748.2970915,
+    "b9bd5c62ea7cb5911313636f62ca612ea857d8cb": 1797801243.4355066,
     "baa1478338c4534b16e6c6e0bbd4f7d11f5cab14": 1797386457.3895931,
     "bb5486b6849e3a9ec74822add9ff93c6104c830d": 1797713922.7002442,
     "bbec9b24ca7905a7cbb89755d4d934aa650ee459": 1797595902.9329917,
@@ -2337,6 +2332,7 @@
     "c267cac1c7987e9085401dd323fbbb70952b5514": 1797439831.7073503,
     "c39fbe2f26b949843506e945d3e8d0e54dbae445": 1797767241.1690147,
     "c4a250f127c45188beed549baafe1e1d9fd68b2b": 1797713922.7002409,
+    "c5599644421883df76515a3f1b22650dce0b2d79": 1797801243.435526,
     "c5f88e5ab233bb87befb9ee08fce97cd6babc389": 1797630102.5635004,
     "c60838d61a876aa546836644b2f86c735ab6f049": 1797713922.7003057,
     "c66761e38d579d859eb29ae8de83e0b84b15dd95": 1797296127.6562946,
@@ -2347,13 +2343,14 @@
     "c8ae27052736d6ae5439f99cb960a86235c969dc": 1797465045.8690047,
     "c947e45330307adfceb86c3a5155180a90fbb949": 1797767241.1689463,
     "caa85775738d75e639d731e8b8484f135bba31d6": 1797439831.7074296,
+    "cca2595a4842309021f45cd1622694cd9071760d": 1797801243.4355516,
     "cd1b6540d11ada6296da03b7c62829cd9be67ba9": 1797680337.150884,
-    "cd740aecfa331a724bd851859da62bd35a42e3e8": 1797195748.2970762,
     "cd999295a3b50938118aea0467d5e869f96529e3": 1797630102.5634966,
     "cebddd228adceee1e86825aaf8e12b0519e01026": 1797465045.8689942,
     "ced29966cdc203fb95285bac0490d17e3b0cfd7b": 1797296127.6562707,
     "cf58cd9a4a424f826eec211c2541d1cb9b303b72": 1797767241.1689827,
     "cf5b9fac024d8cc82f4cb45d121a4233a6f31251": 1797544386.9282002,
+    "d01a38becf658f0f5cf5337e15bb314b6782913a": 1797801243.4354746,
     "d0b6930b6246aa5ab1d735c5f51e270265d6a7e7": 1797439831.7073746,
     "d0c7e186c7e0b5aa7b63bcec5d5c2c89703a01c5": 1797767241.1690059,
     "d0e888ada6d9aed92345d86aeb94f456798c3695": 1797767241.1689856,
@@ -2374,7 +2371,6 @@
     "d8320cc8fccaf298156c4e4f426f00e30aa78517": 1797510986.2399049,
     "d84bdc102e8211378d313d27022db668bd2c9bde": 1797510986.2398853,
     "d872f2acc57e13534cc255df1d90e98ca1a2faac": 1797713922.700377,
-    "d9556e38583ac45e5b8009d05cab794f3dd51eb3": 1797195748.2971044,
     "d982b6e35cee3bdd2edd6543879c82ef9da0d4bd": 1797296127.6562316,
     "d98356197d2bf37d92a821d85db67f2804bfd67d": 1797465045.8689575,
     "da5dc26b98a40bdea7fc26a744015bb3b0617b99": 1797595902.9329984,
@@ -2383,17 +2379,16 @@
     "dc9984f0b21a04bb13c17c2cd7adf37d0bcc3882": 1797680337.150855,
     "dcb4cda57c8e3e2bf4194d3fe660d113201b97da": 1797296127.6562133,
     "dd083062328c75701c8c8eff7d158f3086231128": 1797680337.1508641,
-    "dd1a2b99b743b7ea16d756dd8e5a876209b81308": 1797195748.2970612,
+    "dd1a2b99b743b7ea16d756dd8e5a876209b81308": 1797801243.4354963,
     "dd53c142f6d7bf422518ab1d44d57ca79ddee16a": 1797713922.700232,
     "de2294dbf853222f91c28f832d3b8ede30d97068": 1797386457.3895707,
     "de81157016f8e4745571120a206c6babaa32ccc6": 1797767241.1690116,
-    "de9231434a722a30370bcb019b06eac6e5464fa4": 1797195748.2971125,
     "df60d944f6c081d30126507dcc3d3382065407a7": 1797544386.9282386,
     "dfc31c910864cb04966ac6e8eda25318eedf1417": 1797296127.6562731,
     "dfdd22e584bcb5c45d4c115c182c858ac700d90e": 1797439831.707414,
     "e1dc9bae8138cb85e9ddf3b1b8ff20cb9ad81372": 1797595902.9328659,
-    "e1edf236ba7235e9e33ed7e7ef190047a3ed3fff": 1797195748.297146,
     "e20f692d93d667d9d57333727668f5048a9aad9f": 1797595902.9329846,
+    "e31a255f46a91cf2596011bfe7b463bcebc94b30": 1797801243.435463,
     "e37449124d5502aee3d2680de12c848ee5f7b6e5": 1797630102.5634894,
     "e3a24527dd73e527c85c15bc3991429e598484d3": 1797767241.1690218,
     "e3f0981b1217c80102d5d80a5aaf79c013911ae0": 1797595902.9328277,
@@ -2411,6 +2406,7 @@
     "e838a68e6abe1512007c27c7b0f4f7e4ec52a705": 1797510986.2398763,
     "e86a4e017ab5138e994a15be90a39c4f73609948": 1797296127.656265,
     "e9529022ad17adcb50bdbaebd1618377faa94103": 1797386457.3895733,
+    "e9579899f60ddf7f4f917cc0eae03b289baefaba": 1797801243.435535,
     "e9582ce9b08c32824bdf3d2a3e8c583cbe6112fd": 1797713922.7003539,
     "ea24c16257a0ecc78c312c218a4f5725407a8b00": 1797713922.700337,
     "eb8595599a0a33414a826ec764af5e0cc625c0ce": 1797544386.9282575,
@@ -2419,8 +2415,7 @@
     "ed10bccfd40ee2966ea474fac9f72fde23a2bd5c": 1797439831.7073114,
     "ed7d364eaa3aeeb5522f125cd3bee30011f65028": 1797544386.9282713,
     "ee3c7526c4e754e72d1b64010529dd5c43bbd605": 1797680337.1509113,
-    "ee5320adac1c89b83bb5d5e774318ca9aa76f484": 1797195748.29708,
-    "ee9febba20f1564cecdce628007f412494f3db9f": 1797195748.2969925,
+    "ee5320adac1c89b83bb5d5e774318ca9aa76f484": 1797801243.435503,
     "f01a5e87b44a59ee57ebcc092051a7a4bd68d704": 1797713922.7002573,
     "f055506286166982c2ee19a4a67c25ead5113fc6": 1797630102.5635407,
     "f09cb753d6e00e400e902df55d78ea8444ef4751": 1797544386.928305,
@@ -2431,6 +2426,7 @@
     "f1f2690fdbd5b8c4ea5ecbb62e405a3ad56642ae": 1797510986.2398388,
     "f205f8addb90f2c676efcaf5fc0b6ab4dad6f8b3": 1797296127.656288,
     "f23de44869f1aedaec212f5a9dd0ec0770b459a3": 1797595902.9328954,
+    "f2444df018d924bc0af531fbd7b0048d1f345052": 1797801243.435593,
     "f2bf7c7ca86faf41860a90f91d13913405e4ce6e": 1797680337.1508107,
     "f3604a57db04616fa4f9b042178ca5444d6b91e9": 1797713922.7003667,
     "f3a2d2021289b864d0dbf4b44dfc9e2f162eaa81": 1797510986.2398622,
@@ -2454,7 +2450,6 @@
     "fa6c219e721ce656e305c2950f03dce30dac0b6c": 1797595902.932926,
     "facee0595ad55a6169c347e3b6d80f99f190a903": 1797510986.2398965,
     "fb7a1aeafc6003be2841e449931b0de8c8387aff": 1797680337.150808,
-    "fbf7a79a77706a3849e82a0e07f02537f2cee135": 1797195748.297142,
     "fd16184607fc9ab29cee7a8632490f85fc412692": 1797630102.563583,
     "fd2e93ce955a9adbd0cf715cf6a13dcbf783c284": 1797713922.7002866,
     "fdabf48e268882559d1945d68a1af906013076ae": 1797296127.6562786,
