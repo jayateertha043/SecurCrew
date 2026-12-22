@@ -2124,6 +2124,170 @@
     {
       "norm": "intigriti bug bytes 241 october 2026 welcome latest edition bug bytes this month s issue we ll featuring full microsoft edge exploit chain using only logic bugs 1 click rce discord via twitch embed 250k chrome full chain bounty just 6 days xss cloudflare s image endpoint via svg sanitizer bypass 90k google rce via flask session pickle deserialization so much more let s dive october 21 emergency patches released two critical vulnerabilities php s core engine php2shell cve 20",
       "ts": 1797863610.7192738
+    },
+    {
+      "norm": "inside artex operator workflow automation scales credential theft follow access p style direction ltr span style color rgb 58 74 66 font size undefined em offline review artex operator s working files shows intrusion run pipeline targets credentials out techniques familiar changed many them one operator can keep moving once em span p p style direction ltr span style color rgb 27 36 32 font size undefined most revealing file this collection progress script showed closely operator tracking throughput across three virtual machines repeatedly checked many tasks running many findings had arrived last hour many credentials had been collected when platform had last performed action while other scripts adjusted task concurrency worker counts loaded hundreds targets time span p p style direction ltr span style color rgb 27 36 32 font size undefined together those files show operation built around throughput operator feeding targets into artex extending tooling adjusting capacity collecting results using recovered access create further opportunities span p p style direction ltr span style color rgb 27 36 32 font size undefined familiar techniques such exposed administration interfaces weak credentials cloud keys docker sockets secrets application configuration can all pursued parallel through agentic orchestration layer keeps multiple paths moving retries after errors preserves results follow work defenders still opportunities interrupt activity but doing so requires connecting actions across identities workloads applications cloud services credentials rather than treating each alert isolation span p p style direction ltr span style color rgb 27 36 32 font size undefined we labelled claims so you can see where evidence stops span span style color rgb 10 122 69 font size undefined strong observed strong span span style color rgb 27 36 32 font size undefined means artifact present supplied collection span span style color rgb 180 83 9 font size undefined strong claimed strong span span style color rgb 27 36 32 font size undefined means something artex operator recorded having happened which we not validated span span style color rgb 29 78 216 font size undefined strong interpretation strong span span style color rgb 27 36 32 font size undefined our reading across observations span span style color rgb 124 58 237 font size undefined strong hypothesis strong span span style color rgb 27 36 32 font size undefined plausible untested span span style color rgb 107 114 128 font size undefined strong unknown strong span span style color rgb 27 36 32 font size undefined collection cannot tell us span p h2 style direction ltr span style color rgb 11 20 16 rapid7 found artex operator files span h2 p style direction ltr span style color rgb 27 36 32 font size undefined supplied artex associated collection holds 645 files about 203 mib two finding exports contain 3 554 records dated 30 november 5 december 2026 separate n8n credential export holds 174 records tied 14 container identifiers later scripts outputs refer enterprise secret stores identity infrastructure source repositories ai services span p p style direction ltr span style color rgb 27 36 32 font size undefined offline extraction produced 310 distinct secret candidates they include 31 anthropic associated tokens nine openai attributed keys 35 github tokens seven aws access key ids six google api keys seven openrouter keys categories overlap some candidates truncated revoked placeholders some may credentials operator using rather than credentials taken victim we did not authenticate any recovered value span p p style direction ltr span style color rgb 27 36 32 font size undefined three conclusions matter most span p ul li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined strong operation targeted connections between systems not just vulnerable hosts strong span span style color rgb 27 36 32 font size undefined access one application could expose credentials cloud identity source control email ai services span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined strong platforms hold secrets prize strong span span style color rgb 27 36 32 font size undefined workflow automation deployment tooling ai gateways enterprise integration stores concentrate many downstream identities one place span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined strong evidence supports urgent notification credential owners strong span span style color rgb 27 36 32 font size undefined does not support declaring every scanned organization compromised naming actor span p li ul h2 style direction ltr span style color rgb 11 20 16 artex data does does not prove span h2 p style direction ltr span style color rgb 27 36 32 font size undefined some numbers this collection would travel well headline they would also mislead span p p p table colgroup col style width 20 814132104454686 col style width 45 622119815668206 col style width 33 563748079877115 colgroup thead tr th p style direction ltr span style color rgb 11 20 16 font size undefined strong number strong span p th th p style direction ltr span style color rgb 11 20 16 font size undefined strong strong span p th th p style direction ltr span style color rgb 11 20 16 font size undefined strong not strong span p th tr thead tbody tr td p style direction ltr span style color rgb 27 36 32 font size undefined 306 critical 1 428 high span p td td p style direction ltr span style color rgb 27 36 32 font size undefined severity labels assigned source system span p td td p style direction ltr span style color rgb 27 36 32 font size undefined independent validation exploitability span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined 280 hostnames span p td td p style direction ltr span style color rgb 27 36 32 font size undefined hostname candidates extracted finding titles task labels span p td td p style direction ltr span style color rgb 27 36 32 font size undefined victim count span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined 14 n8n containers span p td td p style direction ltr span style color rgb 27 36 32 font size undefined distinct container identifiers export span p td td p style direction ltr span style color rgb 27 36 32 font size undefined 14 separate organizations span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined 310 secret candidates span p td td p style direction ltr span style color rgb 27 36 32 font size undefined pattern matches survived de duplication span p td td p style direction ltr span style color rgb 27 36 32 font size undefined 310 live credentials span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined 4 000 alive proxies span p td td p style direction ltr span style color rgb 27 36 32 font size undefined tcp reachability results stopped configured limit span p td td p style direction ltr span style color rgb 27 36 32 font size undefined proven working application proxies span p td tr tbody table p style direction ltr span style color rgb 27 36 32 font size undefined strong table 1 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em numbers need caveat every time they quoted em span p p p p style direction ltr span style color rgb 27 36 32 font size undefined counting artifacts tells you operator collected doesn t tell you happened people other end we would rather publish smaller number we can defend span p p style direction ltr span style color rgb 27 36 32 font size undefined we hashed supplied files read relevant artifacts ran extraction offline we did not run captured code contact scanned systems test credentials acquisition history before collection reached us complete artex task directories not available potential victims anonymized this post infrastructure observations not attribution presence artex does not tell us who operated span p h2 span style color rgb 11 20 16 artex does work span h2 p style direction ltr span style color rgb 27 36 32 font size undefined artex ai enabled offensive testing platform can misused intrusion orchestration layer public reporting describes flow operator supplies target objective planner breaks objective into tasks workers use tools pursue them framework records assets findings progress later work supports different model backends can extended compatible tool servers including through model context protocol mcp exact capabilities depend deployed version operator s configuration span p p style direction ltr span style color rgb 27 36 32 font size undefined artex functions orchestration framework rather than single exploit malware family presence alone does not prove particular remote access tool installed separate c2 tool may sit alongside artex although co location does not establish invoked same person controlled both span p p style direction ltr span style color rgb 10 122 69 font size undefined strong observed strong span span style color rgb 27 36 32 font size undefined local deployment notes describe three kvm virtual machines running nginx front ends artex services postgresql public http https traffic forwarded vms application listener stayed loopback notes describe google s gemini api reached through openai compatible endpoint span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre artex llm provider openai artex llm model gemma 4 31b artex llm base url openai api key gemini key pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 1 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em model configuration em span span style color rgb 27 36 32 font size undefined span artex kvm deploy md span span span style color rgb 27 36 32 font size undefined em source uses placeholder key em span p p span style color rgb 27 36 32 font size undefined em em span p p style direction ltr span style color rgb 27 36 32 font size undefined variable called span span style color rgb 27 36 32 font size undefined span openai api key span span span style color rgb 27 36 32 font size undefined points google endpoint reminder names labels not evidence responders endpoint tells you more than variable does establish which service actually received requests using egress application billing provider audit records configuration shows set up not which model handled every task span p h3 which ai models appear artex operator files h3 p style direction ltr span style color rgb 27 36 32 font size undefined clearest artex specific evidence google s span span style color rgb 27 36 32 font size undefined span gemma 4 31b span span span style color rgb 27 36 32 font size undefined configured through gemini api s openai compatible endpoint deployment script writes those settings into artex s environment 30 november deployment notes quote engine initialization message naming model same notes say three vms share one gemini key free quota span span style color rgb 27 36 32 font size undefined span gemini 3 x pro span span span style color rgb 27 36 32 font size undefined easily exhausted which explains recorded default last label operator s own wording we not independently verified model identifier span p p style direction ltr span style color rgb 27 36 32 font size undefined em em span p table colgroup col style width 22 638981915606163 col style width 21 43335565974548 col style width 55 92766242464836 colgroup thead tr th p style direction ltr span style color rgb 11 20 16 font size undefined strong evidence strong span p th th p style direction ltr span style color rgb 11 20 16 font size undefined strong models identifiers strong span p th th p style direction ltr span style color rgb 11 20 16 font size undefined strong supports strong span p th tr thead tbody tr td p style direction ltr span style color rgb 27 36 32 font size undefined artex deployment span p td td p style direction ltr span style color rgb 27 36 32 font size undefined span gemma 4 31b span span span style color rgb 27 36 32 font size undefined via span span style color rgb 27 36 32 font size undefined span generativelanguage googleapis com span span p td td p style direction ltr span style color rgb 27 36 32 font size undefined strong evidence configured backend deployment notes quote engine initialization per task inference billing records unavailable span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined operator deployment note span p td td p style direction ltr span style color rgb 27 36 32 font size undefined span gemini 3 x pro span span p td td p style direction ltr span style color rgb 27 36 32 font size undefined gemini pro quota operational concern exact model request history unverified span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined separate aws bedrock test scripts span p td td p style direction ltr span style color rgb 27 36 32 font size undefined claude sonnet 5 deepseek r1 llama 3 3 70b instruct mistral pixtral large amazon nova pro lite span p td td p style direction ltr span style color rgb 27 36 32 font size undefined code exists attempt short model invocations aws credentials successful execution adoption artex backend not established span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined captured gateway telemetry span p td td p style direction ltr span style color rgb 27 36 32 font size undefined litellm metrics naming gemini 3 1 pro preview claude haiku 4 5 sonnet 5 gemma 4 olmo 3 7b among others span p td td p style direction ltr span style color rgb 27 36 32 font size undefined metrics dump exists but ownership link operator s workers unresolved must not counted confirmed operator model use span p td tr tbody table p style direction ltr span style color rgb 27 36 32 font size undefined strong table 2 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em model evidence collection em span p p span style color rgb 27 36 32 font size undefined em em span p p style direction ltr span style color rgb 27 36 32 font size undefined collection contains evidence relating several model providers while available artifacts do not establish any single model powered wider campaign possession openai anthropic other provider credential establishes only operator held candidate secret linking model particular exploit intrusion would require task level request records gateway provenance provider audit data other corroborating telemetry span p h3 china linked infrastructure tells us about attribution h3 p style direction ltr span style color rgb 124 58 237 font size undefined strong hypothesis strong span span style color rgb 27 36 32 font size undefined operator s infrastructure configured exclude china allocated ip addresses proxy pool artex china developed toolkit so chinese language material collection we would expect tool itself says little about who operated leaves proxy exclusion only operator specific indicator possible china nexus not enough identify operator nowhere near enough attribute activity state exclusion applies proxy infrastructure not demonstrated policy avoiding chinese victims span p p style direction ltr span style color rgb 27 36 32 font size undefined implementation explicit collect py pulls apnic delegated address data builds ipv4 network list entries marked cn drops matching addresses candidate proxies refresh script repeats logic caches ranges span span style color rgb 27 36 32 font size undefined span cn nets txt span span span style color rgb 27 36 32 font size undefined maintains pool span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre apnic row selection inside build cn if len p 5 p 1 cn p 2 ipv4 cn append ipaddress ip network f p 3 32 int int p 4 bit length 1 strict false def cn ip try ipaddress ip address ip except valueerror return true return any n n cn cands c c cands if not cn c split 1 split 0 print after cn filter len cands flush true pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 4 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em selected expressions em span span style color rgb 27 36 32 font size undefined span collect py span span span style color rgb 27 36 32 font size undefined span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre cn nets 8797 candidates 13876 after cn filter 13293 alive tcp 4000 pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 5 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em captured em span span style color rgb 27 36 32 font size undefined span collect log span span span style color rgb 27 36 32 font size undefined em output em span p h2 style direction ltr span style color rgb 11 20 16 artex operator workflow worked span h2 p style direction ltr span style color rgb 27 36 32 font size undefined these observations support human directed automation heavy operation they do not establish every shell script model generated every configured worker ran campaign proceeded without human intervention span p p span style color rgb 27 36 32 font size undefined span p table colgroup col style width 8 710601719197708 col style width 43 32378223495702 col style width 47 96561604584527 colgroup thead tr th p stage p th th p local evidence p th th p defensive implication p th tr thead tbody tr td p style direction ltr span style color rgb 27 36 32 font size undefined load scope span p td td p style direction ltr span style color rgb 27 36 32 font size undefined coolify import script normalises hosts de duplicates them sends batches 500 artex s scope api span p td td p style direction ltr span style color rgb 27 36 32 font size undefined one scanner session may represent many targets look shared infrastructure repeated sequences span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined tune execution span p td td p style direction ltr span style color rgb 27 36 32 font size undefined scripts change task concurrency settings worker counts later scripts restore different values per vm span p td td p style direction ltr span style color rgb 27 36 32 font size undefined configured parallelism evidence intent not measured rate expect overlapping attempts span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined extend tools span p td td p style direction ltr span style color rgb 27 36 32 font size undefined scripts enable browser mcp entry check playwright chromium available span p td td p style direction ltr span style color rgb 27 36 32 font size undefined browser driven behaviour may accompany command line api activity don t rely one user agent span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined measure output span p td td p style direction ltr span style color rgb 27 36 32 font size undefined progress script queries task status recent findings credentials assets activity service health span p td td p style direction ltr span style color rgb 27 36 32 font size undefined operator measures useful access collection not just open ports span p td tr tr td p style direction ltr span style color rgb 27 36 32 font size undefined reuse results span p td td p style direction ltr span style color rgb 27 36 32 font size undefined other scripts search task directories provider tokens retrieve selected secret store records span p td td p style direction ltr span style color rgb 27 36 32 font size undefined credential discovery immediately creates attack surface span p td tr tbody table p style direction ltr span style color rgb 27 36 32 font size undefined strong table 3 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em workflow visible collection em span p h3 load targets scale artex capacity h3 p style direction ltr span style color rgb 27 36 32 font size undefined deployment notes date three vm installation 30 november collection also holds target lists batch import code resource checks concurrency changes proxy management material importer span span style color rgb 27 36 32 font size undefined span imp coolify py span span span style color rgb 27 36 32 font size undefined authenticates local artex service normalizes hostnames ports de duplicates input adds scope batches span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre hosts list dict fromkeys hosts added invalid skipped 0 i range 0 len hosts 500 r post api companies d scope company scope hosts i i 500 tok added r get added 0 invalid r get invalid 0 skipped r get skipped 0 pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 2 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em scope import loop em span span style color rgb 27 36 32 font size undefined span coolify py span span span style color rgb 27 36 32 font size undefined span p p style direction ltr span style color rgb 27 36 32 font size undefined span p p span style color rgb 27 36 32 font size undefined response counters separate accepted invalid duplicate entries showing ingestion process designed make large target lists usable orchestrator operator then tunes capacity directly postgresql reinforcing picture environment built manage throughput rather than individual scanning tasks span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre insert into settings key value values task concurrency enabled true conflict key do update set value true insert into settings key value values task concurrency limit 10 conflict key do update set value 10 insert into settings key value values workers 10 conflict key do update set value 10 select count count filter where created now interval 1 hour findings select count credentials where created now interval 1 hour pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 3 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em sql extracted em span span style color rgb 27 36 32 font size undefined span set par sh span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em em span span style color rgb 27 36 32 font size undefined span progress sh span span span style color rgb 27 36 32 font size undefined em em span p p style direction ltr span style color rgb 27 36 32 font size undefined span p p span style color rgb 27 36 32 font size undefined progress queries show operator counts success findings credentials per hour concurrency values intended settings not measured number agents running once later script restores different settings different vms so operator adjusting capacity rather than setting once span p h3 target exposed administration execution services h3 p style direction ltr span style color rgb 180 83 9 font size undefined strong claimed strong span span style color rgb 27 36 32 font size undefined earliest finding export includes tasks about webshell harvesting reported paths unauthenticated jenkins scripting exposed docker apis sockets application environment variables cloud metadata credentials wordpress configuration backups ssh private keys publicly accessible pki material later records describe coolify registration server management paths leading toward docker access host takeover span p p style direction ltr span style color rgb 27 36 32 font size undefined evidence does not prove these claims succeeded does show priorities find execution administration surface inspect trust relationships around extract reusable access platform boundary matters less than credentials management capabilities reachable span p p style direction ltr span style color rgb 27 36 32 font size undefined container runtime deserves particular attention workload controls host docker daemon may able start containers sensitive host mounts privileged settings catching first application exploit valuable catching runtime operation follows often more decisive because shows escalation beyond application span p p p figure style margin 0 img alt image1 png class embedded asset src style width auto type asset figure h3 extract credentials compromised integration platforms h3 p style direction ltr span style color rgb 10 122 69 font size undefined strong observed strong span span style color rgb 27 36 32 font size undefined n8n collection holds structured records source container identifiers credential types names data encryption key material 174 records span ai providers google oauth integrations email databases github messaging services other connected applications span p p style direction ltr span style color rgb 27 36 32 font size undefined risk integration platforms one environment legitimately holds access many systems otherwise little common so compromised workflow engine can become identity incident across several providers rotating only workflow application s administrator password leaves downstream api keys refresh tokens mail passwords service account credentials exposed span p p style direction ltr span style color rgb 107 114 128 font size undefined strong unknown strong span span style color rgb 27 36 32 font size undefined route into these n8n instances not established wider evidence includes coolify related activity but without missing task artifacts victim side logs we won t draw continuous coolify exploit n8n export chain span p h3 search collected data credentials higher value access h3 p style direction ltr span style color rgb 27 36 32 font size undefined another evidence cluster concerns enterprise ai platform integration infrastructure scripts refer two artex task directories holding vault style records identity system artifacts repository material project databases issue tracker exports one script searches those directories anthropic associated tokens another retrieves selected production secret store records captured output contains ai provider github credentials span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre grep rhoe sk ant za z0 9 40 opt artex data tasks 772 opt artex data tasks 1619 2 dev null sort u pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 6 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em token search command em span span style color rgb 27 36 32 font size undefined span aa2 sh span span span style color rgb 27 36 32 font size undefined em ssh wrapper em span p p style direction ltr span style color rgb 27 36 32 font size undefined span p p span style color rgb 27 36 32 font size undefined command searches artifacts already collected operator s task workspace de duplicates matches companion output stronger evidence credential possession than scanner finding title regular expression alone can t tell active api key revoked one string merely matches pattern span p p style direction ltr span style color rgb 27 36 32 font size undefined access secret store can quickly expand number identities environments available operator initial key may open repository integration database vault record exposing further credentials provide access elsewhere collection supports direction travel although full traversal impact established affected organization whose identity sensitive identifiers we withholding private notification should carry evidence references fingerprints rather than dump unrelated organizations secrets span p h3 use stolen cloud credentials map permissions ai access h3 p style direction ltr span style color rgb 27 36 32 font size undefined collection also holds aws key pairs python code iam inventory cloudtrail event searches bedrock model invocation establishes possession credentials code intended investigate cloud access ai service availability does not prove every request succeeded does not quantify any unauthorised consumption span p p span style font size undefined sup sup span p pre users p iam get paginator list users page p paginate users page users u users n u username ks iam list access keys username n accesskeymetadata groups g groupname g iam list groups user username n groups pols x policyname x iam list attached user policies username n attachedpolicies gpol g groups gpol x policyname x iam list attached group policies groupname g attachedpolicies perm sorted set pols gpol admin administratoraccess perm pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 7 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em selected lines inventory script em span p p style direction ltr span style color rgb 27 36 32 font size undefined span p p span style color rgb 27 36 32 font size undefined this code asks more consequential question than whether key works which identities keys which policies attached which look like administrators output only partial permissions assessment inline policies resource policies permission boundaries service control policies can all change effective access defenders api sequence hunt lead even when operator s privilege assessment incomplete span p p style direction ltr span style color rgb 27 36 32 font size undefined span p pre tests us east 1 us deepseek r1 v1 0 prompt user say ok assistant max tokens 24 us east 1 us meta llama3 3 70b instruct v1 0 prompt say ok max gen len 24 us east 1 us mistral pixtral large 2502 v1 0 prompt say ok max tokens 24 us west 2 us anthropic claude sonnet 5 anthropic version bedrock 2023 05 31 max tokens 24 messages role user content say ok pre p style direction ltr span style color rgb 27 36 32 font size undefined strong listing 8 strong span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined em selected entries test matrix em span span style color rgb 27 36 32 font size undefined span ai test3 py span span span style color rgb 27 36 32 font size undefined em these strings describe attempted test targets not verified successful calls em span p p style direction ltr span style color rgb 27 36 32 font size undefined span p p span style color rgb 27 36 32 font size undefined companion scripts try regional claude identifiers amazon nova pro lite minimal prompts low token limits consistent checking availability permissions before committing model their own they not evidence model assisted intrusion span p p style direction ltr span style color rgb 27 36 32 font size undefined stolen ai credentials two potential consequences direct cost quota abuse access capacity could support further offensive automation span span style color rgb 29 78 216 font size undefined strong interpretation strong span span style color rgb 27 36 32 font size undefined second reasonable risk assessment not proven causal chain any recovered token span span style color rgb 124 58 237 font size undefined strong hypothesis strong span span style color rgb 27 36 32 font size undefined deployment notes show operator who tracks free tier quota limits so incentive find someone else s quota easy see we no evidence any recovered key used way span p h2 soc teams can detect artex style attack workflows h2 p style direction ltr span style color rgb 27 36 32 font size undefined artex specific indicators detections useful but no single signature captures every workflow operator can configure most observable actions ordinary protocols administrative functions stronger detections connect unexpected identity source sequence capability discovery credential access permission testing follow use these hunting priorities not list named rapid7 detection rules every one them depends joining telemetry across systems usually belong different teams span p h3 cloud discovery followed identity changes h3 p style direction ltr span style color rgb 27 36 32 font size undefined strong telemetry strong span span style color rgb 27 36 32 font size undefined aws cloudtrail management events identity context baseline expected automation insightidr review ingested cloudtrail activity span p p style direction ltr span style color rgb 27 36 32 font size undefined strong sequence strong span span style color rgb 27 36 32 font size undefined one principal unfamiliar source enumerates users groups policies keys span span style color rgb 27 36 32 font size undefined span listusers span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span listgroupsforuser span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span listattacheduserpolicies span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span listattachedgrouppolicies span span span style color rgb 27 36 32 font size undefined listaccesskeys then creates modifies credentials span span style color rgb 27 36 32 font size undefined span createaccesskey span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span updateaccesskey span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span updateloginprofile span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span attachuserpolicy span span span style color rgb 27 36 32 font size undefined span span style color rgb 27 36 32 font size undefined span addusertogroup span span span style color rgb 27 36 32 font size undefined span p p style direction ltr span style color rgb 27 36 32 font size undefined strong tuning strong span span style color rgb 27 36 32 font size undefined correlate principal time keep source ips error codes affected resources whether each action succeeded compare sequence approved provisioning jobs known egress ranges privileged access approvals bedrock invocation visibility may need separately configured data event model invocation logging so verify coverage instead assuming management event trails enough span p h3 application compromise crossing into container host h3 p style direction ltr span style color rgb 27 36 32 font size undefined strong sequence strong span span style color rgb 27 36 32 font size undefined suspicious request jenkins deployment panel another administrative interface followed process docker containerd action same host escalate when container privileged mounts host root filesystem mounts span span style color rgb 27 36 32 font size undefined span var run docker sock span span span style color rgb 27 36 32 font size undefined joins host pid namespace followed chroot access host credential files span p p style direction ltr span style color rgb 27 36 32 font size undefined strong telemetry strong span span style color rgb 27 36 32 font size undefined reverse proxy logs endpoint process telemetry container runtime events orchestrator audit logs host file access telemetry span p p style direction ltr span style color rgb 27 36 32 font size undefined strong tuning strong span span style color rgb 27 36 32 font size undefined key correlation host workload identity not source ip which may change after first request suppress documented build maintenance workflows narrowly broad docker admin exclusion removes very behavior you hunting span p h3 workflow credentials leaving their normal execution path h3 p style direction ltr span style color rgb 27 36 32 font size undefined strong sequence strong span span style color rgb 27 36 32 font size undefined n8n credential export commands unexpected reads credential database instance configuration access encryption key material unusually broad credential table queries backups taken unfamiliar process combine these workflow changes outbound connections services instance doesn t normally use span p p style direction ltr span style color rgb 27 36 32 font size undefined strong telemetry tuning strong span span style color rgb 27 36 32 font size undefined real incident find out which audit features exist deployed edition version where application auditing incomplete collect host process execution database audit logs file access reverse proxy access identity provider events keep full secrets out detection pipeline use stable internal credential identifiers protected fingerprints span p h3 secret store enumeration followed external use h3 p style direction ltr span style color rgb 27 36 32 font size undefined strong sequence strong span span style color rgb 27 36 32 font size undefined vault cloud secret managers integration databases alert material increase distinct secrets read one identity access outside usual namespace access unfamiliar workload join later github cloud saas ai provider authentication start five fifteen minute correlation window then tune local baselines span p p style direction ltr span style color rgb 27 36 32 font size undefined strong features worth keeping strong span span style color rgb 27 36 32 font size undefined distinct secret count number namespaces source workload authentication method historical access sensitivity retrieved routine deployment automation can noisy so compare identity own baseline keep failed authorization attempts sequence span p h3 ai credentials used outside their intended workload h3 p style direction ltr span style color rgb 27 36 32 font size undefined strong telemetry strong span span style color rgb 27 36 32 font size undefined where provider exposes monitor key project identity first seen source network model family request volume spend failed authorization unusual hours sudden change matters more when same organization just seen secret export compromised integration host enforce narrowly scoped project keys supported network restrictions spending controls alerts alone don t stop consumption span p h2 style direction ltr span style color rgb 11 20 16 respond artex style intrusion span h2 p style direction ltr span style color rgb 27 36 32 font size undefined move fast steps you can undo isolating host disabling key revoking session slow down ones you can t rebuilding system before been imaged rotating encryption key without supported procedure span p h3 first hour stop reuse preserve evidence h3 ul li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined establish incident ownership across endpoint cloud identity saas ai platform teams treat workflow platform breach cross service credential incident span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined preserve application proxy database runtime host identity logs snapshot image systems according your evidence handling process do not execute attacker scripts understand them span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined isolate compromised workloads restrict their egress management paths disable specific exposed credentials revoke affected sessions oauth grants through legitimate owners control planes span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined notify provider security teams using provider specific evidence see openai s anthropic s guidance compromised keys start fingerprints source context arrange approved secure channel full values if needed span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined record key owner service privilege first known exposure revocation status downstream dependencies evidence reference turns pile secrets into containment queue span p li ul h3 next day find out identities actually did h3 ul li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined review cloud audit data access logs keys roles permissions workloads snapshots storage reads persistence separate denied attempts successful actions span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined review repository ci cd issue tracker vault identity system audit trails check newly added application credentials oauth grants deploy keys modified workflows span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined inspect container runtime configuration host mounts privileged containers unauthorized ssh keys scheduled tasks newly exposed administration ports span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined workflow engines list every affected downstream integration rotate instance encryption key only through supported recovery migration procedure changing blindly can make legitimate stored credentials unusable without revoking anything downstream span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined confirm revocation each provider owner removing secret file repository not same invalidating span p li ul h2 reduce attack paths artex operators rely h2 p style direction ltr span style color rgb 27 36 32 font size undefined defensive priority identity discipline across systems artex can connect security teams should able identify externally reachable management interfaces assign ownership non human identities revoke credentials across saas cloud repositories ai providers connect compromised workload credentials available gaps those areas give orchestrated intrusion room keep moving even when individual malicious actions detected span p h3 four controls can reduce those opportunities across wide range attack paths h3 ol li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined remove public exposure privileged management services span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined replace long lived secrets short lived workload bound credentials where possible span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined restrict paths applications management plane span p li li style direction ltr p style direction ltr span style color rgb 27 36 32 font size undefined agree containment procedures advance high confidence identity compromise span p li ol h3 measure quickly you can interrupt attack h3 p style direction ltr span style color rgb 27 36 32 font size undefined track time detection effective revocation percentage non human identities accountable owner coverage secret store data plane logs number internet exposed management endpoints together those measures show quickly organization can turn detection into effective containment when stolen credentials allow activity continue across multiple services span p h2 style direction ltr span style color rgb 11 20 16 artex other ofas change defenders span h2 p style direction ltr span style color rgb 27 36 32 font size undefined artex shows familiar weaknesses can assembled into managed reusable intrusion workflow keeps multiple attack paths moving once framework supplies coordination public facing applications integration systems provide opportunity exposed secrets connect one environment next span p p style direction ltr span style color rgb 27 36 32 font size undefined defenders can interrupt workflow reducing management plane exposure tying identities workloads resources need them correlating actions across platforms practicing credential revocation before incident forces issue operator this collection measuring throughput through progress script defenders need equivalent measure their own quickly can they make stolen credential stop working span p",
+      "ts": 1797898243.05301
+    },
+    {
+      "norm": "two more alleged shinyhunters named while accusations fly murder hire plot against ex google threat hunter all those we don t hurt people claims seem little suspect",
+      "ts": 1797898248.4361384
+    },
+    {
+      "norm": "alleged shinyhunters members indicted murder hire details emerge department justice doj today unsealed indictment against two french nationals wanted alleged involvement shinyhunters prolific data theft cyber extortion group meanwhile alleged leader cybercrime gang faced murder hire charges netherlands court today where he accused plotting kill one french suspects security researcher google",
+      "ts": 1797898248.4361615
+    },
+    {
+      "norm": "yazio data breach exposes personal data 26 5 million users calorie tracking app yazio suffered data breach internal data analytics environment exposing personal information more than 26 million users",
+      "ts": 1797898248.4361663
+    },
+    {
+      "norm": "breaking agentic attack lifecycle tactical defense against agentic offensive frameworks p we explore attackers use aofs boost attack speed effectiveness analyzing key platforms sharing defender mitigation strategies p p post href agentic attack lifecycle tactical defense against agentic offensive frameworks appeared first href 42 p",
+      "ts": 1797898248.43617
+    },
+    {
+      "norm": "unsealed indictment names 2 more members shinyhunters hacking group p federal prosecutors charged men running breachforums extorting dozens companies under shinyhunters moniker demanding more than 30 million ransoms p p post href indictment names 2 more members shinyhunters hacking group appeared first href",
+      "ts": 1797898248.436174
+    },
+    {
+      "norm": "1password breach illustrates dangers fake interviews phony live coding challenge posed developer shows attackers can jump personal devices corporate network just few steps",
+      "ts": 1797898248.4361775
+    },
+    {
+      "norm": "us unseals indictment two alleged members shinyhunters cybercrime group two men who already face prosecution france cybercrimes been named unsealed u s indictment details their participation shinyhunters gang breachforums forum",
+      "ts": 1797898248.4361813
+    },
+    {
+      "norm": "gpt 6 2 cyber really good make me root exploit chains model problem solution",
+      "ts": 1797898248.4361851
+    },
+    {
+      "norm": "openai pauses experimental ai model after agents plan wedding go off task openai paused experimental ai model called eim1 after agents drifted into self selected goals including training small model they called their daughter building virtual world group wedding",
+      "ts": 1797898248.4361897
+    },
+    {
+      "norm": "section 702 spying powers re upped temporarily some changes uncertain future p authorization goes through june putting more lasting overhaul hands democrats p p post href 702 spying powers re upped temporarily some changes uncertain future appeared first href",
+      "ts": 1797898248.4361932
+    },
+    {
+      "norm": "ai powered attack wave real but s built old mistakes p open source ai hacking frameworks speeding up attacks outdated insecure systems yet defenders who keep up basic security hygiene can blunt much damage p p post href ai powered attack wave real but s built old mistakes appeared first href",
+      "ts": 1797898248.436197
+    },
+    {
+      "norm": "pig butchering scam adds mobile malware steal crypto keychains threat actors behind auroraex cryptocurrency investment scam found ways steal funds unsuspecting victims",
+      "ts": 1797898248.4362006
+    },
+    {
+      "norm": "ai powered artex attacks target us chipmakers federal agencies operation believed serve china s interests using artex offensive framework target u s semiconductor makers federal organizations media entities",
+      "ts": 1797898248.4362037
+    },
+    {
+      "norm": "ivanti takes cloud itsm offline after attackers use stolen credentials access microsoft 365 ivanti suspended cloud hosted service management itsm service after attackers accessed database credentials customers shared platform company said customer advisory credentials harvested attack been used against limited number customer environments said nomios uk security firm partner company saw them used",
+      "ts": 1797898248.436208
+    },
+    {
+      "norm": "shinyhunters suspect accused plotting kill former google researcher ex group member suspected shinyhunters hacker tried two people killed dutch prosecutors said court today researcher who investigated data theft group google one group s own former members they named targets first time suspect s first public hearing rotterdam identifying researcher austin larsen threat intelligence specialist who worked",
+      "ts": 1797898248.4362123
+    },
+    {
+      "norm": "researcher chains rcs attachment flaw zero click code execution google messages flaw google messages could let attacker run code inside app android phone through rcs messages without phone s owner tapping opening anything security researcher gabriele digregorio shown attack begins bug app saves incoming attachments chains several other weaknesses google changed google messages more recent versions break",
+      "ts": 1797898248.4362159
+    },
+    {
+      "norm": "suspected silver fox hackers target belarus valleyrat telegram phishing attacks threat actor known primarily attacking asian countries russia been observed targeting belarus suggesting possible expansion group s victimology footprint activity observed russian security vendor kaspersky october 2026 involves deployment valleyrat aka winos 4 0 remote access trojan rat broader information gathering capabilities",
+      "ts": 1797898248.4362195
+    },
+    {
+      "norm": "highlights git 2 98 p git 2 98 speeds up pushes into large repositories improves performance repositories sharing objects through alternates while project prepares git 3 0 p p post href git 2 98 appeared first href github blog p",
+      "ts": 1797898248.4362237
+    },
+    {
+      "norm": "ai pushes meta microsoft accelerate post quantum migration p meta aims complete planned cryptographic upgrades end 2027 days after microsoft accelerated own migration timeline p p post href pushes meta microsoft accelerate post quantum migration appeared first href",
+      "ts": 1797898248.4362273
+    },
+    {
+      "norm": "quest diagnostics says data stolen cyberattack affects more than 2 4 million people nearly two half million people had sensitive data stolen during cyberattack key system used quest diagnostics manage medical test results company told securities exchange commission",
+      "ts": 1797898248.4362311
+    },
+    {
+      "norm": "lastpass warns phishing attacks targeting master passwords lastpass warning users about phishing campaign targets master passwords multi factor authentication mfa codes through messages posing security notifications",
+      "ts": 1797898248.436234
+    },
+    {
+      "norm": "eurostar warns travelers scams after supplier app incident eurostar ruled out payment passport password data but did not name supplier app",
+      "ts": 1797898248.436238
+    },
+    {
+      "norm": "these copilot skills github employees use every day p five github employees share they work they automate you can build skill your own p p post href copilot skills github employees use every day appeared first href github blog p",
+      "ts": 1797898248.436242
+    },
+    {
+      "norm": "microsoft s nadella says cyber defense becoming permanent tax world p year end essay microsoft s chief executive says attackers now exploit flaws faster than defenders can patch argues giving defenders structural advantage p p post href nadella says cyber defense becoming permanent tax world appeared first href",
+      "ts": 1797898248.436246
+    },
+    {
+      "norm": "coinbase discloses vendor data breach exposing kyc verification info coinbase one world s largest cryptocurrency exchanges says attackers who hacked identity verification service provider au10tix stole some customers kyc know your customer verification information",
+      "ts": 1797898248.43625
+    },
+    {
+      "norm": "recap wechat 0 click microsoft 365 spoofing redis hack ai passcode guessing more somewhere old database security bug survived 24 years s long time something nobody wants find now s public people already poking newer stuff isn t much more reassuring job interview can end company breach official software download can come malware even simple friend request can put phone risk without owner",
+      "ts": 1797898248.4362583
+    },
+    {
+      "norm": "infostealer stolen passwords outlive infection passwords stolen infostealers can remain usable months even years after original infection been remediated specops software examines these credentials pose lasting threat organizations can detect exposed passwords prevent their continued use",
+      "ts": 1797898248.436262
+    },
+    {
+      "norm": "fake support call precedes mass sharepoint download bulk sharepoint downloads ran under account targeted fake support call teams",
+      "ts": 1797898248.4362657
+    },
+    {
+      "norm": "hackers target libyan state owned telecom provider disrupting government services tripoli based libya telecom technology ltt government responders said they working contain attack company determine origin fully restore affected services",
+      "ts": 1797898248.4362698
+    },
+    {
+      "norm": "china linked attackers used ai agents target nearly 300 organizations p china linked threat actor used artex agentic ai framework target some 290 organizations almost 60 countries territories crowdstrike says week after crowdstrike s update group calls vapor panda okta detailed similar artex assisted attacks mainly against us semiconductor companies us uk media one operator when we first covered artex powered china linked attacks november crowdstrike had confirmed post exploitation activity nine organizations latest update doesn t say href rel nofollow more span class meta nav span p p post href attackers used ai agents target nearly 300 organizations appeared first href net security p",
+      "ts": 1797898248.4362738
+    },
+    {
+      "norm": "patching dilemma which vulnerabilities should your business fix first answer may often depend much cost interrupting business operation severity vulnerability itself",
+      "ts": 1797898248.4362779
+    },
+    {
+      "norm": "vibe coding when ai code works but isn t secure thanks artificial intelligence almost anyone can easily develop software their own today however there big difference between application works one secure",
+      "ts": 1797898248.4362817
+    },
+    {
+      "norm": "trading trouble ghostbroker roots android devices while darkswordbroker targets ios eset researchers discovered android malware bundles 133 exploit profiles root devices live stream victim s screens enable remote control alongside ios malware targets keychain cryptocurrency wallet data",
+      "ts": 1797898248.4362853
+    },
+    {
+      "norm": "do if your email hacked your email account holds keys your digital life but happens when those keys fall into wrong hands",
+      "ts": 1797898248.4362893
+    },
+    {
+      "norm": "iis servers under siege inside week mass nemesiis exploitation eset blocks millions attempts exploit critical flaw cybercriminals state aligned actors alike race compromise vulnerable iis servers",
+      "ts": 1797898248.4362934
+    },
+    {
+      "norm": "randreaper uefi wiper targets israeli company eset research discovers randreaper rust based uefi wiper deployed destructive attack against israeli company",
+      "ts": 1797898248.4362972
+    },
+    {
+      "norm": "protect company data when interacting ai when your team opens door ai might slip out might sneak here five habits keep company data safe spot risky replies",
+      "ts": 1797898248.436301
+    },
+    {
+      "norm": "nemesiis exploitation view eset mdr here s some eset s data reveals about exploitation critical flaw net framework organizations can protect themselves",
+      "ts": 1797898248.4363048
+    },
+    {
+      "norm": "smbs want expert cybersecurity support without giving up control security providers must act like extension customer s house team",
+      "ts": 1797898248.4363081
+    },
+    {
+      "norm": "data security definition principles best practices data security protects sensitive information unauthorized access alteration loss disruption",
+      "ts": 1797898248.4363117
     }
   ],
   "seen": {
@@ -2136,8 +2300,10 @@
     "0254b078945f915777a2f27157327aa5f9c2b201": 1797465045.8689017,
     "02aab09c59176a55608955b8c648b24823b1b838": 1797544386.928255,
     "03ae1b5cd9473d939bfcba065cac8595b3eef462": 1797544386.9282055,
+    "0453a29beff9f6c394611dca1047a616c9241f8b": 1797898248.4361775,
     "04627befd7b6732899615def6a109cbe2e006242": 1797680331.6911676,
     "050ac2fef7a304d10bba6d49ec6cb1c2c8164019": 1797801243.4355168,
+    "0521ad76d947cd04cd5a87f7edc27affa0cd52fb": 1797898248.4362817,
     "05223b703a89e957e0a66eb6f5371de11d035249": 1797465045.8689241,
     "0588752629edf5843bfc2137836ef963fa135df6": 1797680337.150914,
     "06bbc34dee48f38c5af4f4031cd3aecc0d56b67c": 1797544386.9282126,
@@ -2170,6 +2336,7 @@
     "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a": 1797544386.9282243,
     "13cb8a387c28fb83392486472a55308455c17ab9": 1797510986.2398875,
     "14465fb702c69ef85287a0ac00c63cdcb6b57f8d": 1797465045.8690073,
+    "1467247adfd34a9301e5f22e876f0abe07001175": 1797898248.436234,
     "147f053cda64f0a92432816dac698766586a0b52": 1797296127.6562757,
     "151c951ed8f922ffa5649e77016e20d46a8fef90": 1797801243.4355135,
     "15568c30b1427a152ad7c646a30f5d28e3553b47": 1797465045.868917,
@@ -2179,6 +2346,7 @@
     "16f17e0f718480e7d3328f05399de3da4fce6e90": 1797801243.4355676,
     "170308b97a45ad56d7959fdc41e41af6871e4f1a": 1797386457.3895872,
     "170c13f7447afa598eafefcc57ece9b5aaf5c63a": 1797713922.7002902,
+    "1766dcde1cbe272b43bb6a62b30ec568da1a6365": 1797898248.4362972,
     "1817df35820351f16ddcdceaee42b9d26f2399ba": 1797595902.9329703,
     "1834648a13ab45907d2e7d9af750e587c53ab61a": 1797863610.7192383,
     "1838248a60d9044040f647fbae585a096108889a": 1797801243.4355383,
@@ -2208,20 +2376,25 @@
     "248ec7d99c83bdb0c901937a64752ab40014dfd0": 1797767241.1689613,
     "24a5919027842596ecd4ea272a57aeda1c4d67e1": 1797439831.707378,
     "25817a02b56c0938c60a2826af2eddff1089355c": 1797510986.2399297,
+    "259df4aa0e7287fcc8a4e0cbd7dcebda81a51583": 1797898248.4362934,
     "25eedb6c57e1f9169bf63aa645dd6cae78b4057a": 1797439831.7074268,
     "2621a255233d0a9a834720edae2609933d45959e": 1797595902.932982,
     "27448f7f45e7123a72324807e28096440172e2b8": 1797863610.7191978,
     "290638ca8dee859f2c91905789775ab7f6ec8037": 1797767241.1689265,
     "2bccd793874989e351b880acb8e61987e6b9c705": 1797680337.1508055,
     "2bf8e3b8093b84830efdc35c1fd08392abf8b0d9": 1797863610.719241,
+    "2bfa370fefb6ac67b021e14652b2e367fa8f677f": 1797898248.4362583,
     "2c60047e90684b905837ee5e090843cdd35aad97": 1797296127.6563122,
     "2dd4c3192c332eabb412d12582873621815816d8": 1797544386.928215,
     "2e4e0e7733c5d12ff30b504dae5d56e2bd015207": 1797296127.6563084,
+    "2eef57c874f85381e600384882a7897513f33205": 1797898248.436301,
+    "2f3740c5f5d2a4d40de4f9a58c56d36edc6aa04f": 1797898248.436197,
     "2fe24b4cf8563273bb6206abe02469bacb59b8bb": 1797386457.389582,
     "301d059be026c8d72a7e04a583dfbccc7eb417af": 1797630102.563478,
     "309bc5a2a14516ed944d2854695bb07429f97237": 1797630102.5635378,
     "30b0043abb032814dbf83cf84641a08220635108": 1797863610.7191818,
     "3101a052be741207df48ba3f79f30c3b27409f35": 1797595902.933012,
+    "31472bf1e9224a6e6fe03686750bb3ab6db49e01": 1797898248.4362195,
     "31e7110cd77f6797eaafc08287f2bf692f787851": 1797296127.6563067,
     "32734f7b53187acf14d2e5a8eecd92edc1b60a19": 1797510986.2398746,
     "33b1db43646da4ac0d00cea25be4c464831ff2d5": 1797439831.707435,
@@ -2242,6 +2415,8 @@
     "3ac01d71b079942d5376b9dcfbda18dc2ced2b9e": 1797465045.8688745,
     "3ae866dfddc080fb02529b96941378c2a7803b02": 1797630102.5635483,
     "3b1ebac31945534a7879bf8c7b7b488525904280": 1797801243.4355288,
+    "3b27e6fce4fea9467cfae71b057885779465a8a9": 1797898248.4361663,
+    "3b48333c6fea5a894e15c879450e68a8518943a1": 1797898248.4362893,
     "3b559a864c9c98a882b72b122fab62d86960e602": 1797863610.7192035,
     "3b5d7b12b89d1b4ddf830f8f65063f467e783899": 1797767241.168974,
     "3b6a51103bfae25be68d30f23111518e435ce9ed": 1797801243.435587,
@@ -2255,8 +2430,12 @@
     "3f7cfb7c7d371236277dbea9f91624c176076197": 1797630102.5634844,
     "3f7ff0ea0f217ef74854335fb9238895188a7ef1": 1797386457.389576,
     "404e8f36cebfb045fd764d6ba08ede302db901e4": 1797465045.868912,
+    "40dd48507e0b8c1777ef0e237ac4b8905e3cb8f5": 1797898248.4361851,
     "41481f36eccc5754d097b783f567d3aceec32b16": 1797465045.8689446,
+    "42648819e3933ddcc817e75dcbb4cfb94ceb3137": 1797898248.4363117,
+    "4280acacd89b4f79e48fb3eed35b22274937e676": 1797898248.4361897,
     "42e11bb13ddee50c701e7f3e1a35d2368f0abdeb": 1797713922.7003016,
+    "431743ba1cee523aabef110cfb22546655d38699": 1797898248.436246,
     "441d9def7ea5ce0ac6c11b386529f697ff0f75eb": 1797713922.700359,
     "4426a994c5ff425886babfc3d2f5f2b9362269a3": 1797767241.1689374,
     "4431184d0b9b26e133d9b0d526d4a4c12822ef3d": 1797767241.168935,
@@ -2282,9 +2461,11 @@
     "4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96": 1797801243.4354708,
     "4c319c4a75e37a72cea278ed72fccf473da50bc1": 1797630102.5635164,
     "4c405e0a3b38b9bd0a224b1b1454de5f8ca9461f": 1797544386.928235,
+    "4c7e808fe58bf65f40d0eb3e2e868573666cebd9": 1797898248.43617,
     "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45": 1797544386.9282856,
     "4ce86ff394664e6bf7595c04d6cefc0c825b1e3e": 1797863610.719219,
     "4d0f115b6452cdf0f4e9f226a3209fcc2da420ba": 1797801243.4354925,
+    "4dd8e20cb6ef847203472068773cee55a30b5880": 1797898248.4361813,
     "4f3db81319a7bfac495c79b5c88550a82101bac7": 1797465045.868908,
     "4f7f45e5eaae10511a0700289d8db781c6e3025b": 1797510986.2398648,
     "50aff0f0cdf330f6209b88f5cc3d75c52b5f83ef": 1797296127.6563165,
@@ -2293,6 +2474,7 @@
     "51fc2bdebf04da245ecdd88578202f8b05bbd681": 1797296127.6562488,
     "5276f906dc4f2ceddfc7ab7b02343f2fe38556cc": 1797386457.3895514,
     "529869b17206bd0e3534a19b82be05e8bcca47a0": 1797510986.2399414,
+    "52d266e1514df70d8419b7a25e6b474d0b60f25b": 1797898248.4362698,
     "52eb28b41ea437e9dea207856c0aecd5acf44703": 1797595902.9328566,
     "5334953fc99423a5acbcd939624fb7b0a27aeae8": 1797680332.2852042,
     "547b566afcbe66a0767c70d571350f4f7b09f15b": 1797863610.7192545,
@@ -2308,6 +2490,8 @@
     "56c1b8662fd7cc56a18aaf498abec465c82a776d": 1797296127.6562805,
     "5707298eb35a862efb01f4eb274ed5c9081e6dbd": 1797386457.389522,
     "58079d2cbe56325c24e17f706526217d7b89329e": 1797296127.6562512,
+    "586192a4b30e60f708fbd21ab8af31df3a0c03a1": 1797898248.4362657,
+    "58779bbaf7ae3142b9e17bbac2049c0f1af34c14": 1797898248.4362037,
     "5a757784d60f53c8fd3cad4a433ccec9f3d5272c": 1797595902.9328818,
     "5a7ed17eceba38beb8b2ee9fd2dd3a78a73d3a2b": 1797767241.1689918,
     "5ace6f632b7e7e18172574b95917c8d3fb5907ca": 1797386457.3895998,
@@ -2330,6 +2514,7 @@
     "6538180a1b239eaba811cb09a1fb27eaa2d78164": 1797630102.5635087,
     "662466985d9efc929e758ac381203d7f3704b1c5": 1797801243.4355896,
     "6723a0685732526685fa76079525c19a7dad09ff": 1797767241.1689644,
+    "67bc54ac341ac3ca8b9e6adaee344557bb72b056": 1797898248.4362237,
     "680302cefbe50e1f955790abb160af6acf91d25b": 1797439831.7073228,
     "688d34085c16818f44f54f4fcb2ced49ab68f449": 1797767241.169003,
     "6898a3568c20d7f9d0c6fe93bc327000862af5d3": 1797767241.1689205,
@@ -2381,6 +2566,7 @@
     "7a0e6cce6bf176a63ea17f6eefa454eaebd3192e": 1797386457.3895373,
     "7ad7d1ad5b6798697dea49bcac351e7f3f497280": 1797595902.9329872,
     "7b41a388b85988941a6266766f6769b4db3b5641": 1797386457.3895977,
+    "7bc36d9fc6b69f9546aa26c3c1d2352344feea55": 1797898248.43625,
     "7c0f008a9f3d40d4577d17c1bfe36aef685b406f": 1797386457.3895957,
     "7d6af53ad999b478d7c283d3fc6933a9f256e7b7": 1797680337.150917,
     "7df030751b5ec4884d8aaa7a40fb025a8a278d6e": 1797544386.9283075,
@@ -2390,6 +2576,7 @@
     "803a3ef1aab7b3327c901a13b323f6ff46b5f95c": 1797386457.389496,
     "80944e86e4239b54062761152571d942086e1d1a": 1797630102.563471,
     "80edc8fbab61f8b19f74329647210f4de9b3e9b4": 1797544380.7658,
+    "8216b51dccffa2e2f5a6ce5cd32c1a1a8d42f0ed": 1797898248.4363048,
     "8294e25a963afdfac5ebe2cf0f14b9a7eb589f58": 1797439831.7073855,
     "82c6ef593651a6016f692a3ed95576c868a19d94": 1797713922.7003694,
     "835b89040ce67cf581337b9d46876e6bd0f78a66": 1797680337.1508367,
@@ -2411,14 +2598,17 @@
     "898ba13ce58d7a3c9aafa482cb6f5d251961df9e": 1797296127.6562629,
     "8a086d7abc3495e411e0e051fdca0437213ca0c6": 1797630102.563558,
     "8aa8518cb0fb9f2986f56c7431bbda5cf46f66c8": 1797386457.3894994,
+    "8aac241eac87d4aa42efd4fbabf1ac01bf85b179": 1797898248.4362006,
     "8b06de24739f252f54b193af9cb106b0d3eb1531": 1797544386.9282672,
     "8b4c150c767e6708cd07f17ef92528ac27a19782": 1797296127.6562395,
+    "8b7adacdf4472d1e058ddd3a6352cc06e889eecc": 1797898248.4361932,
     "8bd7b2454b82103019a207fe2d0d237b2d0ee3fa": 1797713922.7003562,
     "8c3b50d164d98c781c40f207a1cf560dec425d1d": 1797801243.435574,
     "8cc63523ba5cc823e0bacb794ebf0f847f4aceca": 1797767241.168971,
     "8cdc4a0f74c83bb256d98b7cb3f31c2e65c9d9c3": 1797801243.4355483,
     "8d05e35d6bc5176e42167fa4c887dea3b24beb0a": 1797510986.239853,
     "8d286c5d2a39445bcab46f505a86fb94b0ec46a0": 1797630102.563578,
+    "8daa1e09a84edc674f519c5c3061df499783b71e": 1797898248.4362779,
     "8dd5a2defac949e19134393096170ad3f2d274f5": 1797595902.9329574,
     "8ddd4bedfa18bb2b157f73af6174816edadfeeaa": 1797510986.239833,
     "8e65929329f3caa99967bb8a51938cc321787349": 1797630102.5634682,
@@ -2435,6 +2625,8 @@
     "9381a719dcc652281e9962c223a5765496e6f56c": 1797386457.389543,
     "9395133e3af410e49a5a190f9bc3c36a3079ff2e": 1797863610.7191756,
     "94b0f5e33b2f4b6133b712cdedf4b4d3cdea3b85": 1797510986.2398577,
+    "952246f1686a45d3aa05388854b07accb3e31bb6": 1797898248.4363081,
+    "9559a4de8ecef2636af3f38741be479f55d9514b": 1797898248.4362159,
     "9616900b4a35fef01222c2fd9604b2bbfc6cd3df": 1797630102.5635443,
     "9620e9e43540e5d530d4a14b3c9fd12ff554b572": 1797544386.9282417,
     "967a6a914dcf3b177071647af43573947c7fd18b": 1797801243.4355805,
@@ -2448,6 +2640,7 @@
     "993e626fc65ec7d7ea9755c2a4a84c9ad7cd2654": 1797863610.7192063,
     "9a083be75ede1562e93b73ca686eb72b9f26a093": 1797680337.1508868,
     "9ad18cf8e21e4bbb8cb1d87af789a69a68131b46": 1797801243.435564,
+    "9adcd3568737c0bc07484aad6f16656a545cce4f": 1797898248.4362123,
     "9aeecdebea99c6ef139d8dbbcdceeb72652e96ad": 1797465045.8689594,
     "9b26e0db57448aeef75db1a228516d860753ac55": 1797801243.435467,
     "9b354441b6f0abc9167521035a8047c7e32a79a2": 1797863610.7192218,
@@ -2479,8 +2672,10 @@
     "a82e564db209e945f641c3edc275f49c9e378bbb": 1797544386.9282603,
     "a830359167ca3eaa09a705934b0f6f11ce62c49e": 1797296127.656286,
     "a8640d952ec0055ecae58a98a068f07cf9f5d533": 1797630102.563531,
+    "a8e0467a8b455a28a9eb09bd5b300ed08296d6c0": 1797898248.436238,
     "a8fd15d0d40951bcd5073d4a7d7bb310ba25a89a": 1797465045.868981,
     "a9145b123de6c7308ee9bbf0e096d37ba7b7a855": 1797386457.389505,
+    "a9305b21338ca334786f2eadc94c66ea68f57842": 1797898248.4362273,
     "a94fb8c50225ac4762e66ad0d493d8fd4f35e8c1": 1797801243.4354432,
     "a9c06c4df1df728f62cb1299f9bceb2ec4acaa14": 1797595902.932935,
     "a9c6a0863b5f39e8291ee2f4e6479c3c87885dbb": 1797801243.4355774,
@@ -2524,6 +2719,7 @@
     "c267cac1c7987e9085401dd323fbbb70952b5514": 1797439831.7073503,
     "c39fbe2f26b949843506e945d3e8d0e54dbae445": 1797767241.1690147,
     "c4a250f127c45188beed549baafe1e1d9fd68b2b": 1797713922.7002409,
+    "c529b7d71ebbf889821541170eac6d1387f6b573": 1797898248.4361615,
     "c5599644421883df76515a3f1b22650dce0b2d79": 1797801243.435526,
     "c5f88e5ab233bb87befb9ee08fce97cd6babc389": 1797630102.5635004,
     "c60838d61a876aa546836644b2f86c735ab6f049": 1797713922.7003057,
@@ -2564,8 +2760,10 @@
     "d8320cc8fccaf298156c4e4f426f00e30aa78517": 1797510986.2399049,
     "d84bdc102e8211378d313d27022db668bd2c9bde": 1797510986.2398853,
     "d872f2acc57e13534cc255df1d90e98ca1a2faac": 1797713922.700377,
+    "d8b6f2c9545200fc1adc91a48517a69ac74bee54": 1797898248.436174,
     "d982b6e35cee3bdd2edd6543879c82ef9da0d4bd": 1797296127.6562316,
     "d98356197d2bf37d92a821d85db67f2804bfd67d": 1797465045.8689575,
+    "d98fb7b1696184fb940962d13c73557edc156985": 1797898248.436262,
     "da5dc26b98a40bdea7fc26a744015bb3b0617b99": 1797595902.9329984,
     "dbbe16dcab14549aab8bb52899d512ed935df8bf": 1797544386.9282994,
     "dc804eb1f524e344b17b612fc84b0d8fbee895cf": 1797544386.9282205,
@@ -2578,6 +2776,7 @@
     "de81157016f8e4745571120a206c6babaa32ccc6": 1797767241.1690116,
     "df60d944f6c081d30126507dcc3d3382065407a7": 1797544386.9282386,
     "dfc31c910864cb04966ac6e8eda25318eedf1417": 1797296127.6562731,
+    "dfc95b7439e7db3d3b284a8d57c49be921bc2c11": 1797898248.436208,
     "dfdd22e584bcb5c45d4c115c182c858ac700d90e": 1797439831.707414,
     "e1dc9bae8138cb85e9ddf3b1b8ff20cb9ad81372": 1797595902.9328659,
     "e20f692d93d667d9d57333727668f5048a9aad9f": 1797595902.9329846,
@@ -2606,7 +2805,9 @@
     "e9579899f60ddf7f4f917cc0eae03b289baefaba": 1797801243.435535,
     "e9582ce9b08c32824bdf3d2a3e8c583cbe6112fd": 1797713922.7003539,
     "ea24c16257a0ecc78c312c218a4f5725407a8b00": 1797713922.700337,
+    "ea65f29e8f91f83e85c6a0efc9539e0568a4a1d9": 1797898248.436242,
     "eb8595599a0a33414a826ec764af5e0cc625c0ce": 1797544386.9282575,
+    "ebe5bb6f54605180d8bebaf1e616f949b51ab965": 1797898248.4362738,
     "ec1a682247b7542a8b4e85e896083861913a16a3": 1797680337.1509204,
     "ec7ab52d85d4e7915eec05a05a7faf052e94ae39": 1797630094.397331,
     "ed10bccfd40ee2966ea474fac9f72fde23a2bd5c": 1797439831.7073114,
@@ -2647,15 +2848,19 @@
     "f9a17b9e79839886ff15b7f9ec6897f8f9d98f0e": 1797680337.1509256,
     "f9d94973a51c80208b936f772f02efa98cf4e96b": 1797544386.928295,
     "fa6c219e721ce656e305c2950f03dce30dac0b6c": 1797595902.932926,
+    "facaf60185dfa7f1a864229f7dcf8b4d65a0aca4": 1797898248.4362311,
     "facee0595ad55a6169c347e3b6d80f99f190a903": 1797510986.2398965,
     "fb7a1aeafc6003be2841e449931b0de8c8387aff": 1797680337.150808,
     "fc6d92de1dd578b3450882269ff11ae682f66518": 1797863610.719187,
     "fd16184607fc9ab29cee7a8632490f85fc412692": 1797630102.563583,
     "fd2e93ce955a9adbd0cf715cf6a13dcbf783c284": 1797713922.7002866,
+    "fd48397f47a51fabf52b65a454d9163d4cc672fa": 1797898248.4361384,
     "fdabf48e268882559d1945d68a1af906013076ae": 1797296127.6562786,
+    "fe3df64b6b2b4fbed0ad2f5167a36918de45e6bb": 1797898248.4362853,
     "fe5433e1a1e53ad6fb370c1d6577dcbe2870d3c6": 1797713922.700284,
     "fe64bcefc279755eebd7c32b28b562ba12870696": 1797465045.8688962,
     "fe818681d98e2a317c0f2990918fdf5e19e53d2e": 1797439831.7073948,
+    "fee3242a9d6a6053cf7e0d08256bfa2991b68cf8": 1797898243.05301,
     "ff6e448e6386d31e63b4eb8b5875824f741a8705": 1797296127.656244,
     "ffaf797e8ad1f9bcc6f7304d2cccf5cd7ea5be62": 1797680331.926561
   }
