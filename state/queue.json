@@ -1,456 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "8f415bf082bbe0c003e73f85e664148d8bbb9a69",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-      "published": 1797946430.0,
-      "source": "Help Net Security",
-      "summary": "Airia expands its enterprise AI control plane with agent identity and delegation controls. Each model or tool call is bound to a verified agent identity, supporting platforms such as LangChain, Microsoft Copilot Studio, Claude Code, and Cursor.",
-      "tags": [],
-      "title": "Airia expands AI control plane with agent identity and delegation controls"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "775e77cdadbf6e24e6bc37ec0210ecd01e8d4f7c",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
-      "published": 1797944415.0,
-      "source": "Help Net Security",
-      "summary": "Brava Voyage introduces real‑world SecOps into the CTF arena, blending human judgment with AI assistants, scripts, and automated tools to handle the volume of threat response work.",
-      "tags": [],
-      "title": "Brava Voyage brings real-world SecOps to the CTF arena"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "b09f43da9429129340aa6fb2091f889b1ebfbd60",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
-      "published": 1797942475.0,
-      "source": "Help Net Security",
-      "summary": "Microsoft CEO Satya Nadella warns that AI may shorten patch windows and increase security costs, as attackers gain an edge and companies may have only minutes to install critical patches.",
-      "tags": [],
-      "title": "Microsoft CEO warns AI could drive up the price of staying safe"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "fa2ba818e09e515bea520a202b18614887e51a6b",
-      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "published": 1797942418.0,
-      "source": "SecurityWeek",
-      "summary": "A leaked copy of Nestle’s Entra ID directory exposed one million email addresses and names of employees and guests, highlighting a significant data breach.",
-      "tags": [],
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "c13c539a86230e3aa81ba945a86d971c1c21216c",
-      "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-      "published": 1797941940.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "Hunt.io reports that AI agents were used in a hacking campaign targeting U.S. and European defense industries, automating victim identification, exploitation, and attack assessment without human intervention.",
-      "tags": [
-        "#news"
-      ],
-      "title": "AI agents used in hacking campaign targeting US, European defense industries"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "83ae15a09ba91b51684e37f583a988fbe6a458f9",
-      "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "published": 1797941935.0,
-      "source": "SecurityWeek",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, disrupting services for 65,000 U.S. medical practices.",
-      "tags": [],
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "ab2a602c9b0b1b086d02abd4596723750b00c1e8",
-      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "published": 1797941888.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Apple reports another iPhone zero‑day discovered by OpenAI and Citizen Lab; the sandbox escape exploit remains unfixed.",
-      "tags": [],
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "34a0837d72dfcff9d313148d295dc39bc2798299",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "published": 1797941854.0,
-      "source": "BleepingComputer",
-      "summary": "The founder of the Archetyp dark web drug marketplace was sentenced to nine years in German prison after the marketplace was shut down in June 2025.",
-      "tags": [],
-      "title": "Archetyp dark web marketplace admin gets nine years in prison"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "8823f98bd34d121b327fa987ab62d2c9a5c167c1",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": 1797940864.0,
-      "source": "The Hacker News",
-      "summary": "Anthropic and OpenAI released new AI models—Claude Opus 5.6 and Sonnet 5.6—with enhanced cybersecurity capabilities, following Google’s Gemini Titanium launch.",
-      "tags": [],
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "1d74cd32766aafa27e15c85513f86869ce0873b6",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published": 1797940800.0,
-      "source": "The Hacker News",
-      "summary": "Tophant Technology introduced MopMonk-DS-1.0-Preview, a domain‑specific LLM that boosts DeepSeek scores by 58% on ExploitGym, designed for authorized red‑team and penetration testing.",
-      "tags": [],
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "6cbf07ebfed7063f4fc9b7bb38dcae9a7bb409b7",
-      "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-      "published": 1797940353.0,
-      "source": "SecurityWeek",
-      "summary": "US charges two individuals in France for alleged ShinyHunters hacking. They participated in operations from 2020 and launched BreachForums v2 in 2023.",
-      "tags": [],
-      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "276592fdf77fe85ee3d262b88cf52351d47c92d4",
-      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "published": 1797938760.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Ivanti pulled its ITSM cloud offline after an AI‑powered attack that used stolen credentials to access customer Microsoft environments. No restoration timeline announced.",
-      "tags": [],
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "5b80696d99b930d362bd6771eaf993d2edbc4788",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
-      "published": 1797938448.0,
-      "source": "Help Net Security",
-      "summary": "Anthropic delayed the release of Claude Opus 5.6 to add safeguards against misuse. In testing, Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery.",
-      "tags": [],
-      "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "5c9dde347603a288f32247aec8761ea3d1cd3a7c",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "published": 1797937891.0,
-      "source": "BleepingComputer",
-      "summary": "Ivanti suspended all ITSM cloud environments after an AI‑driven attack that first impacted the Washington data center.",
-      "tags": [],
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "935ffd840aa38df1d26c9b7befb6a1b150394582",
-      "link": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-      "published": 1797937200.0,
-      "source": "CyberScoop",
-      "summary": "Beijing is recruiting American AI engineers through a systemic talent pipeline, highlighted by sanctions against MiraclePlus. U.S. companies must scrutinize backers behind employees.",
-      "tags": [],
-      "title": "Beijing is recruiting the engineers behind American AI"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "45768f51e97c09c92b3a89a193dd055400b20284",
-      "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "published": 1797936626.0,
-      "source": "SecurityWeek",
-      "summary": "Microsoft CEO Satya Nadella criticized AI labs’ pricing for cyber defense, highlighting concerns about the low barrier to sophisticated attacks.",
-      "tags": [],
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "21bd7aa4c1f711306a61f1300474e3739239c669",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "published": 1797933905.0,
-      "source": "BleepingComputer",
-      "summary": "Apple released security updates to patch a high‑severity zero‑day flaw in MobileBackup that was exploited in targeted attacks against iOS devices.",
-      "tags": [],
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "b64d692c679b9a75b604c8bc9c7347d67f2c2003",
-      "link": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
-      "published": 1797933900.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "Nexthink reports that 25% of Windows devices remained unpatched 20 days after a new update was released.",
-      "tags": [],
-      "title": "Windows Updates Left Unpatched Weeks After Release"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "03beff685cdedee7aefa56985bccfbb08cfa0c39",
-      "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "published": 1797932681.0,
-      "source": "SecurityWeek",
-      "summary": "Ivanti halted its ITSM cloud after an AI‑assisted attack that used harvested credentials to target customer environments, with at least one successful breach.",
-      "tags": [],
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "6247a9775d2217514c1ca4b38bf5babb24697eff",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
-      "published": 1797932303.0,
-      "source": "Help Net Security",
-      "summary": "Kaspersky identified two espionage‑grade iPhone exploit kits, Coruna and DarkSword, that steal cryptocurrency and hijack Instagram and Telegram accounts on iOS 13–18.",
-      "tags": [],
-      "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "2dc527aa66fe917be2a8747eb7021640403ce052",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
-      "published": 1797932185.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Russian hacker sentenced to over eight years for facilitating attacks on oil and gas facilities and selling services to buyers including the Russian government.",
-      "tags": [],
-      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "f5f9100b44c5856b35411e7d8cf25c9fd73876c2",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-      "published": 1797931818.0,
-      "source": "Help Net Security",
-      "summary": "OpenAI released GPT‑6.2 Cyber, an AI that discovers, patches, and tests vulnerabilities without source code, outperforming earlier models and available to select customers.",
-      "tags": [],
-      "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "17f9e8cea6654ed74f224669c02bf28d1d3c8bdd",
-      "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
-      "published": 1797930900.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "UK ICO decided not to fine HMRC for a breach that affected 8.5 million taxpayers caused by a six‑year‑old unpatched vulnerability.",
-      "tags": [],
-      "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "d036d4c5678e5c395d66b2c326e52c49939f556f",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "published": 1797930071.0,
-      "source": "BleepingComputer",
-      "summary": "US DOJ charged two French nationals for their role in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
-      "tags": [],
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "6897a54dd161ef7d53341104994cf5e50c9ff3a3",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "published": 1797929480.0,
-      "source": "The Hacker News",
-      "summary": "OpenWrt released version 25.12.7 to fix a 13‑year‑old flaw in uhttpd that allowed unauthenticated root command execution via the router web interface.",
-      "tags": [],
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "bf67ea5aabbb30aecef8d5c44af30ca89ce23ab3",
-      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "published": 1797926417.0,
-      "source": "Securelist",
-      "summary": "A Kaspersky expert developed an algorithm using a fly’s neural map to detect vishing attacks, testing biological models for email threat detection.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "How I taught a fly to detect vishing emails"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "bc872b7ed5670eada967e1e63f72c99a53ccb884",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "published": 1797924788.0,
-      "source": "The Hacker News",
-      "summary": "DOJ unsealed an indictment naming two ShinyHunters members for alleged hacks of over 60 companies, detailing their aliases and charges.",
-      "tags": [],
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "d00d83c2d9cb751adc6f12f56fd70ef1103160fa",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
-      "published": 1797923833.0,
-      "source": "Help Net Security",
-      "summary": "Tests show freely downloadable AI models can conduct multi‑stage cyberattacks with minimal assistance, lagging closed models by about 3–4 months.",
-      "tags": [],
-      "title": "Open-weight AI models are just a few months behind the best closed ones at hacking"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "e490a367aec6bedb48f707d9ed213eda8e7429c4",
-      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "published": 1797923218.0,
-      "source": "SecurityWeek",
-      "summary": "Apple addressed CVE‑2026‑145459, a zero‑day flaw enabling arbitrary code execution, after investigation aided by OpenAI’s GPT‑6.2 Cyber.",
-      "tags": [],
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "0eee89c5c50dca579ff57bdc79cea10ec074bb11",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
-      "published": 1797922822.0,
-      "source": "Help Net Security",
-      "summary": "Incode CEO Ricardo Amper advises limiting human approvals to critical decisions, assigning unique identities and permissions to AI agents to improve security.",
-      "tags": [],
-      "title": "Approving AI requests all day? The fix is fewer approvals, not more attention"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "dff66d2a3c7f1b69f74ead852dd1ebac5bf7c7bc",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
-      "published": 1797921051.0,
-      "source": "Help Net Security",
-      "summary": "AI coding agents can install packages with known security vulnerabilities. Researchers built a tool that checks each package before installation, stopping all risky commands in tests. Developers who allow agents to run commands on their machines are exposed.",
-      "tags": [],
-      "title": "Your AI agent installed a package, but who checked what came with it?"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "f1d27c1cf6d9fb16508a43119dec8bf3dd27eecc",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
-      "published": 1797919213.0,
-      "source": "Help Net Security",
-      "summary": "Federal Authorization to Operate (ATO) decisions are about trust, not just documentation. Government leaders must understand how a system works, its dependencies, governance, and failure modes. Explainability can be as important as capability for vendor trust.",
-      "tags": [],
-      "title": "Federal Authorization to Operate (ATO) is a decision about trust"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "faf1780da4d82ad2e6e9f2b1489ed38d4edc2195",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "published": 1797907180.0,
-      "source": "The Hacker News",
-      "summary": "Apple released iOS and iPadOS updates to patch CVE‑2026‑145459, a zero‑day affecting MobileBackup. The flaw could allow arbitrary code execution via a malicious SQLite database. Apple restricted processing of such databases to mitigate the risk.",
-      "tags": [],
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "abccb1d5f0ad87de0fa5cb3338d3747fa11352b1",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "published": 1797906491.0,
-      "source": "The Hacker News",
-      "summary": "Microsoft identified an AI‑assisted campaign, Storm‑3429, that abused Ivanti service principals and Entra ID tenant application integrations since December 19, 2026. The campaign involved unauthorized access to application credentials.",
-      "tags": [],
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "42169fa881ffab7e430dc99c550640df6cb03a95",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "published": 1797906388.0,
-      "source": "The Hacker News",
-      "summary": "ClickDimensions temporarily shut down its platform after reports of hackers abusing customer application secrets across 18 tenants. The company is investigating the activity and treating the matter as a high priority.",
-      "tags": [],
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "cfa918e76a2e362c0b87f6f49ded62b1c89ec630",
-      "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "published": 1797897600.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "HM Revenue & Customs faced criticism from British lawmakers for not informing 8.5 million affected individuals after a 2023 data breach. The agency rejected claims that it covered up the hack.",
-      "tags": [
-        "#news"
-      ],
-      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "cf3c713a18ac3a2c38f93abfb30d52bf171802f1",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "published": 1797895118.0,
-      "source": "darkreading",
-      "summary": "A new certification program trains auditors to seek and evaluate evidence that AI governance is actively enforced, rather than merely documented.",
-      "tags": [],
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "eeeaede51df33f347c8cb67d42c2099a8818c4fa",
-      "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
-      "published": 1797865669.0,
-      "source": "EsetBlog",
-      "summary": "AI models have uncovered new weaknesses in encryption algorithms, prompting governments to urge organizations to act quickly. Big tech has accelerated its own deadlines in response to these findings.",
-      "tags": [],
-      "title": "AI, quantum computers and your encryption: What changed and what to do now"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "9d9a98d6ddc6f42357f0a2f755a6424e72764c97",
-      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
-      "published": 1797847200.0,
-      "source": "EsetBlog",
-      "summary": "An analysis of 900,000 AI skills identified 3,000 that are malicious. The rapid development of AI capabilities outpaces the ability to secure them, raising significant risk.",
-      "tags": [],
-      "title": "We analyzed 900,000 AI skills. 3,000 were malicious"
-    },
-    {
-      "added_at": 1797946830.3953052,
-      "ai": true,
-      "id": "d982b6e35cee3bdd2edd6543879c82ef9da0d4bd",
-      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "published": 1797289226.0,
-      "source": "Unit 42",
-      "summary": "Unit 42 reports on the Booba Project, an extortion group targeting healthcare organizations. The analysis highlights why reactive recovery is insufficient and stresses the need to protect patient data.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare"
-    },
-    {
       "added_at": 1797979786.522696,
       "ai": true,
       "id": "2c315887506a6aa6da758ef814fd6c3451407199",
@@ -2278,6 +1828,467 @@
         "#vulnerability"
       ],
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "ffab61f442dd4d1c6c64dbc9ecabebb9573e2202",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "published": 1798144545.0,
+      "source": "BleepingComputer",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "tags": [],
+      "title": "Singapore healthcare data breach impacts 1.1 million people"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "f6323eec350de2d538286033742ab08f48b80d11",
+      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "published": 1798140262.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+      "tags": [],
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "47d94a49f1d0630cd2530755db0d170996be626c",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "published": 1798138523.0,
+      "source": "CyberScoop",
+      "summary": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense…",
+      "tags": [],
+      "title": "Exposed servers reveal how AI agents are going after the US government"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "dbda204f5dab747094b80317e7d1be5c156316e5",
+      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "published": 1798133789.0,
+      "source": "CyberScoop",
+      "summary": "<p>The long-awaited document was signed off by Secretary of Defense Pete Hegseth.</p> <p>The post <a href=\"https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/\">Pentagon unveils new cyber…",
+      "tags": [],
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "c56c5ab286a00876bcf95f4453ace37fb16767a1",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published": 1798128150.0,
+      "source": "The Hacker News",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…",
+      "tags": [],
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7",
+      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "published": 1798124400.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "e830709adb2465b0508a45bd4969fa7a9b00409b",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "published": 1798124204.0,
+      "source": "CyberScoop",
+      "summary": "<p>The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.</p> <p>The post <a…",
+      "tags": [],
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "fa02de0bf3ed1d573ed875d02f47a6f76b97697e",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "published": 1798122600.0,
+      "source": "darkreading",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "tags": [],
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "36b882b9de62b4d6653f8a087330c53f5d16e0fb",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": 1798121377.0,
+      "source": "The Hacker News",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in…",
+      "tags": [],
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "85146fb91c0115b9ac7cdd6b252ac03e6c94ad34",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": 1798121180.0,
+      "source": "The Hacker News",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office…",
+      "tags": [],
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": 1798120843.0,
+      "source": "BleepingComputer",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "tags": [],
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "bd6b6eeac87266d8bfcf36aa0f1a183bdc07f766",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "published": 1798120833.0,
+      "source": "darkreading",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "tags": [],
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "43f16e6a81425dc9ddb76ea9c5bf8280e2a1dae9",
+      "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
+      "published": 1798119000.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "The carrier didn’t ask for a PIN",
+      "tags": [],
+      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "330d95eb94a7d084100fd8bcbb16b599bcc07d7f",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "published": 1798066274.0,
+      "source": "darkreading",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "tags": [],
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "b2ee2c5edb0a4f82d2547a87692a06ce14a8cb78",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "published": 1798051778.0,
+      "source": "darkreading",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "tags": [],
+      "title": "Healthcare Gets New AI-Focused Playbooks"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "166f2de1005adfa4930321d32517ea09441334d5",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "published": 1797543007.0,
+      "source": "darkreading",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "tags": [],
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "cf5b9fac024d8cc82f4cb45d121a4233a6f31251",
+      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "published": 1797541560.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
+      "tags": [],
+      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "5647344ed0c6eaa75262b64222f5cd63d5402492",
+      "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+      "published": 1797539543.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
+      "tags": [],
+      "title": "Imagine a social network without the surveillance"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "f743e2a9e982c9859b1b37c0bffee3703b7b3d75",
+      "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "published": 1797534000.0,
+      "source": "Cisco Talos Blog",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Pour one out for our incident response friends"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
+      "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "published": 1797528900.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+      "tags": [],
+      "title": "Oracle squashes critical database bug that's been lurking since 2002"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "df60d944f6c081d30126507dcc3d3382065407a7",
+      "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "published": 1797521640.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "tags": [],
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "80edc8fbab61f8b19f74329647210f4de9b3e9b4",
+      "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+      "published": 1797520595.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "<p style=\"direction: ltr;\"><span style=\"font-size: undefined;\"><em>Trevor O'Donnal is </em></span><em>Vector Command Pod 2 Lead at Rapid7.</em></p><p><span style=\"font-size: undefined;\">When the </span><a…",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "02aab09c59176a55608955b8c648b24823b1b838",
+      "link": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+      "published": 1797519600.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
+      "tags": [],
+      "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "5d31b4a0f37aa11c5cdd5671d9f20887cdd50848",
+      "link": "https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days",
+      "published": 1797517973.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "<p style=\"direction: ltr;\"><span style=\"font-size: undefined;\">Your team may be responsible for controlling AI access, investigating suspicious activity, and fixing exposures, while the authority to approve changes sits…",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Your 2027 Security Priorities: A Plan for the First 90 Days"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "47e946e8474111da13238ae4e8660e9e8be033dc",
+      "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "published": 1797517727.0,
+      "source": "Securelist",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Threat landscape for industrial automation systems. Q3 2026"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "b0e69f87d5662700da826b3f9cf4ba295f471d43",
+      "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "published": 1797517200.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+      "tags": [],
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "771b1127b839f670344daf4f6b77e82790973902",
+      "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+      "published": 1797516000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+      "tags": [],
+      "title": "Redis Swaps Signing Key After Attack on Its Build Systems"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "f09cb753d6e00e400e902df55d78ea8444ef4751",
+      "link": "https://portswigger.net/research/response-header-injection",
+      "published": 1797515791.0,
+      "source": "PortSwigger Research",
+      "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "What damage can you do with response header injection?"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "f70f60f0ffc4619ee24d0feaf5e9964a7680216c",
+      "link": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+      "published": 1797512400.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
+      "tags": [],
+      "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "733c287799f3e71ee54746c8b19abd0ba4815b29",
+      "link": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "published": 1797416040.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+      "tags": [],
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "0d574bc68443865068ff3ef08cf75053917f18fb",
+      "link": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+      "published": 1797415200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+      "tags": [],
+      "title": "Nine in 10 Companies Report a Printer Compromise"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "e73b1b488f1e60d5a87950059d93159dfb46bda8",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "published": 1797413700.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "tags": [],
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "d523ed071b3d50eeed1c75a54e197cb01ad10c46",
+      "link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+      "published": 1797411600.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+      "tags": [],
+      "title": "Crypto Attacks Triple to Hit $9bn in Losses"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "8863e1e6f33b0b86a993e1525089ec4d8f0b4aad",
+      "link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "published": 1797409920.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Until we adopt radical transparency, the security beatings will continue",
+      "tags": [],
+      "title": "Security through obscurity is over: All software must now be open source"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "39cbf1f1454c3e314c7cff7b82a750efe6a48695",
+      "link": "https://securelist.com/python-pickle-exploitation/122317/",
+      "published": 1797408030.0,
+      "source": "Securelist",
+      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "b1aec8f624958a1152cc8fb15f2f29ffb88597b7",
+      "link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+      "published": 1797401620.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+      "tags": [],
+      "title": "Some RIPE Atlas location reports have been off the map for years"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+      "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "published": 1797393045.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+      "tags": [],
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "de2294dbf853222f91c28f832d3b8ede30d97068",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "published": 1797346808.0,
+      "source": "Unit 42",
+      "summary": "<p>Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.</p> <p>The post <a…",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "e9529022ad17adcb50bdbaebd1618377faa94103",
+      "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+      "published": 1797346800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+      "tags": [],
+      "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers"
+    },
+    {
+      "added_at": 1798151718.7877474,
+      "ai": false,
+      "id": "7c0f008a9f3d40d4577d17c1bfe36aef685b406f",
+      "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
+      "published": 1797342300.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
+      "tags": [],
+      "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe"
     }
   ],
   "posted": []
