@@ -1,7 +1,64 @@
 {
-  "generated_at": 1798204627.1341162,
-  "count": 99,
+  "generated_at": 1798238069.639404,
+  "count": 74,
   "items": [
+    {
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "summary": "Scientists warn that the current El Nino season will bring more jumbo squid to California’s coast.",
+      "source": "Schneier on Security",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "published": 1798236101.0,
+      "tags": [
+        "#opinion"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798238069.631316
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "A threat actor used a firewall from an Indonesian university to launch a WordPress campaign that scanned over 351,000 sites.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published": 1798223332.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798238069.631316
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Hackers exploited a deposit‑processing bug at Coinbase to steal a small amount of the company’s own funds; the bug was patched and customer funds were not impacted.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published": 1798219161.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798238069.631316
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer released version 6.3.4 to fix a critical pre‑authentication remote code execution flaw, but the official Docker image continues to ship the vulnerable version.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published": 1798214027.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798238069.631316
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google researchers discovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited Linux access elevate privileges to root on Debian, Ubuntu, and Kali.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "published": 1798212092.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798238069.631316
+    },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "summary": "SecurityWeek reports several overlooked incidents: a USPS cyber event, Chinese espionage targeting The Intercept, and the MOTT.ADB botnet targeting Android devices. Additional stories include RSA quantum research, Polish energy firm hacks, and an unpatched Windows SMB vulnerability.",
@@ -778,344 +835,6 @@
       "source": "GRAHAM CLULEY",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
       "published": 1798032790.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "A flaw in DNSSEC validation allowed BIND, Knot Resolver, and PowerDNS Recursor to return forged addresses for nonexistent names and mark them as authenticated. Attackers only needed a DNSSEC‑signed domain of their own to exploit the vulnerability. No traffic interception was required.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": 1798030564.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day, 71% more than the previous two weeks combined. Among them is a 14‑year‑old flaw in the TUN driver that lets an unprivileged local user read kernel memory. The fix is already in the stable kernel releases.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "published": 1798028208.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "summary": "Redis confirmed that credentials exposed in a recent breach of its development systems were used to gain unauthorized access. The company has restricted the affected access and continues to see attempts with the exposed credentials, but no additional customers are affected. Details on affected systems, timing, and perpetrators remain unknown.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": 1798027761.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Anthropic’s Offer to Fund Biology Research",
-      "summary": "Anthropic announced a proposal to fund biology research, claiming its AI models have identified potential breakthroughs by mining research papers and genomic databases. The initiative aims to accelerate discoveries in biology through AI‑driven insights.",
-      "source": "Schneier on Security",
-      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "published": 1798027260.0,
-      "tags": [
-        "#opinion"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "summary": "Hackers breached i‑entry, a customer survey system operated by Scala Communications, exposing up to 27.57 million Sompo records. The incident was reported by SecurityWeek.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "published": 1798026598.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "summary": "A Teams message from an external IT Service Desk can be a social‑engineering vector if verification is not two‑way. The scenario illustrates the risk of employees granting remote access based on unverified requests.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "published": 1798026184.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "summary": "A cluster of nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria, and Georgia served the Coruna and DarkSword exploit chains, targeting iPhone passwords, messages, and crypto wallets. The attacks were coordinated across multiple countries.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "published": 1798026077.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "summary": "Voya Financial disclosed a data breach in which attackers accessed its online portals and stole personal information of thousands of financial advisors. The breach impacted advisor data but no other customers were reported affected.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "published": 1798022405.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "summary": "An attacker re‑entered Scylla Cloud using stolen credentials that ScyllaDB had already deleted from its Jenkins build server. The services that issued the credentials still accepted them, allowing the attacker to regain access.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "published": 1798020046.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-      "summary": "The Verus‑Ethereum bridge incident involved valid notary signatures, differing parsers, and weak value checks that caused millions in losses. A signed checkpoint provided conflicting information, contributing to the financial impact.",
-      "source": "Securelist",
-      "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
-      "published": 1798020034.0,
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
-      "summary": "Ivanti has shut down its IT Service Management platform after an AI‑assisted cyber‑attack. The company pulled the service offline to protect customer data. No further details have been released.",
-      "source": "infosecurity-magazine.com",
-      "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
-      "published": 1798020000.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "summary": "Two Frenchmen have been indicted in the United States for hacking more than 60 companies under the ShinyHunters name and founding BreachForums. Prosecutors say they collected over $6.9 million in ransom and did not always destroy stolen data. The indictment was unsealed in December 2025.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "published": 1798019907.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "summary": "ServiceNow warned customers of a critical zero‑day vulnerability in its AI Platform that has been exploited in the wild. The company urged users to apply the patch immediately. The flaw could allow attackers to execute arbitrary code.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "published": 1798018457.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "summary": "The Cybersecurity and Infrastructure Security Agency (CISA) issued a call for urgent patching of a ServiceNow flaw that enables sandbox escape. The vulnerability could allow remote, unauthenticated attackers to run arbitrary code on affected instances. CISA recommends immediate remediation.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "published": 1798017749.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "summary": "Ivanti shut down all commercial cloud environments of its ITSM platform after an AI‑driven attack exposed a database of customer credentials. The platform integrates with email, login systems, and business applications. The incident prompted the company to halt operations to secure data.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "published": 1798017499.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "summary": "Voya Financial disclosed a data breach that affected thousands of financial advisors. Hackers accessed two Voya portals in October and stole personal data, including Social Security numbers. The breach impacted advisors across the organization.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "published": 1798017310.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Duke University and CMU Restrict Online Access After AI Attacks",
-      "summary": "Duke University and Carnegie Mellon University reported AI‑assisted cyber‑attacks and restricted online access to protect their systems. Both institutions took measures to mitigate potential threats. No further details were provided.",
-      "source": "infosecurity-magazine.com",
-      "link": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
-      "published": 1798017300.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Google DeepMind adds security checks between AI agents and their actions",
-      "summary": "Google DeepMind introduced a security oversight agent that reviews actions proposed by autonomous AI agents before execution. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-      "published": 1798016817.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "summary": "A dual Israeli‑Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge cryptocurrency heist. The case involves one of the largest hacks in decentralized finance history. The individual admitted to laundering the stolen funds.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "published": 1798014649.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "summary": "WhatsApp has begun rolling out hybrid post‑quantum encryption for one‑on‑one chats on mobile and the web. The upgrade pairs existing end‑to‑end encryption with quantum‑resistant methods to protect future decryption of recorded chats. Meta announced the rollout on Monday.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "published": 1798014106.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "summary": "AI-driven attacks move faster than traditional security operations can respond. Agentic attackers adapt autonomously, stressing detection and incident response. New defensive strategies are needed without overhauling existing security stacks.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-      "published": 1798013336.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "summary": "Attackers used stolen Ivanti credentials to create application secrets in Microsoft tenants and logged in with them. Replacing stolen credentials alone is insufficient because attackers had alternate access points.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "published": 1798013215.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-      "summary": "Security teams should trace data exposure by reviewing internal records before addressing unapproved AI tool usage. The article outlines questions to ask employees who pasted confidential material into a chatbot.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-      "published": 1798009210.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "summary": "Trellix patched three HX appliance vulnerabilities, but it is unclear if they were exploited before the fixes. The flaws may have been linked to zero‑day attacks.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "published": 1798008442.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
-      "summary": "GHOSTS is an open‑source framework that simulates human users within a network for training, exercises, and research. Simulated users interact with Office applications, browse the web, and connect to remote machines.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-      "published": 1798007417.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "A 90-day plan for securing enterprise AI",
-      "summary": "A 90‑day plan for securing enterprise AI covers shadow AI, data leakage, prompt injection, and AI agents. It emphasizes securing AI systems before deployment.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-      "published": 1798005630.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
-      "summary": "A survey found that more than half of organizations with AI agents experienced security incidents, yet only a quarter assigned formal responsibility. Blame is shared roughly equally between vendors and staff.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-      "published": 1798003812.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "They had backups, but 54% got only part of their data back",
-      "summary": "In a recent survey, 60% of U.S. organizations reported backup failures; 54% recovered only partial data. Recovery success fell from 73% in 2025 to 41% in 2026.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-      "published": 1798002001.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "summary": "Analysis of DNSSEC RFCs uncovered cache flaws that allow attackers to forge validated DNS responses. Major resolvers have implemented fixes to address the issue.",
-      "source": "Unit 42",
-      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "published": 1797980448.0,
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "summary": "Predictions for 2027 include increased agentic AI use, mid‑market IGA growth, SOC‑identity team collaboration, and identity platform consolidation.",
-      "source": "darkreading",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "published": 1797975016.0,
       "tags": [],
       "ai": true,
       "status": "queued",
