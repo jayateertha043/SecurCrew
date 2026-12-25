@@ -1,7 +1,73 @@
 {
-  "generated_at": 1798151718.8588955,
-  "count": 125,
+  "generated_at": 1798204627.1341162,
+  "count": 99,
   "items": [
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "summary": "SecurityWeek reports several overlooked incidents: a USPS cyber event, Chinese espionage targeting The Intercept, and the MOTT.ADB botnet targeting Android devices. Additional stories include RSA quantum research, Polish energy firm hacks, and an unpatched Windows SMB vulnerability.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "published": 1798202026.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Lazarus Group released a new BLINDINGCAN backdoor targeting a Japanese machine in November 2026. The code is rewritten, uses X25519 key agreement, ChaCha20 encryption, and LZMA compression.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "published": 1798192861.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "Abhinav Agarwal discovered three methods to bypass client certificate authentication in wolfSSL. The flaws were patched before any CVE was assigned.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "published": 1798190138.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS allowed nearby attackers to impersonate an iPhone and force AirDrop PDFs to open automatically. Apple fixed the issue in iOS 27.3.1, identified as CVE-2026-114015.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published": 1798181614.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "An Eclipse Adoptium bot account used a leaked signing key to alter the Temurin 17 marketplace download URL for a few minutes. The listing was signed with the project's key, but the URL pointed to an external host.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "published": 1798178978.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Google researchers found a backdoor in Debian's anacron package (versions 2.3-46 to 2.3-53) that could run a preselected root‑privileged payload. The modification was introduced in December 2025.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "published": 1798177588.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798204627.1254776
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
@@ -1045,39 +1111,6 @@
       "ts": 1798031917.622782
     },
     {
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "summary": "Article advises readers to scrutinize the source of sensational AI claims before accepting them.",
-      "source": "www.theregister.com - Articles",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-      "published": 1797979680.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "summary": "Sompo Japan Insurance reported a cyber incident that may have exposed up to 27.57 million customer records.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "published": 1797978726.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "summary": "Two French nationals are indicted for alleged roles in ShinyHunters extortion schemes and operating BreachForums marketplace.",
-      "source": "darkreading",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "published": 1797978475.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
       "title": "Identity Security 2027: Four Predictions and Recommendations",
       "summary": "Predictions for 2027 include increased agentic AI use, mid‑market IGA growth, SOC‑identity team collaboration, and identity platform consolidation.",
       "source": "darkreading",
@@ -1087,342 +1120,6 @@
       "ai": true,
       "status": "queued",
       "ts": 1798065602.7106144
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "summary": "Dicker Data confirmed hackers accessed its Microsoft Cloud Solution Provider management environments, affecting multiple tenant accounts.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "published": 1797974712.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-      "summary": "Report discusses how AI agents are speeding up state-targeted cyberattacks and questions their effectiveness.",
-      "source": "CyberScoop",
-      "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-      "published": 1797968602.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "summary": "Researchers chained a path traversal flaw with other vulnerabilities in Google Messages to achieve remote code execution without user interaction.",
-      "source": "darkreading",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "published": 1797967326.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "summary": "Guitar Center notified that 4.3 million payment card records were compromised in a November 27 e‑commerce breach, many cards already expired.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "published": 1797965460.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "summary": "German authorities suspect a teenager operated the Prime Market darkweb drug platform, which was built using AI agents.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "published": 1797965458.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "summary": "FTC filed a lawsuit against Roblox claiming its chat features failed to safeguard children from online predators.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "published": 1797963240.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-      "summary": "USPS confirmed a cyberattack and maintained operations after The Cabal extortion group claimed to have stolen internal databases and user records.",
-      "source": "CyberScoop",
-      "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-      "published": 1797961770.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "summary": "W3C was breached through its public HTML validator. The attacker accessed hashed account passwords and the organization reset all passwords after a 32‑hour intrusion.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "published": 1797961361.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "summary": "The UK Labour Party confirmed that personal data of members and supporters was accessed during a cyber incident.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/uk-labor-party-data-breach",
-      "published": 1797961140.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "summary": "The Demon Cookies phishing kit enables Microsoft 365 account takeover even with MFA by acting as an adversary‑in‑the‑middle. It was disguised as an Adobe Sign request.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "published": 1797960680.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
-      "summary": "Rapid7 identified three CVEs in ScanWorkX: unauthenticated deserialization leading to RCE, arbitrary file write, and directory read.",
-      "source": "Rapid7 Cybersecurity Blog",
-      "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
-      "published": 1797959876.0,
-      "tags": [
-        "#vulnerability"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-      "summary": "Apple released iPhone patches that address multiple flaws, including the MobileBackup zero‑day suspected in targeted spyware attacks.",
-      "source": "CyberScoop",
-      "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-      "published": 1797959177.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "summary": "Hackers accessed internal systems of Yazio, exposing names, email addresses, and nutrition and fitness profile data for 26.5 million users.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "published": 1797957231.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "summary": "Vercel removed 9,100 malicious AI skills that delivered Windows malware designed to steal browser data, cryptocurrency wallets, and gaming sessions.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "published": 1797957128.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "summary": "UK Prime Minister Andy Burnham urged ministers to accelerate cyber defense measures in response to growing AI‑driven threats.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "published": 1797956400.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "What if your data analytics agent can learn in between requests?",
-      "summary": "GitHub blog explores a self‑improving analytics agent that can learn between requests, enhancing data analysis capabilities.",
-      "source": "The GitHub Blog",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "published": 1797955200.0,
-      "tags": [
-        "#appsec"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-      "summary": "Ivanti took its ITSM cloud offline after an automated attack using AI tools; the company has not set a restoration date.",
-      "source": "CyberScoop",
-      "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-      "published": 1797954365.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "summary": "USPS confirmed a cybersecurity incident after the extortion group The Cabal claimed to have stolen customer, employee, and financial data. The agency is investigating and responding to the breach.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "published": 1797953807.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-      "summary": "USPS discovered suspicious activity on its servers, investigated, contained, and remediated the activity in its systems.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "published": 1797953400.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
-      "summary": "A card skimmer moved stolen card data over WebRTC channels, bypassing request logs and content security policy rules.",
-      "source": "infosecurity-magazine.com",
-      "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
-      "published": 1797951600.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "A supply‑chain attack on the PyMilvus Python SDK shipped a credential‑stealing component via its release pipeline, targeting cloud and AI developers.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "published": 1797951218.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
-      "summary": "The founder of the Archetyp dark‑web drug market was sentenced to nine years in German prison and ordered to forfeit €176 million in proceeds.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-      "published": 1797950927.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Abstract introduces real-time detection and response for AI-driven threats",
-      "summary": "Abstract launched Agentic Detection and Response, a real‑time solution that detects and stops AI‑driven attacks while integrating with existing security tools.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
-      "published": 1797950050.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Game Over: Continue?",
-      "summary": "The article discusses how vulnerability discovery is inexpensive, but determining which bugs matter remains costly.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/game-over-continue/",
-      "published": 1797949800.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "XSS golfing with AI",
-      "summary": "The post shows how AI can generate new XSS payloads that call functions without parentheses, then golf the results to minimal length.",
-      "source": "PortSwigger Research",
-      "link": "https://portswigger.net/research/xss-golfing-with-ai",
-      "published": 1797947703.0,
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
-      "summary": "Attackers accessed Yodeck’s cloud infrastructure and pushed malicious widgets to customers’ digital signage players, causing blank displays or unexpected behavior.",
-      "source": "Help Net Security",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
-      "published": 1797947291.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "summary": "OpenAI’s GPT‑6.2 Cyber can reverse‑engineer compiled software and firmware to find vulnerabilities, build exploits, and create patches without source code.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "published": 1797947249.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "summary": "Australia attributes recent cyberattacks to criminal groups, not state actors. The attacks disrupted Woolworths, causing suspension of online shopping and deliveries.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "published": 1797946426.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1797979786.522696
-    },
-    {
-      "title": "What is attack surface management (ASM)?",
-      "summary": "Attack surface management involves continuously monitoring and managing an organization’s evolving attack surface to maintain effective defenses.",
-      "source": "EsetBlog",
-      "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
-      "published": 1797933095.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798031917.622782
     }
   ]
 }
