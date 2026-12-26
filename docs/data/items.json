@@ -1,7 +1,53 @@
 {
-  "generated_at": 1798238069.639404,
-  "count": 74,
+  "generated_at": 1798288671.9664228,
+  "count": 53,
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi disclosed unauthorized access on December 10, 2026, exposing card data from about 42,000 transactions, including some CVVs, after attackers harvested sensitive payment transaction data from a limited number of customers.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published": 1798274864.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798288671.957439
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian retailer Supré reported that a WebRTC skimmer on its checkout page from November 10 to December 24, 2026, may have stolen credit card information from more than 32,000 customers.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "published": 1798267571.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798288671.957439
+    },
+    {
+      "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
+      "summary": "Intigriti’s Bug Bytes issue #243 highlighted several vulnerabilities, including a pre‑auth RCE in IIS via a single GET request, platform‑wide XSS from CDN features, a 0‑click AirDrop chain exploiting a TLS bug, and a $31,337 reward for a Gemini chat title bug.",
+      "source": "Intigriti",
+      "link": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+      "published": 1798243200.0,
+      "tags": [
+        "#bugbounty"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798288671.957439
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "summary": "INTERPOL’s Operation HAECHI‑VII identified 5,760 suspects and seized roughly $142 million in assets, targeting cyber‑enabled financial fraud such as voice phishing and romance scams between July and November 2026.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "published": 1798236654.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798288671.957439
+    },
     {
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "summary": "Scientists warn that the current El Nino season will bring more jumbo squid to California’s coast.",
@@ -545,87 +591,6 @@
       "ts": 1798151718.7877474
     },
     {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "summary": "MoneyGram agreed to a $5 million settlement with New York's Department of Financial Services after a 2024 cyberattack, citing compliance issues before the breach and resolving the lawsuit.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "published": 1798061100.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "summary": "Casio confirmed that a breach at third‑party provider Yotpo exposed 1.35 million customer records, involving personal data of Casio customers and prompting an investigation into the exposure extent.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": 1798059389.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "summary": "Australian federal agencies temporarily shut down online services during Christmas and New Year holidays to reduce hacking risk, a precautionary cybersecurity measure with services resuming after the holidays.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "published": 1798057162.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "summary": "Carnegie Mellon and Duke University faced AI‑assisted cyberattacks, prompting major security overhauls and highlighting the need for stronger defenses in higher education.",
-      "source": "darkreading",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "published": 1798056016.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "summary": "The City of Omaha confirmed a ransomware attack that compromised data of nearly 500,000 residents, prompting a cyber emergency declaration and mirroring similar incidents nationwide.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "published": 1798056000.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "summary": "Anthropic released an updated OSS Scanner, noting that maintainers patched 21,337 vulnerabilities identified by the tool; the scanner has issued 85,077 reports since October 2026 with a median fix time of 6.6 days.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "published": 1798054576.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Smashing Security podcast #498: Christmas special 2026",
-      "summary": "Podcast episode #498 is a Christmas special marking the show's 10th anniversary, featuring recent cybersecurity news, a festive quiz, and themed segments including a holiday-themed 'Twelve Days of Christmas.'",
-      "source": "GRAHAM CLULEY",
-      "link": "https://grahamcluley.com/smashing-security-podcast-498/",
-      "published": 1798053337.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
       "title": "Healthcare Gets New AI-Focused Playbooks",
       "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
       "source": "darkreading",
@@ -635,210 +600,6 @@
       "ai": false,
       "status": "queued",
       "ts": 1798151718.7877474
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "summary": "The World Wide Web Consortium disclosed a breach exposing account credentials, internal data, emails, documents, and source code, and responded by resetting all account passwords.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": 1798050794.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "House leaders press financial industry on quantum-era encryption",
-      "summary": "House Financial Services and Intelligence committee leaders urged 48 banking and digital asset groups to accelerate post‑quantum encryption adoption, calling for a 'cryptographic sprint' to prepare for quantum threats.",
-      "source": "CyberScoop",
-      "link": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
-      "published": 1798049710.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "summary": "Third‑party scripts used by DigiCert and Barnes & Noble were hijacked, injecting malicious code that captured payment card data from DigiCert’s checkout page. The attack compromised customer card information during checkout.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": 1798047649.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "summary": "The SyncPress campaign combines credential‑stealing malware, ClickFix attacks, and payment skimming to target WordPress administrators, visitors, and shoppers. It exploits compromised admin accounts to harvest credentials and payment data.",
-      "source": "darkreading",
-      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "published": 1798045531.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-      "summary": "Palo Alto Networks announced the acquisition of Terra Security, an offensive AI security startup. The deal adds software that simulates adversary attacks to identify vulnerabilities faster than manual testing.",
-      "source": "CyberScoop",
-      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-      "published": 1798044931.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "summary": "Researchers identified WA Sync malware that targets small and medium businesses in Southeast Asia. The malware steals WhatsApp Web sessions, browser cookies, and saved passwords, enabling attackers to take over corporate WhatsApp accounts and send fraudulent invoices.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": 1798044651.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "summary": "Fidelity International’s UK arm reported a data breach, joining Hargreaves Lansdown and AJ Bell amid a series of cyber incidents affecting U.K. investment platforms before Christmas.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "published": 1798043400.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "summary": "A critical vulnerability (CVE‑2026‑155101) in MongoDB Ops Manager allows unauthenticated attackers to reset the password of any local user, including the Global Owner. The flaw affects installations that enable new user registration by default.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": 1798042140.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "summary": "Grafana Labs patched a critical SQL expression vulnerability that could crash the server or allow arbitrary code execution. The flaw is reachable by any user with the Viewer role or unauthenticated visitors.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "published": 1798040605.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "summary": "A Russian‑language operator used an AI‑powered penetration testing tool to compromise five gaming and software download sites, replacing legitimate downloads with malware that grants remote access to infected Windows machines.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "published": 1798039746.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "summary": "Chinese national Su Yuanmiao, suspected leader of a Southeast Asian scam operation, was extradited from Japan to the United States to face federal charges.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "published": 1798039200.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "summary": "Eclypsium’s InfraTrust report highlights attacks on network appliances from Fortinet, F5, Cisco, and Palo Alto Networks. The report notes that threat actors increasingly use AI agents to exploit vulnerabilities in these devices.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": 1798038010.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
-      "summary": "MOTT botnet discovered targeting Android phones and TV boxes that were left exposed. Attackers use an open server to control infected devices across 83 countries.",
-      "source": "infosecurity-magazine.com",
-      "link": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
-      "published": 1798038000.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "summary": "Cegid reports a security issue affecting two services. Hackers tested bank accounts after the breach. Investigation ongoing.",
-      "source": "The Record from Recorded Future News",
-      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "published": 1798036380.0,
-      "tags": [
-        "#news"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-      "summary": "CISA mandates agencies to patch a critical ServiceNow flaw by December 25 and verify if attackers accessed systems.",
-      "source": "infosecurity-magazine.com",
-      "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
-      "published": 1798034400.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "summary": "itch.io disclosed a breach that exposed account data from before April 2015 and source code from an older server. Early users impacted.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": 1798034079.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "summary": "Attackers used AI to target over 130 aerospace and defense organizations, including suppliers and manufacturers, across the US and Europe.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "published": 1798033792.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
-    },
-    {
-      "title": "The job interview that led to Binance’s $6.3 billion crypto heist",
-      "summary": "A fake interview at Binance was used by North Korean hackers to gain credentials, enabling a $6.3 billion theft from the exchange.",
-      "source": "GRAHAM CLULEY",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
-      "published": 1798032790.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798065602.7106144
     }
   ]
 }
