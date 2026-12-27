@@ -1,7 +1,40 @@
 {
-  "generated_at": 1798375811.665888,
-  "count": 18,
+  "generated_at": 1798408661.1050391,
+  "count": 15,
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.\nPersonal information, bank account details, and partial payment card data may have been exposed.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": 1798389659.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798408661.0942535
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "summary": "Rogers Communications warned customers of a data breach after attackers accessed an internal system.\nThe breach involved customer information used for internet and TV services.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": 1798385866.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798408661.0942535
+    },
+    {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "summary": "Former Microsoft tester Alan Morris discusses bugs that delayed Windows printing fixes.\nIssues included overflowing printer labs and a 50‑day wait for problems to surface.",
+      "source": "www.theregister.com - Articles",
+      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "published": 1798381680.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798408661.0942535
+    },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "summary": "Orlando Health reports IT systems were taken offline after an AI‑powered ARTEX cyberattack disrupted operations. The attack forced the organization to suspend services to mitigate damage. No patient data breach confirmed.",
@@ -137,72 +170,6 @@
       "ai": true,
       "status": "queued",
       "ts": 1798238069.631316
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "summary": "SecurityWeek reports several overlooked incidents: a USPS cyber event, Chinese espionage targeting The Intercept, and the MOTT.ADB botnet targeting Android devices. Additional stories include RSA quantum research, Polish energy firm hacks, and an unpatched Windows SMB vulnerability.",
-      "source": "SecurityWeek",
-      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "published": 1798202026.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "summary": "Lazarus Group released a new BLINDINGCAN backdoor targeting a Japanese machine in November 2026. The code is rewritten, uses X25519 key agreement, ChaCha20 encryption, and LZMA compression.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "published": 1798192861.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "summary": "Abhinav Agarwal discovered three methods to bypass client certificate authentication in wolfSSL. The flaws were patched before any CVE was assigned.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "published": 1798190138.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS allowed nearby attackers to impersonate an iPhone and force AirDrop PDFs to open automatically. Apple fixed the issue in iOS 27.3.1, identified as CVE-2026-114015.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "published": 1798181614.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "summary": "An Eclipse Adoptium bot account used a leaked signing key to alter the Temurin 17 marketplace download URL for a few minutes. The listing was signed with the project's key, but the URL pointed to an external host.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "published": 1798178978.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "summary": "Google researchers found a backdoor in Debian's anacron package (versions 2.3-46 to 2.3-53) that could run a preselected root‑privileged payload. The modification was introduced in December 2025.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "published": 1798177588.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798204627.1254776
     }
   ]
 }
