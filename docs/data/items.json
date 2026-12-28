@@ -1,7 +1,305 @@
 {
-  "generated_at": 1798408661.1050391,
-  "count": 15,
+  "generated_at": 1798473044.8950796,
+  "count": 32,
   "items": [
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Mistral AI notified customers of a breach after attackers accessed Vibe sandboxes in early November. Users were advised to rotate credentials.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": 1798472722.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "summary": "Anthropic disabled a device‑fingerprinting mechanism in Claude Desktop following a privacy backlash. The mechanism, called Umber Finch, was found to collect extensive data.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": 1798471434.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Abuse with RMMs: The Needle in a Haystack",
+      "summary": "Attackers exploit legitimate RMM tools such as ScreenConnect and AnyDesk to deploy malware. Defenders can hunt for malicious RMM abuse.",
+      "source": "Unit 42",
+      "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "published": 1798470014.0,
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "summary": "A French law firm with clients including Telegram founder Pavel Durov and former President Nicolas Sarkozy confirmed a ransomware attack. A ransomware group claimed responsibility.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "published": 1798469100.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "summary": "Microsoft will disable SMTP basic authentication for Exchange Online by default in late January 2027. The change will affect Exchange Online customers.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": 1798468758.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "summary": "AI‑enabled cyberattacks have become a reality in 2026, making patching an overnight emergency, according to a former FBI cyber official.",
+      "source": "www.theregister.com - Articles",
+      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "published": 1798466460.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "summary": "Microsoft Teams now allows administrators to block custom file extensions associated with security threats. The feature helps meet company security requirements.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": 1798464536.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "summary": "A cyberattack on Krakow city hall disrupted municipal services, including parking payments, document issuance, and public transportation access.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "published": 1798462800.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "summary": "Academic publisher Springer Nature took some systems offline after detecting a cyberattack on Christmas Eve. The company is investigating the incident.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "published": 1798460621.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "summary": "Mistral AI disclosed that an intruder accessed Vibe sandboxes in early November, potentially exposing customer source code, files, and session histories.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "published": 1798460122.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Backdoor in Debian Linux",
+      "summary": "Google discovered a backdoor in Debian's anacron package (versions 2.3-46 to 2.3-53). The backdoor allows execution of a 4KB root payload matching a specific SHA‑256 hash. The exact payload is unknown but likely a stager for additional code.",
+      "source": "Schneier on Security",
+      "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "published": 1798459421.0,
+      "tags": [
+        "#opinion"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "summary": "Kaspersky examined malware C2 communication methods, including proxies, beaconing, LOLC2, and dead‑drop resolvers. The report explains how these techniques are used in real attacks and how to detect them with KATA.",
+      "source": "Securelist",
+      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": 1798455616.0,
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "summary": "Vodafone reported that limited customer data was accessed during a cyberattack. Affected users were notified via email. The incident was covered by SecurityWeek.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "published": 1798451843.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "summary": "A breach caused a global outage of Blackboard’s learning platform, affecting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, as well as the US government cloud. SecurityWeek reported the incident.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "published": 1798448693.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands, citing large‑scale privacy breaches from built‑in cameras. The decision was reported by SecurityWeek.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "published": 1798444208.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "summary": "PaperCut warned that its NG/MF zero‑day vulnerabilities are being exploited in AI‑assisted attacks. The company recommends disconnecting affected servers from the internet until patches are released on December 28. SecurityWeek reported the advisory.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "published": 1798442829.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "summary": "Pathbreak released the open‑source tool pathbreak‑audit to identify AWS IAM roles and users with excessive permissions. The tool ranks risks by severity and suggests least‑privilege changes to mitigate them.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+      "published": 1798439417.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "summary": "A survey by Ory found that organizations granting AI agents human‑level or higher permissions are more than twice as likely to lack key security controls. 51% of such organizations reported missing at least one of five essential controls.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+      "published": 1798437646.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "summary": "A critical flaw in Cacti versions 1.2.0 through 1.2.31 allows unauthenticated users to create a permanent administrator account when nginx forwards requests to PHP‑FPM without file existence checks. The vulnerability was disclosed on the Cacti GitHub advisory.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "published": 1798436815.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "summary": "Rogers disclosed a second data breach in 2026, in which hackers accessed an internal system storing data for internet and TV customers in three Canadian provinces. The breach was reported by SecurityWeek.",
+      "source": "SecurityWeek",
+      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "published": 1798436468.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "summary": "CISOs discuss AI governance, vulnerability prioritization, industrial cybersecurity, and the expanding responsibilities of security leaders. They share strategies for addressing security challenges across various industries.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+      "published": 1798435831.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "summary": "Companies deleting legacy data for cost savings often lose critical information needed for AI projects. Leaders report rework and unexpected expenses after realizing the data was required.",
+      "source": "Help Net Security",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+      "published": 1798434031.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "summary": "An attacker accessed limited Mistral AI Vibe sandboxes in November, exposing customer source code and confidential files. Mistral AI notified affected customers and the breach remains unresolved.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "published": 1798432496.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "summary": "A critical vulnerability in Apache ActiveMQ Classic allows unauthenticated remote code execution on brokers with WebSocket connectors enabled. Fixed releases 5.19.13 and 6.4.1 are available.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "published": 1798431380.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "summary": "HaloPSA servers were compromised via a no-login exploit chain, enabling attackers to execute code. The platform was taken offline pending investigation.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "published": 1798429764.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "summary": "A vulnerability in Vim allows execution of OS commands when opening a crafted file, bypassing strict modeline checks. Patch 9.2.1608 addresses the issue.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "published": 1798427069.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798473044.8884583
+    },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.\nPersonal information, bank account details, and partial payment card data may have been exposed.",
@@ -67,109 +365,6 @@
       "ai": true,
       "status": "queued",
       "ts": 1798320653.4111054
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "summary": "Italian payments group Nexi disclosed unauthorized access on December 10, 2026, exposing card data from about 42,000 transactions, including some CVVs, after attackers harvested sensitive payment transaction data from a limited number of customers.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "published": 1798274864.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798288671.957439
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian retailer Supré reported that a WebRTC skimmer on its checkout page from November 10 to December 24, 2026, may have stolen credit card information from more than 32,000 customers.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "published": 1798267571.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798288671.957439
-    },
-    {
-      "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
-      "summary": "Intigriti’s Bug Bytes issue #243 highlighted several vulnerabilities, including a pre‑auth RCE in IIS via a single GET request, platform‑wide XSS from CDN features, a 0‑click AirDrop chain exploiting a TLS bug, and a $31,337 reward for a Gemini chat title bug.",
-      "source": "Intigriti",
-      "link": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
-      "published": 1798243200.0,
-      "tags": [
-        "#bugbounty"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798288671.957439
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "INTERPOL’s Operation HAECHI‑VII identified 5,760 suspects and seized roughly $142 million in assets, targeting cyber‑enabled financial fraud such as voice phishing and romance scams between July and November 2026.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "published": 1798236654.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798288671.957439
-    },
-    {
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "summary": "Scientists warn that the current El Nino season will bring more jumbo squid to California’s coast.",
-      "source": "Schneier on Security",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "published": 1798236101.0,
-      "tags": [
-        "#opinion"
-      ],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798238069.631316
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "A threat actor used a firewall from an Indonesian university to launch a WordPress campaign that scanned over 351,000 sites.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "published": 1798223332.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798238069.631316
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Hackers exploited a deposit‑processing bug at Coinbase to steal a small amount of the company’s own funds; the bug was patched and customer funds were not impacted.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "published": 1798219161.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798238069.631316
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer released version 6.3.4 to fix a critical pre‑authentication remote code execution flaw, but the official Docker image continues to ship the vulnerable version.",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "published": 1798214027.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798238069.631316
-    },
-    {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "summary": "Google researchers discovered a year‑old backdoor in Debian’s Anacron packages that could let attackers with limited Linux access elevate privileges to root on Debian, Ubuntu, and Kali.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "published": 1798212092.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798238069.631316
     }
   ]
 }
