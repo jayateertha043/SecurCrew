@@ -1,7 +1,193 @@
 {
-  "generated_at": 1798555536.9599514,
-  "count": 82,
+  "generated_at": 1798586044.622969,
+  "count": 95,
   "items": [
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "summary": "Wyoming declared a state of emergency after a series of cyberattacks targeting state websites and infrastructure. The attacks were separate but similar in style.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "published": 1798579140.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven vulnerabilities. Some of the flaws were exploited in attacks on internet‑exposed servers.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "published": 1798576605.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "summary": "Sony announced that PlayStation customer data could be used to train AI models, following a September privacy policy change. The notification came months after the policy update.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/playstation-privacy-policy-ai",
+      "published": 1798573500.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical remote code execution vulnerability (CVE‑2026‑81735) in ByteDance's UI‑TARS AI agent is being actively exploited. Attackers can execute commands without authentication.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": 1798571852.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "summary": "Google disclosed that attackers stole copies of Gemini 4 Hydrogen and Gemini 4 Carbon code during a holiday heist. The breach involved a testing environment accessed via a credential flaw.",
+      "source": "CyberScoop",
+      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "published": 1798565826.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "summary": "Anthropic removed an encrypted fingerprinting feature from its Claude desktop app after privacy concerns. The company deleted the data collected by the feature.",
+      "source": "CyberScoop",
+      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "published": 1798565659.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "summary": "Two university students in Vienna gained control of a second‑hand Starlink dish and earned a $100,000 bug bounty from SpaceX. They exploited a vulnerability in the satellite terminal’s operating system.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/starlink-hack-vienna-students",
+      "published": 1798562700.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "summary": "Wyoming declared a state of emergency following multiple cyberattacks, including a recent hit on government systems. The emergency declaration followed a flood of intrusions.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": 1798561963.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "summary": "Google confirmed that attackers stole Gemini 4 Hydrogen and Gemini 4 Carbon code during a Christmas cyberattack. The breach exploited an employee credential vulnerability in a testing environment.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": 1798560708.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "summary": "Anthropic removed a hidden fingerprinting module from its Claude desktop app and plans to remove similar code from Android and iOS apps. The module was part of a fraud prevention test on a small percentage of accounts.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": 1798560705.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "summary": "netcup customers must power cycle VMs to apply fix for a high‑severity QEMU flaw. The flaw lets an admin inside a VM run code on the host. Rebooting from inside the server is insufficient.",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": 1798560473.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "Co‑creator of bcrypt discusses crypto coding, honeypots, AI agent security, and Google Safe Browsing in a GitHub Blog post. The article also touches on hackathon origins and cybersecurity EDM.",
+      "source": "The GitHub Blog",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published": 1798560000.0,
+      "tags": [
+        "#appsec"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "summary": "Google reports an attacker exploited a credential vulnerability to steal copies of Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment. The breach involved a Google employee credential.",
+      "source": "The Record from Recorded Future News",
+      "link": "https://therecord.media/google-gemini-cyberattack-ai",
+      "published": 1798559100.0,
+      "tags": [
+        "#news"
+      ],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "summary": "Citrix warns that a breach of its cloud service for managing work devices compromised stored credentials, keys, and certificates. Customers should replace all affected credentials.",
+      "source": "CyberScoop",
+      "link": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "published": 1798558499.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "summary": "Google confirmed a breach where threat actors stole code from two Gemini AI models in a cloud testing environment. The incident involved unauthorized access to the models.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "published": 1798556416.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "summary": "Anthropic removed the device‑fingerprinting mechanism from Claude Desktop and is deleting all data collected during the test. The collector was used on less than 10% of users.",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "published": 1798555390.0,
+      "tags": [],
+      "ai": true,
+      "status": "queued",
+      "ts": 1798586044.6167
+    },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       "summary": "AI adoption expands enterprise attack surface.\nInsecure MCP servers and over‑privileged agents create vulnerabilities.\nEarly action can mitigate these risks.",
@@ -900,39 +1086,6 @@
       "ai": true,
       "status": "queued",
       "ts": 1798473044.8884583
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.\nPersonal information, bank account details, and partial payment card data may have been exposed.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": 1798389659.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798408661.0942535
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "summary": "Rogers Communications warned customers of a data breach after attackers accessed an internal system.\nThe breach involved customer information used for internet and TV services.",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": 1798385866.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798408661.0942535
-    },
-    {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "summary": "Former Microsoft tester Alan Morris discusses bugs that delayed Windows printing fixes.\nIssues included overflowing printer labs and a 50‑day wait for problems to surface.",
-      "source": "www.theregister.com - Articles",
-      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "published": 1798381680.0,
-      "tags": [],
-      "ai": true,
-      "status": "queued",
-      "ts": 1798408661.0942535
     }
   ]
 }

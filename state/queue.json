@@ -1,521 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "7159ae83f9f0dffced04904f331b51044ec51924",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": 1798389659.0,
-      "source": "BleepingComputer",
-      "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.\nPersonal information, bank account details, and partial payment card data may have been exposed.",
-      "tags": [],
-      "title": "Vodafone data breach exposes banking details of some UK customers"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "5b681e89c940f6872b4667a3c2219f7ae772066c",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": 1798385866.0,
-      "source": "BleepingComputer",
-      "summary": "Rogers Communications warned customers of a data breach after attackers accessed an internal system.\nThe breach involved customer information used for internet and TV services.",
-      "tags": [],
-      "title": "Rogers warns of data breach impacting internet and TV customers"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "ffb71331a181b5b5f82abe3ae7564beabfab9dbf",
-      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "published": 1798381680.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "Former Microsoft tester Alan Morris discusses bugs that delayed Windows printing fixes.\nIssues included overflowing printer labs and a 50‑day wait for problems to surface.",
-      "tags": [],
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "d01a38becf658f0f5cf5337e15bb314b6782913a",
-      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "published": 1797624716.0,
-      "source": "darkreading",
-      "summary": "Security leaders are accelerating post‑quantum cryptography migration due to emerging cryptographic weaknesses.\nFast transitions risk operational disruptions if not carefully managed.",
-      "tags": [],
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "55d125d93b23d25c4f0adba44c65645e5a44571a",
-      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "published": 1796940104.0,
-      "source": "The GitHub Blog",
-      "summary": "GitHub completed its review of the May 2026 security incident.\nThe post outlines the root cause, impact, and changes being implemented.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Update on the May 2026 GitHub security incident"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "dd1a2b99b743b7ea16d756dd8e5a876209b81308",
-      "link": "https://grahamcluley.com/smashing-security-podcast-496/",
-      "published": 1796900517.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "The Smashing Security podcast examines a router maker that compromised its own customers.\nIt also discusses cryptography terminology and potential vulnerabilities.",
-      "tags": [],
-      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "b9bd5c62ea7cb5911313636f62ca612ea857d8cb",
-      "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-      "published": 1796889600.0,
-      "source": "Project Zero",
-      "summary": "The author audits compression libraries such as zlib, using manual and LLM‑assisted testing.\nThe goal is to verify assumptions and uncover hidden vulnerabilities.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "b25cf17518b7f3a5c4439cc0c529a898ebeb258b",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "published": 1796866601.0,
-      "source": "The GitHub Blog",
-      "summary": "GitHub reported five incidents in November 2026 that degraded performance across its services.\nThe availability report details the impact and resolution steps.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "GitHub availability report: November 2026"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "151c951ed8f922ffa5649e77016e20d46a8fef90",
-      "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-      "published": 1796862139.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Cisco Talos tracks CVE‑2026‑142748 (NemesIIS) and CVE‑2026‑145705 (IIS2Bleed), disclosed and patched by Microsoft on December 8, 2026.\nBoth vulnerabilities affect Microsoft .NET Framework components.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "922c40de23a803f3351fee442b0ddf516c80ba93",
-      "link": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
-      "published": 1796813097.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Microsoft issued an advisory for CVE‑2026‑142748, a critical code‑injection vulnerability in ASP.NET.\nThe CVSS score is 9.8, and unauthenticated attackers can send crafted HTTP requests to trigger remote code execution.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "c5599644421883df76515a3f1b22650dce0b2d79",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "published": 1794970324.0,
-      "source": "Krebs on Security",
-      "summary": "Attackers exploited a vulnerability in Optimizely to inject malware into at least 178 high‑traffic sites, including BBC, CNN, Equifax, and Ledger, over the past 24 hours.",
-      "tags": [],
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "1838248a60d9044040f647fbae585a096108889a",
-      "link": "https://projectzero.google/2026/11/disclosure-policy.html",
-      "published": 1794556800.0,
-      "source": "Project Zero",
-      "summary": "Project Zero’s 90+30 disclosure policy gives vendors 90 days to patch vulnerabilities plus 30 days for rollout, but AI‑assisted discovery is changing the threat landscape.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "Policy and Disclosure: 2026 Edition"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "8cdc4a0f74c83bb256d98b7cb3f31c2e65c9d9c3",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "published": 1794420361.0,
-      "source": "Krebs on Security",
-      "summary": "Qilin, a prolific ransomware affiliate program, has targeted over 365 organizations in three months; its administrator is a 36‑year‑old man from St. Petersburg, Russia.",
-      "tags": [],
-      "title": "Who Runs the Ransomware Group Qilin?"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "cca2595a4842309021f45cd1622694cd9071760d",
-      "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
-      "published": 1794407161.0,
-      "source": "PortSwigger Research",
-      "summary": "Content Security Policy can fail when a domain is whitelisted, allowing attackers to steal credentials via HTML injection that bypasses CSP protections.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Blind trust: stealing credentials through CSP"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "9364f9baac682a403f1c97475f193825c3bbc7d9",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "published": 1794347703.0,
-      "source": "Krebs on Security",
-      "summary": "Microsoft released a Patch Tuesday update fixing almost 1,100 vulnerabilities, including 63 critical flaws and a zero‑day in Outlook, alongside updates from Adobe, Apple, Google, and Mozilla.",
-      "tags": [],
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "9ad18cf8e21e4bbb8cb1d87af789a69a68131b46",
-      "link": "https://www.intigriti.com/blog/business-insights/what-a-live-hacking-event-with-intigriti-can-do",
-      "published": 1794268800.0,
-      "source": "Intigriti",
-      "summary": "Intigriti hosts live hacking events where selected ethical hackers target a company’s systems, and conference events that bring hackers to industry gatherings to test security.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "16f17e0f718480e7d3328f05399de3da4fce6e90",
-      "link": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
-      "published": 1793913598.0,
-      "source": "watchTowr Labs",
-      "summary": "Barracuda Email Security Gateway suffers two remote‑root RCE vulnerabilities (CVE‑2026‑116606 and CVE‑2026‑111560) that could allow attackers to gain full system access.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "49bf8b366c47018c1d1bdf4296ebe734f0161304",
-      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "published": 1793853377.0,
-      "source": "Krebs on Security",
-      "summary": "White House staff use residential proxy services that expose their IP addresses for rent; one service is operated by a Russian company linked to past election cyberattacks.",
-      "tags": [],
-      "title": "Want to Rent an Internet Address at the White House?"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "8c3b50d164d98c781c40f207a1cf560dec425d1d",
-      "link": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
-      "published": 1793805149.0,
-      "source": "PortSwigger Research",
-      "summary": "A new scan check demonstrates that a single prompt can elevate HTTP header injection into a CRLF‑desync attack, redirecting users to malicious sites.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Making HTTP header injection critical with one prompt"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "967a6a914dcf3b177071647af43573947c7fd18b",
-      "link": "https://www.intigriti.com/blog/business-insights/the-ai-pentesting-wave-pay-for-effort-vs-pay-for-impact",
-      "published": 1793750400.0,
-      "source": "Intigriti",
-      "summary": "AI‑driven pentesting is not a replacement for bug bounty programs; it complements human expertise but does not fully substitute manual testing.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "The AI Pentesting wave. Pay for effort vs pay for impact."
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "f2444df018d924bc0af531fbd7b0048d1f345052",
-      "link": "https://www.intigriti.com/blog/news/php2shell-revisited-real-world-risk",
-      "published": 1793577600.0,
-      "source": "Intigriti",
-      "summary": "PHP2Shell vulnerability prompted global organizations to inventory PHP assets. Intigriti’s data emphasizes patching as the primary mitigation. The 9.2 severity score indicates potential impact, not guaranteed exploitation.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "PHP2Shell revisited: What Intigriti’s insights tell us about real-world risk"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "8a8c85f07fb323844a6aec62f5ba1df27af7b2bb",
-      "link": "https://portswigger.net/research/introducing-http-anomaly-rank",
-      "published": 1762872113.0,
-      "source": "PortSwigger Research",
-      "summary": "HTTP Anomaly Rank is a new feature that ranks HTTP responses by anomaly, helping Burp Intruder users filter and prioritize results. It streamlines the analysis of large response sets.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Introducing HTTP Anomaly Rank"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "31ecb672ea6a4efec238d951aaa97d448f627fdc",
-      "link": "https://portswigger.net/blog/can-burp-ai-hack-a-website-cybermaddy-explores-the-new-agentic-capabilities-in-burp-ai",
-      "published": 1761138924.0,
-      "source": "PortSwigger Blog",
-      "summary": "CyberMaddy tests Burp AI’s ability to find SQL injection and cross‑site scripting in Repeater. The AI assists in vulnerability discovery but still requires human review.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Can Burp AI hack a website? CyberMaddy explores the new agentic capabilities in Burp AI"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "86b25c299269d9b0d2c7e5aea1ce97354f9d825f",
-      "link": "https://portswigger.net/blog/burp-ai-takes-on-a-vulnerable-web-app-watch-tib3rius-put-burps-new-agentic-capabilities-to-the-test",
-      "published": 1761137945.0,
-      "source": "PortSwigger Blog",
-      "summary": "Tib3rius demonstrates Burp AI’s agentic capabilities on a deliberately vulnerable web app. The AI identifies issues, though performance varies across scenarios.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Burp AI takes on a vulnerable web app: watch Tib3rius put Burp’s new agentic capabilities to the test"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "cfebabe2a4b92843c8de50eb8460b515b22f7d57",
-      "link": "https://portswigger.net/blog/http-1-1-must-die-dafydd-stuttard-on-what-this-means-for-enterprise-security",
-      "published": 1760018800.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger’s James Kettle presented new HTTP desynchronization techniques at Black Hat and DEF CON, proving that HTTP/1.1 is broken and poses security risks for enterprises.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "HTTP/1.1 must die: Dafydd Stuttard on what this means for enterprise security"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "b447149dad63dad449b9eb78afaf20670b17ebb0",
-      "link": "https://portswigger.net/blog/the-future-of-pentesting-is-human-x-ai-and-its-already-in-burp-suite-professional",
-      "published": 1759843061.0,
-      "source": "PortSwigger Blog",
-      "summary": "HackerOne’s 2025 report shows 70% of researchers use AI‑assisted pentesting. Burp Suite Professional now includes AI features to support this trend.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "The future of pentesting is Human x AI, and it's already in Burp Suite Professional"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "3af40c4a85b0797c3eb01aa61b39dbc420834e6a",
-      "link": "https://portswigger.net/blog/hacking-smarter-with-burp-ai-nahamsec-puts-burp-ai-to-the-test",
-      "published": 1759329100.0,
-      "source": "PortSwigger Blog",
-      "summary": "NahamSec evaluates Burp AI in a real workflow, showing the tool can aid vulnerability hunting but still needs manual validation.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Hacking smarter with Burp AI: NahamSec puts Burp AI to the test"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "10fb0624836f77b39cd489cf02332718e87e774a",
-      "link": "https://portswigger.net/blog/welcome-to-ai-pentesting-add-on-demand-ai-assistance-directly-to-your-workflow-with-new-agentic-burp-ai-capabilities",
-      "published": 1758723454.0,
-      "source": "PortSwigger Blog",
-      "summary": "The new agentic Burp AI offers on‑demand assistance in pentest workflows, reducing repetitive tasks and providing a second opinion.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Welcome to AI pentesting - add on-demand AI assistance directly to your workflow with new, agentic Burp AI capabilities"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "b553306139f1bb9de110142c86a5faa6e6bcf857",
-      "link": "https://portswigger.net/blog/how-to-join-the-desync-endgame-practical-tips-from-pentester-tom-stacey",
-      "published": 1758210699.0,
-      "source": "PortSwigger Blog",
-      "summary": "Pentester Tom Stacey shares practical tips for exploiting HTTP Request Smuggling, underscoring the ongoing relevance of desynchronization attacks.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "How to join the desync endgame: Practical tips from pentester Tom Stacey"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "484fcdf422c34538054c56f5b7ef89bd3ffd574f",
-      "link": "https://portswigger.net/research/websocket-turbo-intruder-unearthing-the-websocket-goldmine",
-      "published": 1758112806.0,
-      "source": "PortSwigger Research",
-      "summary": "WebSocket Turbo Intruder extends Turbo Intruder to analyze WebSocket traffic, uncovering bugs such as broken access controls that are often missed during protocol upgrades.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "WebSocket Turbo Intruder: Unearthing the WebSocket Goldmine"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "7a9820f50893d3e02e58744f464c19b0baf37903",
-      "link": "https://portswigger.net/blog/how-this-seasoned-bug-bounty-hunter-combines-burp-suite-and-hackerone-to-uncover-high-impact-vulnerabilities",
-      "published": 1757679698.0,
-      "source": "PortSwigger Blog",
-      "summary": "Arman S. demonstrates how to use Burp Suite Professional alongside HackerOne to identify and report high-value vulnerabilities, sharing workflow and integration tips for independent researchers.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "How this seasoned bug bounty hunter combines Burp Suite and HackerOne to uncover high-impact vulnerabilities"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "a22c2fb34164449118082000d70b57715a101609",
-      "link": "https://portswigger.net/blog/watch-the-webinar-scale-secure-coverage-without-scaling-headcount",
-      "published": 1756995660.0,
-      "source": "PortSwigger Blog",
-      "summary": "Webinar discusses strategies for application security teams to maintain coverage amid growing application estates, increased API usage, and rapid release cycles, focusing on reducing backlogs and avoiding release delays.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Watch the webinar: Scale secure coverage without scaling headcount"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "4cbe3e561c3f35f040a2c4776836709add4eea66",
-      "link": "https://portswigger.net/research/cookie-chaos-how-to-bypass-host-and-secure-cookie-prefixes",
-      "published": 1756910783.0,
-      "source": "PortSwigger Research",
-      "summary": "Article explains how attackers can bypass __Host and __Secure cookie prefixes by exploiting inconsistencies between browser and server handling of cookie attributes, highlighting potential session hijacking vectors.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Cookie Chaos: How to bypass __Host and __Secure cookie prefixes"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "8b2cb28d05e4a91616928a2c05eff84cb150b08e",
-      "link": "https://portswigger.net/blog/the-year-so-far-how-burp-suite-dast-is-leveling-up-enterprise-security-in-2025",
-      "published": 1756382865.0,
-      "source": "PortSwigger Blog",
-      "summary": "Review of Burp Suite DAST updates in 2025 details new capabilities that help enterprise teams secure large application estates without slowing delivery, emphasizing feature enhancements and performance gains.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "The year so far: How Burp Suite DAST is leveling up enterprise security in 2025"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "06c1e93c19995b3e24e4c04d84184b8c783e4731",
-      "link": "https://portswigger.net/blog/the-entire-internet-is-broken-ethical-hacking-expert-john-hammond-meets-james-kettle",
-      "published": 1756285877.0,
-      "source": "PortSwigger Blog",
-      "summary": "Interview between John Hammond and James Kettle examines widespread website compromises, discussing common vulnerabilities and mitigation strategies from ethical hacking and research perspectives.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "\"The entire internet is broken\": ethical hacking expert John Hammond meets James Kettle"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "730e7d1302c4fb712eaf14770689cdd71afe5850",
-      "link": "https://portswigger.net/research/inline-style-exfiltration",
-      "published": 1756212843.0,
-      "source": "PortSwigger Research",
-      "summary": "Post reveals technique to exfiltrate data using chained CSS conditionals within style attributes, enabling CSS injection attacks without external stylesheets and outlining potential mitigations.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Inline Style Exfiltration: leaking data with chained CSS conditionals"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "9514da96b5bda19d65a54e9c017ab0a5fa7c746d",
-      "link": "https://portswigger.net/research/how-to-distinguish-http-pipelining-from-request-smuggling",
-      "published": 1755613844.0,
-      "source": "PortSwigger Research",
-      "summary": "Guide explains how to differentiate HTTP pipelining from true request smuggling, reducing false positives in vulnerability assessments and providing detection criteria and testing recommendations.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Beware the false false-positive: how to distinguish HTTP pipelining from request smuggling"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "40127dd3512489a1ee2816e2727c5213a29c3374",
-      "link": "https://portswigger.net/blog/http-1-1-must-die-what-this-means-for-appsec-leadership",
-      "published": 1754519029.0,
-      "source": "PortSwigger Blog",
-      "summary": "Article warns that HTTP request smuggling remains a significant threat, evolving rather than dying, and discusses implications for application security leadership and necessary defensive measures.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "HTTP/1.1 Must Die: What This Means for AppSec Leadership"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "e80b4dcf40c84199884d8c54a770daf55cfa232e",
-      "link": "https://portswigger.net/research/http1-must-die",
-      "published": 1754518800.0,
-      "source": "PortSwigger Research",
-      "summary": "Analysis of HTTP/1.1 desynchronization vulnerabilities notes that existing mitigations have not resolved the issue, leaving millions of sites at risk and calling for comprehensive remediation.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "HTTP/1.1 must die: the desync endgame"
-    },
-    {
-      "added_at": 1798408661.0942535,
-      "ai": true,
-      "id": "d7189d82e7107784a24cf3d51333681c09af2745",
-      "link": "https://portswigger.net/research/repeater-strike-manual-testing-amplified",
-      "published": 1752587197.0,
-      "source": "PortSwigger Research",
-      "summary": "Launch of Repeater Strike, an AI‑powered Burp Suite extension that automates detection of IDOR and related vulnerabilities, reducing repetitive manual testing effort.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Repeater Strike: manual testing, amplified"
-    },
-    {
       "added_at": 1798473044.8884583,
       "ai": true,
       "id": "9f189192657b580a2db94a08f5070826fabea4c8",
@@ -1889,6 +1374,495 @@
       "summary": "The UK ICO chose not to fine HMRC for a six‑year‑old unpatched flaw that affected 8.5 million taxpayers, citing regulatory discretion.",
       "tags": [],
       "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "0a99f45f0242cd2ba6c8e710405df24cbf634708",
+      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "published": 1798579140.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Wyoming declared a state of emergency after a series of cyberattacks targeting state websites and infrastructure. The attacks were separate but similar in style.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "d93ab8ba10c8b081f9ab2bdbb9ee465eeb79ba90",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "published": 1798576605.0,
+      "source": "BleepingComputer",
+      "summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven vulnerabilities. Some of the flaws were exploited in attacks on internet‑exposed servers.",
+      "tags": [],
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "748fd4c2486bd8005354d05c7a7b72f848736b5f",
+      "link": "https://therecord.media/playstation-privacy-policy-ai",
+      "published": 1798573500.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Sony announced that PlayStation customer data could be used to train AI models, following a September privacy policy change. The notification came months after the policy update.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "26f6f61eeabcf99fdc43da4a95ff3b85985da1c1",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": 1798571852.0,
+      "source": "BleepingComputer",
+      "summary": "A critical remote code execution vulnerability (CVE‑2026‑81735) in ByteDance's UI‑TARS AI agent is being actively exploited. Attackers can execute commands without authentication.",
+      "tags": [],
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "a4ded9db918f5217b2519e60fce69c2a831c1473",
+      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "published": 1798565826.0,
+      "source": "CyberScoop",
+      "summary": "Google disclosed that attackers stole copies of Gemini 4 Hydrogen and Gemini 4 Carbon code during a holiday heist. The breach involved a testing environment accessed via a credential flaw.",
+      "tags": [],
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "3f0305e9e505f6d9047009ae8d1de6f000d2db6f",
+      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "published": 1798565659.0,
+      "source": "CyberScoop",
+      "summary": "Anthropic removed an encrypted fingerprinting feature from its Claude desktop app after privacy concerns. The company deleted the data collected by the feature.",
+      "tags": [],
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "f6d0bd6af9b215ac172b76ea6e3e25e0e465632e",
+      "link": "https://therecord.media/starlink-hack-vienna-students",
+      "published": 1798562700.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Two university students in Vienna gained control of a second‑hand Starlink dish and earned a $100,000 bug bounty from SpaceX. They exploited a vulnerability in the satellite terminal’s operating system.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "739dd3f2351d84884ec2e5e7d1217c014cf654f3",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": 1798561963.0,
+      "source": "BleepingComputer",
+      "summary": "Wyoming declared a state of emergency following multiple cyberattacks, including a recent hit on government systems. The emergency declaration followed a flood of intrusions.",
+      "tags": [],
+      "title": "Wyoming declares state of emergency after flood of cyberattacks"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "248e80a20b909cee51f67865b6ca0dd95a5fc807",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": 1798560708.0,
+      "source": "The Hacker News",
+      "summary": "Google confirmed that attackers stole Gemini 4 Hydrogen and Gemini 4 Carbon code during a Christmas cyberattack. The breach exploited an employee credential vulnerability in a testing environment.",
+      "tags": [],
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "c8ea47fc7227aa20f1951ab0907748503867dd5f",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": 1798560705.0,
+      "source": "The Hacker News",
+      "summary": "Anthropic removed a hidden fingerprinting module from its Claude desktop app and plans to remove similar code from Android and iOS apps. The module was part of a fraud prevention test on a small percentage of accounts.",
+      "tags": [],
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "42c3c152ce0ff8e0539e428741de5e5b59edd405",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": 1798560473.0,
+      "source": "The Hacker News",
+      "summary": "netcup customers must power cycle VMs to apply fix for a high‑severity QEMU flaw. The flaw lets an admin inside a VM run code on the host. Rebooting from inside the server is insufficient.",
+      "tags": [],
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "a2a1b4eb5669b1144916db75393770a30e90a276",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published": 1798560000.0,
+      "source": "The GitHub Blog",
+      "summary": "Co‑creator of bcrypt discusses crypto coding, honeypots, AI agent security, and Google Safe Browsing in a GitHub Blog post. The article also touches on hackathon origins and cybersecurity EDM.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "31c59dfa1513bfc94d655245ea678c9bc09f5686",
+      "link": "https://therecord.media/google-gemini-cyberattack-ai",
+      "published": 1798559100.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Google reports an attacker exploited a credential vulnerability to steal copies of Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment. The breach involved a Google employee credential.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Testing environment for two AI models penetrated by attacker, Google says"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "5db2b76214129a4924bfd283434e0ad3cb8089d1",
+      "link": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "published": 1798558499.0,
+      "source": "CyberScoop",
+      "summary": "Citrix warns that a breach of its cloud service for managing work devices compromised stored credentials, keys, and certificates. Customers should replace all affected credentials.",
+      "tags": [],
+      "title": "Hackers breached Citrix’s cloud service for managing work devices"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "published": 1798556416.0,
+      "source": "BleepingComputer",
+      "summary": "Google confirmed a breach where threat actors stole code from two Gemini AI models in a cloud testing environment. The incident involved unauthorized access to the models.",
+      "tags": [],
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "published": 1798555390.0,
+      "source": "BleepingComputer",
+      "summary": "Anthropic removed the device‑fingerprinting mechanism from Claude Desktop and is deleting all data collected during the test. The collector was used on less than 10% of users.",
+      "tags": [],
+      "title": "Hidden Claude Code data collector used on less than 10% of users"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "2c315887506a6aa6da758ef814fd6c3451407199",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "published": 1797979680.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "An article advises readers to scrutinize the source and motivation behind extreme AI claims before accepting them. It encourages critical evaluation of sensational statements.",
+      "tags": [],
+      "title": "If someone you love is freaking out about AI, have them read this article"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "27073030255c6fe864930a5e7b1ee4406723cbc8",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "published": 1797978475.0,
+      "source": "darkreading",
+      "summary": "Two French nationals are indicted for alleged roles in ShinyHunters extortion schemes and for running the BreachForums cybercrime marketplace. They face trial for these charges.",
+      "tags": [],
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "b872206fd0433ccc108068685ecd6aebdc0858c5",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "published": 1797967326.0,
+      "source": "darkreading",
+      "summary": "A researcher chained a path‑traversal flaw with other issues in Google Messages to achieve zero‑click remote code execution. The attack requires no user interaction.",
+      "tags": [],
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "878ebe0a6db3d7c97f814f84823c94b7b41bb530",
+      "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "published": 1797959876.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Rapid7 identified three unauthenticated vulnerabilities in ScanWorkX: deserialization leading to RCE, arbitrary file write, and directory read. The software is a barcode‑driven warehouse solution.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "1e960c35a7669839ae0b8119a56c26564c6a0e70",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": 1797955200.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub blog discusses a self‑improving analytics agent that can learn between requests, enabling continuous model refinement without manual retraining.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "What if your data analytics agent can learn in between requests?"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "dc3849c38633519d4e7eebb71f8ff6172cb45596",
+      "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+      "published": 1797951600.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A card skimmer now transmits stolen card data over WebRTC channels, bypassing request logs and content‑security‑policy rules to evade detection.",
+      "tags": [],
+      "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "e04f7c58ff6817bf7c5b2fe0d4b1764fa1e625f8",
+      "link": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "published": 1797948000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Analysis of the skills.sh Hot list reveals thousands of fake AI agent skills that instruct coding agents to install a Windows infostealer.",
+      "tags": [],
+      "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "da83124027e9067adbaafa8d2398bcd8a968e0de",
+      "link": "https://portswigger.net/research/xss-golfing-with-ai",
+      "published": 1797947703.0,
+      "source": "PortSwigger Research",
+      "summary": "The post demonstrates using AI to discover new ways to call functions without parentheses, then golfed the results to reduce code length.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "XSS golfing with AI"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "bf67ea5aabbb30aecef8d5c44af30ca89ce23ab3",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "published": 1797926417.0,
+      "source": "Securelist",
+      "summary": "A Kaspersky researcher built an algorithm based on the Drosophila connectome to detect vishing emails, testing a fly’s neural map for phishing detection.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "How I taught a fly to detect vishing emails"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "cf3c713a18ac3a2c38f93abfb30d52bf171802f1",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "published": 1797895118.0,
+      "source": "darkreading",
+      "summary": "A new certification trains auditors to request and evaluate concrete evidence that AI governance practices are actively implemented.",
+      "tags": [],
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "eeeaede51df33f347c8cb67d42c2099a8818c4fa",
+      "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "published": 1797865669.0,
+      "source": "EsetBlog",
+      "summary": "AI models have uncovered new mathematical weaknesses in encryption; governments and tech firms are urging rapid response and accelerated deadlines.",
+      "tags": [],
+      "title": "AI, quantum computers and your encryption: What changed and what to do now"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "9d9a98d6ddc6f42357f0a2f755a6424e72764c97",
+      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "published": 1797847200.0,
+      "source": "EsetBlog",
+      "summary": "A study of 900,000 AI skills found 3,000 malicious ones, highlighting the security gap between rapid AI development and protective controls.",
+      "tags": [],
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "d982b6e35cee3bdd2edd6543879c82ef9da0d4bd",
+      "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "published": 1797289226.0,
+      "source": "Unit 42",
+      "summary": "Unit 42 reports a rising extortion threat, the Booba Project, targeting healthcare organizations and emphasizing the need for proactive patient data protection.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "970ce4bfcc0c8a01a716a02049e31504a831f8df",
+      "link": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks",
+      "published": 1797267472.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Rapid7’s NIC Inventory Model refreshes vulnerability data during authenticated scans to match changing network interfaces, preventing orphaned findings.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "e86a4e017ab5138e994a15be90a39c4f73609948",
+      "link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+      "published": 1797264000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A hidden backdoor was planted via a critical Vite bug, targeting developers' AI tool logins.\nAttackers captured credentials, underscoring the importance of secure build tool configurations.",
+      "tags": [],
+      "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "6da6f222b8779a85e2a62299dccd51cb4e1b54cc",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+      "published": 1797257810.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "Researchers found that a simple Tetris game can disrupt AI-powered hacking agents.\nThe study suggests human interaction can interfere with automated attacks, offering a low-tech mitigation approach.",
+      "tags": [],
+      "title": "AI hacking agents can be derailed by a game of Tetris, researchers find"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "071baccf87e53920ce4479fecd37e0ebbb0e5a67",
+      "link": "https://portswigger.net/research/shadow-repeater-ai-enhanced-manual-testing",
+      "published": 1740057619.0,
+      "source": "PortSwigger Research",
+      "summary": "Shadow Repeater is a new tool that augments manual vulnerability testing with AI.\nIt helps identify missed vulnerabilities caused by flawed choices, improving testing accuracy.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Shadow Repeater:AI-enhanced manual testing"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "69ed5c83614580b15aefdb5fb8176f452c5b1eef",
+      "link": "https://portswigger.net/research/bypassing-character-blocklists-with-unicode-overflows",
+      "published": 1738072708.0,
+      "source": "PortSwigger Research",
+      "summary": "Unicode overflow attacks occur when servers truncate Unicode characters to a single byte.\nAttackers can bypass character blocklists by exploiting this truncation, revealing a new class of input validation flaws.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Bypassing character blocklists with unicode overflows"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "4f6871e5459b91806832a5e6b0c94bc18e3a8c14",
+      "link": "https://portswigger.net/research/stealing-httponly-cookies-with-the-cookie-sandwich-technique",
+      "published": 1737557111.0,
+      "source": "PortSwigger Research",
+      "summary": "The cookie sandwich technique bypasses the HttpOnly flag on certain servers.\nIt manipulates cookie values to steal session tokens, building on prior phantom $Version cookie research.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Stealing HttpOnly cookies with the cookie sandwich technique"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "cd8d05ecd6132949a1eb7a0c7453147b7824fb63",
+      "link": "https://portswigger.net/research/top-10-web-hacking-techniques-of-2024-nominations-open",
+      "published": 1736345247.0,
+      "source": "PortSwigger Research",
+      "summary": "A call for nominations for the top 10 web hacking techniques of 2024 has been launched.\nResearchers worldwide can submit findings via blog posts, presentations, or PoCs to highlight emerging threats.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Top 10 web hacking techniques of 2024: nominations open"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "caa7563928b1cb6748aa91d4c25af9622c134de0",
+      "link": "https://portswigger.net/research/bypassing-wafs-with-the-phantom-version-cookie",
+      "published": 1733324615.0,
+      "source": "PortSwigger Research",
+      "summary": "The phantom $Version cookie exploits parser discrepancies in HTTP cookies to bypass Web Application Firewalls.\nLegacy cookie handling can be abused, revealing hidden vulnerabilities in WAF configurations.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Bypassing WAFs with the phantom $Version cookie"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "f551d4b4428a649d8a62a4fbcb26f20f0c37b842",
+      "link": "https://portswigger.net/research/new-crazy-payloads-in-the-url-validation-bypass-cheat-sheet",
+      "published": 1730210353.0,
+      "source": "PortSwigger Research",
+      "summary": "The URL Validation Bypass Cheat Sheet has been updated with new payloads.\nContributors added complex vectors that bypass validation, aiding researchers in testing URL handling.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "New crazy payloads in the URL Validation Bypass Cheat Sheet"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "35e5f1497c5f1f3fa49e22f83190a2a931cfb682",
+      "link": "https://portswigger.net/research/concealing-payloads-in-url-credentials",
+      "published": 1729688345.0,
+      "source": "PortSwigger Research",
+      "summary": "Payloads can be hidden inside the credentials section of a URL, making them invisible in the address bar.\nJohan Carlsson discovered this technique last year, demonstrating a subtle method for delivering malicious code.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Concealing payloads in URL credentials"
+    },
+    {
+      "added_at": 1798586044.6167,
+      "ai": true,
+      "id": "253aae07f4b890d130bc6ef863c4dd3181e3f166",
+      "link": "https://portswigger.net/research/introducing-the-url-validation-bypass-cheat-sheet",
+      "published": 1725375132.0,
+      "source": "PortSwigger Research",
+      "summary": "The URL validation bypass cheat sheet catalogs ambiguous URL vectors that cause SSRF, CORS, and open redirection vulnerabilities.\nIt serves as a resource for testing and mitigating URL validation flaws.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Introducing the URL validation bypass cheat sheet"
     }
   ],
   "posted": []
