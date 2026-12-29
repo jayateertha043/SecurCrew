@@ -1,524 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "ada30f1d438aafba546d83593d52a9c23026f7d1",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "published": 1798303778.0,
-      "source": "BleepingComputer",
-      "summary": "Orlando Health reports IT systems were taken offline after an AI‑powered ARTEX cyberattack disrupted operations. The attack forced the organization to suspend services to mitigate damage. No patient data breach confirmed.",
-      "tags": [],
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "17a9de14ad22c3380b10688cfbed48977be2a5dc",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": 1798299154.0,
-      "source": "BleepingComputer",
-      "summary": "Coinbase confirmed a vulnerability was exploited on Christmas Day, resulting in over $86 million in suspicious cryptocurrency withdrawals. Corporate funds were stolen through the platform. The exchange is investigating the incident.",
-      "tags": [],
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "a4d4eb3922960949c16f495aa3f62779cf678882",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "published": 1798295500.0,
-      "source": "BleepingComputer",
-      "summary": "Kali Linux 2026.4 has been released, adding five new hacking tools and the GNOME 51 desktop environment. Security updates and enhanced Kali NetHunter support for smartwatches are included. This is the final update of the year.",
-      "tags": [],
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "bb5486b6849e3a9ec74822add9ff93c6104c830d",
-      "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
-      "published": 1796838058.0,
-      "source": "Unit 42",
-      "summary": "An article explains how adversaries use agentic AI to target healthcare at machine speed. It highlights the need to defend clinical AI systems and protect patient data. The piece urges closing the defensive window.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "a1a2256693cab4e74991b5646423dbcbcf0fa640",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "published": 1796776934.0,
-      "source": "Krebs on Security",
-      "summary": "Microsoft released updates for more than 1,300 security holes in Windows and related software, the largest Patch Tuesday ever. It warned that an unpatched Outlook Web Access bug is being exploited to read or send email from Exchange mailboxes. The patch addresses the vulnerability.",
-      "tags": [],
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "69d7bd5c165b96de42ccc7df3f9867e70558d1c1",
-      "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "published": 1796766473.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Microsoft's December 2026 Patch Tuesday includes 1,330 vulnerabilities, 108 marked critical. Two of the disclosed vulnerabilities have been exploited in the wild. The update also contains Snort rules for improved detection.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "724619f412b50cbc89390f01bc87e7b792dd57ff",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
-      "published": 1796759138.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "The UN refugee agency confirmed a breach that exposed personal details of 660,000 refugees, including health data of 140,000. Hackers accessed systems in 11 countries. The agency urges hackers not to release the data.",
-      "tags": [],
-      "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "c60838d61a876aa546836644b2f86c735ab6f049",
-      "link": "https://portswigger.net/research/racing-past-https-first",
-      "published": 1796740080.0,
-      "source": "PortSwigger Research",
-      "summary": "Chrome 157 contains a CORS vulnerability that allows a page to force a plain‑HTTP top‑level navigation due to a mismatch in HTTPS‑upgrade checks. The flaw could enable insecure protocol usage. The issue is being addressed in upcoming releases.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Racing past HTTPS-First"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "9835bd683d9853eeaf1c3fb84354d9d2e3173afc",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail",
-      "published": 1796728705.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "An Iran‑linked hacking group displayed bomb threats on tablets used by inmates in US jails and released 130 GB of stolen data, including private calls, text messages and body‑camera footage. The group targeted the inmates' devices. The data was made public.",
-      "tags": [],
-      "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "7e96157f97ef3c1b8d50ee526ab1f1bb47bfb77c",
-      "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-      "published": 1796684442.0,
-      "source": "Unit 42",
-      "summary": "Palo Alto Networks presented two AI security papers at NeurIPS 2026, introducing methods to test model alignment and safeguard AI evaluators. The research aims to improve AI safety in security contexts. The papers were accepted to the main conference.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "b98f2ea6a5881610f4b8634faa56af5b64edfecc",
-      "link": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
-      "published": 1796601600.0,
-      "source": "Intigriti",
-      "summary": "Intigriti offers light‑touch in‑person hacking events that bring ethical hackers to test a company’s systems. This approach provides a less intensive alternative to fully hosted engagements. It allows businesses to assess security with minimal disruption.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Conference hacking events with Intigriti: a light-touch option for businesses"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "e9582ce9b08c32824bdf3d2a3e8c583cbe6112fd",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
-      "published": 1796472680.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Woolworths data breach exposed up to 14 million Everyday Rewards members. Hackers stole names, dates of birth, addresses and other personal information. The incident is considered Australia's largest data breach to date.",
-      "tags": [],
-      "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "8bd7b2454b82103019a207fe2d0d237b2d0ee3fa",
-      "link": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
-      "published": 1796398288.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "A new 15‑module release covers Cisco, Atlassian, and Zimbra ETR. The update provides enhanced security features and vulnerability fixes. It is part of the vendors’ ongoing patch management.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "441d9def7ea5ce0ac6c11b386529f697ff0f75eb",
-      "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
-      "published": 1796338813.0,
-      "source": "Unit 42",
-      "summary": "Automated rules that re‑send personal emails to corporate inboxes can let phishing messages bypass secure gateways. This practice creates a risk for organizations relying on consumer‑to‑corporate email flows. The issue highlights the need for stricter email routing controls.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "3630b576233fce33c409a9e4690fc53a974f8e31",
-      "link": "https://blog.talosintelligence.com/the-good-chocolate/",
-      "published": 1796324400.0,
-      "source": "Cisco Talos Blog",
-      "summary": "The Good Chocolate article explores agentic defense strategies. It identifies practical guardrails and deception tactics that improve security posture. The piece emphasizes actionable measures for defenders.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "The Good Chocolate"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "83a90eff1cbad6b0284e3ff82b3699db7f57b0a2",
-      "link": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-      "published": 1796312191.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Preview: The crypto crack that wasn’t examines quantum‑cryptography myths. It discusses the unrealistic scale of a quantum computer needed to break crypto. The article critiques secretive disclosure and cryptic claims.",
-      "tags": [],
-      "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "f3604a57db04616fa4f9b042178ca5444d6b91e9",
-      "link": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
-      "published": 1796311420.0,
-      "source": "Rapid7 Cybersecurity Blog",
-      "summary": "Rapid7’s 2027 Predictions webinar focuses on AI accountability, attacker behavior, and cyber risk. Topics include investigating AI‑driven attacks and prioritizing vulnerability response. The session aims to guide 2027 security planning.",
-      "tags": [
-        "#vulnerability"
-      ],
-      "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "82c6ef593651a6016f692a3ed95576c868a19d94",
-      "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-      "published": 1796295600.0,
-      "source": "Cisco Talos Blog",
-      "summary": "Talos reconstructed the UAT‑10147 operation against a Vietnamese government server. The analysis traced reconnaissance, credential theft, and exploitation of web applications and ArcGIS services. It demonstrates the actor’s operational attack chain.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "74203c763715972eabb3ca7130e6cc832a129aec",
-      "link": "https://grahamcluley.com/smashing-security-podcast-495/",
-      "published": 1796256942.0,
-      "source": "GRAHAM CLULEY",
-      "summary": "Smashing Security podcast #495 covers a knee‑surgery device that sent text messages to a patient. It also discusses the cyber attack on the UK Department for Work and Pensions. The episode highlights unusual IoT security incidents.",
-      "tags": [],
-      "title": "Smashing Security podcast #495: How a man woke up from surgery to a text from his knee"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "d872f2acc57e13534cc255df1d90e98ca1a2faac",
-      "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-      "published": 1796252438.0,
-      "source": "Unit 42",
-      "summary": "Perspectives on the Cryptographic Threat Horizon stresses the need for crypto‑agility beyond single‑algorithm encryption. It argues that quantum readiness requires operationalizing multiple cryptographic schemes. The post calls for proactive adaptation to emerging threats.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Perspectives on the Cryptographic Threat Horizon"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "90ac76e5f96e3e84dc3ec47c1c87a5b8e3449ddb",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published": 1796224668.0,
-      "source": "Krebs on Security",
-      "summary": "House and Senate lawmakers are investigating ID verification firms after the IDScan.net breach exposed digital scans of over 153 million U.S. and Canadian driver licenses. A study of more than two dozen kiosk vendors found many lack adequate security controls.",
-      "tags": [],
-      "title": "Lawmakers Probe Data Security at ID Verification Firms"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "5ff0b7e6e14b44a1a7ff67821183fc96e5086773",
-      "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "published": 1796223642.0,
-      "source": "Unit 42",
-      "summary": "Neural Override is an AI‑powered Windows RAT that communicates via Telegram. It can launch ransomware, DDoS, credential theft, and SCADA attacks.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "67114ad22bf7c88cb55fe0bb18ad732accfa685f",
-      "link": "https://labs.watchtowr.com/its-37oc-and-all-we-can-think-about-is-coldfusion-adobe-coldfusion-security-bulletin-apsb26-68-cve-bonanza/",
-      "published": 1783010308.0,
-      "source": "watchTowr Labs",
-      "summary": "The article reviews the Adobe ColdFusion security bulletin APSB26‑68, noting numerous fixed vulnerabilities and lingering concerns about unaddressed flaws.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "It’s 37oC, And All We Can Think About Is ColdFusion (Adobe ColdFusion Security Bulletin APSB26-68 CVE Bonanza)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "b577802c68fd64b5428b8659131d3d447b046d06",
-      "link": "https://labs.watchtowr.com/citrixbleed-to-infinity-and-beyond-citrix-netscaler-pre-auth-memory-overread-cve-2026-8451/",
-      "published": 1782848158.0,
-      "source": "watchTowr Labs",
-      "summary": "Citrix NetScaler CVE‑2026‑8451 is a pre‑authentication memory overread that could allow attackers to read sensitive data from the device.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "CitrixBleed To Infinity And Beyond (Citrix NetScaler Pre-Auth Memory Overread CVE-2026-8451)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "4cb02bd8a6c62d99066577301c301bde1435f276",
-      "link": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
-      "published": 1782761094.0,
-      "source": "watchTowr Labs",
-      "summary": "Progress Kemp LoadMaster CVE‑2026‑8037 is an uninitialized heap bug that can lead to pre‑authentication remote code execution on the appliance.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "0eab1f6043c37736df99ad90dce3ae154c455025",
-      "link": "https://portswigger.net/blog/burp-extensibility-2026-awards-talks-and-highlights",
-      "published": 1781871494.0,
-      "source": "PortSwigger Blog",
-      "summary": "Burp Suite Extension Awards 2026 highlighted the best recon, auth, workflow, API, and hidden gem extensions, and included talks on emerging testing techniques.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Burp Extensibility 2026: Awards, Talks, and Highlights"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "b1f8c189922ad99d22f819efa7f6dd2b2b50f7a2",
-      "link": "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
-      "published": 1781296513.0,
-      "source": "watchTowr Labs",
-      "summary": "Splunk Enterprise CVE‑2026‑20253 is a pre‑authentication remote code execution vulnerability that bypasses database authentication controls.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "2b7352fc235caa799a9de49924e0b6431ae6ff49",
-      "link": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
-      "published": 1781241440.0,
-      "source": "watchTowr Labs",
-      "summary": "Check Point VPN CVE‑2026‑50751 permits IKEv1 authentication bypass, allowing attackers to gain unauthorized VPN access.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "a87887de0fe6255868457ae68ba36b01460650af",
-      "link": "https://labs.watchtowr.com/more-evidence-that-words-dont-mean-what-we-thought-they-meant-ivanti-sentry-pre-auth-os-command-injection-cve-2026-10520/",
-      "published": 1781052740.0,
-      "source": "watchTowr Labs",
-      "summary": "Ivanti Sentry CVE‑2026‑10520 is a pre‑authentication OS command injection flaw that can enable remote code execution on the system.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "More Evidence That Words Don't Mean What We Thought They Meant (Ivanti Sentry Pre-Auth OS Command Injection CVE-2026-10520)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "3e6f4335ce749d6c237aa4c8e42c360b84b4f664",
-      "link": "https://projectzero.google/2026/05/pixel-10-exploit.html",
-      "published": 1778655600.0,
-      "source": "Project Zero",
-      "summary": "A zero‑click exploit chain for the Google Pixel 10 demonstrates how two exploits can elevate an attacker to root, extending the previously published Pixel 9 chain.",
-      "tags": [
-        "#vulnerability",
-        "#0day"
-      ],
-      "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "9a86af6e8c2fabbffa56e92e066b857378cef2f9",
-      "link": "https://portswigger.net/blog/the-beast-needs-a-cage-whats-next-for-appsec-post-mythos",
-      "published": 1778595527.0,
-      "source": "PortSwigger Blog",
-      "summary": "The Mythos release has concluded, prompting a review of AppSec strategy. Analysts suggest a shift toward more structured risk assessment and automation. The community is evaluating lessons learned for future tool development.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "The beast needs a cage: What's next for AppSec post-Mythos"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "8faee352256ff8141405afd97d20839786caf18f",
-      "link": "https://portswigger.net/blog/3-ways-custom-scan-checks-turn-practitioner-knowledge-into-scalable-automation",
-      "published": 1777618320.0,
-      "source": "PortSwigger Blog",
-      "summary": "Custom scan checks capture expert knowledge into reusable rules. They enable consistent vulnerability detection across environments. The approach reduces manual effort and improves coverage.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "3 ways custom scan checks turn practitioner knowledge into scalable automation"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "c54ea2e1916fd0aa3f13ca41aca0d4bcf6b05744",
-      "link": "https://labs.watchtowr.com/the-internet-is-falling-down-falling-down-falling-down-cpanel-whm-authentication-bypass-cve-2026-41940/",
-      "published": 1777483159.0,
-      "source": "watchTowr Labs",
-      "summary": "A critical authentication bypass flaw (CVE-2026-41940) affects cPanel and WHM. Attackers can gain unauthorized access to control panels. Administrators should apply vendor patches immediately.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "816f6eeeda5b4d5c1ea32ac9741fc7eb73d22370",
-      "link": "https://portswigger.net/blog/portswigger-recognized-at-the-northern-tech-awards-2026",
-      "published": 1777372974.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger received the Overall Judges’ Award at the Northern Tech Awards 2026. The award recognizes innovation in web security tools. The company continues to lead in vulnerability testing solutions.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "PortSwigger recognized at the Northern Tech Awards 2026."
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "124b51acd4ea48768ee612eab1f82658c7053ced",
-      "link": "https://portswigger.net/blog/introducing-the-official-burp-ambassador-program",
-      "published": 1776345865.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger launched the Burp Ambassador Program to engage security professionals. Ambassadors will promote Burp Suite and share best practices. The program offers training and community support.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Introducing the official Burp Ambassador Program"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "bd06a5a08ad1be774387c3cea9b5ccaad8a2948c",
-      "link": "https://portswigger.net/blog/portswigger-partners-with-meta-bug-bounty-to-empower-bug-hunters-with-training-and-pro-licenses",
-      "published": 1775563927.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger partnered with Meta Bug Bounty to provide training and Burp Suite Pro licenses to hunters. The collaboration aims to improve bug discovery and reward quality findings. Participants gain access to educational resources.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "PortSwigger partners with Meta Bug Bounty to empower bug hunters with training and Pro licenses"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "0f635b841fd7ca2846d144abb183e96368ddaa8c",
-      "link": "https://labs.watchtowr.com/youre-not-supposed-to-sharefile-with-everyone-progress-sharefile-pre-auth-rce-chain-cve-2026-2699-cve-2026-2701/",
-      "published": 1775124042.0,
-      "source": "watchTowr Labs",
-      "summary": "Progress ShareFile contains two pre-authentication RCE flaws (CVE-2026-2699, CVE-2026-2701). Attackers can execute arbitrary code without credentials. Users should update to the latest version and apply vendor patches.",
-      "tags": [
-        "#research",
-        "#exploit"
-      ],
-      "title": "You’re Not Supposed To ShareFile With Everyone (Progress ShareFile Pre-Auth RCE Chain CVE-2026-2699 & CVE-2026-2701)"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "52d1799ca092f0fa529e4eec74a131500c35d8e8",
-      "link": "https://portswigger.net/blog/http-1-1-must-die-conquering-the-0-cl-challenge",
-      "published": 1773393679.0,
-      "source": "PortSwigger Blog",
-      "summary": "The post details a pentester's approach to solving the 0.CL challenge in HTTP/1.1. It outlines required tools, strategy, and detection techniques. The write-up serves as a guide for similar exploitation scenarios.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "HTTP/1.1 Must Die: Conquering the 0.CL Challenge"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "9ea50599edc5755326ab43d9a4394b2655b03500",
-      "link": "https://portswigger.net/blog/automation-without-alignment-the-hidden-cost-of-modern-dast",
-      "published": 1773316977.0,
-      "source": "PortSwigger Blog",
-      "summary": "The webinar discusses the limitations of automated dynamic application security testing (DAST). It compares Burp Suite DAST with the Professional edition. The session highlights alignment issues and cost implications.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "Automation without alignment: The hidden cost of modern DAST"
-    },
-    {
-      "added_at": 1798320653.4111054,
-      "ai": true,
-      "id": "fab1386b061698c68109dcd722f6e6e04a1f8bf3",
-      "link": "https://portswigger.net/blog/portswigger-x-intigriti-burp-suite-professional-licenses-up-for-grabs-with-this-new-collaboration",
-      "published": 1773225386.0,
-      "source": "PortSwigger Blog",
-      "summary": "PortSwigger partnered with Intigriti to offer Burp Suite Professional licenses to bug bounty hunters. The initiative supports security testing and encourages community contributions. Hunters can claim licenses through the Intigriti platform.",
-      "tags": [
-        "#appsec"
-      ],
-      "title": "PortSwigger X Intigriti: Burp Suite Professional licenses up for grabs with this new collaboration"
-    },
-    {
       "added_at": 1798375811.6580496,
       "ai": true,
       "id": "894bc85362a93226f6b104b415291abcbac7b291",
@@ -2021,6 +1503,468 @@
         "#research"
       ],
       "title": "Document My Pentest: you hack, the AI writes it up!"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "d98d15f21a0a9bb85919abad62fd3894f0577857",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": 1798498268.0,
+      "source": "BleepingComputer",
+      "summary": "Japan's Digital Agency disclosed unauthorized access to government application systems that may have exposed the personal data of 300,000 people, prompting the suspension of certain online services.",
+      "tags": [],
+      "title": "Japan suspends some online services after My Number Portal breach"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "44b89d9f6b0b75bc3296a67d6803d539048e62cb",
+      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "published": 1798495389.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Anthropic has faced criticism for collecting metadata from users of its Claude AI model.",
+      "tags": [],
+      "title": "Anthropic under fire for hoovering up metadata on Claude users"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "4d67993bdc1e92e40d929c36a44a77a05d134ee6",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "published": 1798493861.0,
+      "source": "BleepingComputer",
+      "summary": "Blackboard confirmed a security breach that caused its Learning Management System to go offline, affecting several customer environments.",
+      "tags": [],
+      "title": "Blackboard confirms security breach behind global LMS outage"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "db3f02326516c180aae9e43ddcd371dc95ab0325",
+      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "published": 1798490438.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Starlink quickly patched a remote code execution vulnerability in Dishy terminals that allowed attackers full control without physical access.",
+      "tags": [],
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "769f87ec4ab5fc0cc4632b39c8699eb57f49a44a",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "published": 1798487975.0,
+      "source": "BleepingComputer",
+      "summary": "HaloPSA urged self‑hosted users to take their systems offline after a zero‑day vulnerability was publicly exploited, impacting IT service providers.",
+      "tags": [],
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "8fc898b2f53af73a7bffb23aec2c25f1f27a1459",
+      "link": "https://therecord.media/arizona-cyberattack-university-ai",
+      "published": 1798485300.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "The University of Arizona shut down most campus systems following a cyberattack, leading to a delay of winter classes.",
+      "tags": [
+        "#news"
+      ],
+      "title": "University of Arizona delays classes after cyberattack"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "1565bc6018991a56b0f53e879fc56f23d48ac910",
+      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "published": 1798484340.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "A cyberattack disrupted access to hundreds of Springer Nature journals; the publisher reported no impact on research records.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Cyberattack disrupts access to hundreds of scientific journals"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "cc794371447fc8bac00820e99ee411157ab26661",
+      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "published": 1798478100.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Hackers sent fraudulent emails to attendees of the 40th Chaos Communication Congress, falsely claiming a security threat to the conference.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "7eaa7eb58abd465f81d24d6c1867f919c50f72eb",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": 1798477239.0,
+      "source": "The Hacker News",
+      "summary": "The article reviews recent incidents including an iPhone zero‑day, Halo2Shell, AI model leaks, a W3C breach, and a Coinbase hack.",
+      "tags": [],
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "dea7c19d98325fade1011d85a90de793131251a9",
+      "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "published": 1798477153.0,
+      "source": "CyberScoop",
+      "summary": "Google is implementing guardrails on its Gemini models to prevent them from being used to crack cryptographic protocols.",
+      "tags": [],
+      "title": "Google is putting crypto-cracking guardrails on Gemini"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "d9a283849d38af840db089307162bf242ebf5951",
+      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "published": 1798476300.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Coinbase reported a security incident on Christmas that resulted in the theft of more than $80 million in cryptocurrency.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "9a1e48027e237cad45cff97c0d8f43a516fb03e1",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": 1798475260.0,
+      "source": "The Hacker News",
+      "summary": "Researchers revealed a campaign where an unknown threat actor targeted AI infrastructure, stole a LiteLLM master key, and created a virtual key with a $1 million budget.",
+      "tags": [],
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "9b7b9b9f1b1d426c1de77e05bcee7868c0a5c9bf",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": 1798474164.0,
+      "source": "The Hacker News",
+      "summary": "Unknown threat actors pushed nine malicious versions of the Python library adalflow over two hours, embedding a credential stealer that targets AI API keys, cloud credentials, and SSH keys.",
+      "tags": [],
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "79314947bbb597b2cfece479214a263e5abce2b9",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "published": 1798473890.0,
+      "source": "The Hacker News",
+      "summary": "CryRaster malware distributed a Windows RAT through three npm packages, hiding a 64 MB installer in an SVG logo; the packages were removed from npm.",
+      "tags": [],
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "f02b72afedb913b7789a4760f8e44efc7cb91548",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "published": 1798473600.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub redesigned its DNS stack to simplify operations and improve resilience, addressing issues in resolvers, authoritative servers, and record synchronization.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "ef7a1a5b4d10f7c2ae18ae4e93ef5b1243f29012",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "published": 1798472825.0,
+      "source": "The Hacker News",
+      "summary": "Google introduced safeguards in its Gemini AI models to prevent them from being used to crack cryptographic schemes, updating its Generative AI Prohibited Use Policy.",
+      "tags": [],
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "21c9f39503bedfb8ce201a12a8e3d149994fb982",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "published": 1798468200.0,
+      "source": "darkreading",
+      "summary": "Dark Reading's episode offers an overview of hacktivism in the United States, defining the concept and identifying key stakeholders.",
+      "tags": [],
+      "title": "A Tour of Hacktivism in the United States"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "97aaab849b2500459692c6d625597760dfd6413b",
+      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "published": 1798466400.0,
+      "source": "darkreading",
+      "summary": "The article reviews 2026 cybersecurity predictions, noting which trends accelerated or stalled and how AI altered the landscape.",
+      "tags": [],
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "fd48397f47a51fabf52b65a454d9163d4cc672fa",
+      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+      "published": 1797897765.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Two additional individuals were named as alleged ShinyHunters amid accusations of a murder‑for‑hire plot targeting an ex‑Google threat hunter.",
+      "tags": [],
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "c529b7d71ebbf889821541170eac6d1387f6b573",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": 1797894356.0,
+      "source": "Krebs on Security",
+      "summary": "The DOJ unsealed indictments against two French nationals linked to ShinyHunters, while the group's alleged leader faces murder‑for‑hire charges in the Netherlands.",
+      "tags": [],
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "4c7e808fe58bf65f40d0eb3e2e868573666cebd9",
+      "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "published": 1797891305.0,
+      "source": "Unit 42",
+      "summary": "Explores how attackers use Agentic Offensive Frameworks to accelerate attacks, analyzes key platforms, and offers defender mitigation strategies.\nUnit 42 provides tactical defense recommendations.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "0453a29beff9f6c394611dca1047a616c9241f8b",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "published": 1797889717.0,
+      "source": "darkreading",
+      "summary": "A fake live coding challenge exposed a developer’s device, enabling attackers to move from personal to corporate network in a few steps.\nHighlights the risk of phishing through interview simulations.",
+      "tags": [],
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "40dd48507e0b8c1777ef0e237ac4b8905e3cb8f5",
+      "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "published": 1797887931.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "Examines GPT-6.2 Cyber’s ability to generate root exploit chains.\nDiscusses the model’s dual role as both problem and solution.",
+      "tags": [],
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "8aac241eac87d4aa42efd4fbabf1ac01bf85b179",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "published": 1797881518.0,
+      "source": "darkreading",
+      "summary": "AuroraEx cryptocurrency investment scam now uses mobile malware to steal funds and digital wallets from victims.\nAdds a new vector for pig butchering operations.",
+      "tags": [],
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "67bc54ac341ac3ca8b9e6adaee344557bb72b056",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": 1797874216.0,
+      "source": "The GitHub Blog",
+      "summary": "Git 2.98 improves push performance for large repositories and enhances object sharing via alternates.\nPrepares the project for the upcoming Git 3.0 release.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Highlights from Git 2.98"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "a8e0467a8b455a28a9eb09bd5b300ed08296d6c0",
+      "link": "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/",
+      "published": 1797868800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Eurostar issued a warning after a supplier app incident, stating no payment, passport, or password data was compromised.\nThe supplier or app was not named.",
+      "tags": [],
+      "title": "Eurostar Warns Travelers of Scams After Supplier App Incident"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "ea65f29e8f91f83e85c6a0efc9539e0568a4a1d9",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": 1797868800.0,
+      "source": "The GitHub Blog",
+      "summary": "Five GitHub employees describe daily Copilot usage, automation tasks, and guidance for building personal Copilot skills.\nShares practical examples of Copilot in the workplace.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "fee3242a9d6a6053cf7e0d08256bfa2991b68cf8",
+      "link": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "published": 1797867128.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Research details ARTEX operator automation that expands credential theft and subsequent access.\nNotes an exposed credential export of 174 records across 14 container identifiers.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "586192a4b30e60f708fbd21ab8af31df3a0c03a1",
+      "link": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
+      "published": 1797865200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A fake IT support call on Teams led to bulk SharePoint downloads performed by an account targeted by the call.\nDemonstrates how social engineering can trigger mass data exfiltration.",
+      "tags": [],
+      "title": "Fake IT Support Call Precedes Mass SharePoint Download"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "8daa1e09a84edc674f519c5c3061df499783b71e",
+      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
+      "published": 1797589830.0,
+      "source": "EsetBlog",
+      "summary": "Choosing which vulnerabilities to patch depends on business impact and severity, balancing operational disruption against risk.\nHighlights the importance of prioritizing based on cost and risk.",
+      "tags": [],
+      "title": "The patching dilemma: Which vulnerabilities should your business fix first?"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "0521ad76d947cd04cd5a87f7edc27affa0cd52fb",
+      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
+      "published": 1797588000.0,
+      "source": "EsetBlog",
+      "summary": "AI-generated code can function correctly but often lacks security safeguards. Developers must review and harden AI-produced code to protect against vulnerabilities.",
+      "tags": [],
+      "title": "Vibe coding: When AI code works but isn’t secure"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "fe3df64b6b2b4fbed0ad2f5167a36918de45e6bb",
+      "link": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
+      "published": 1797500700.0,
+      "source": "EsetBlog",
+      "summary": "ESET found Android malware that roots devices, streams screens, and allows remote control, and iOS malware that steals keychain and cryptocurrency wallet data. The dual-platform threat highlights the need for robust mobile security.",
+      "tags": [],
+      "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "3b48333c6fea5a894e15c879450e68a8518943a1",
+      "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
+      "published": 1797494400.0,
+      "source": "EsetBlog",
+      "summary": "Email accounts are central to digital identity, and a breach can expose sensitive information. Immediate steps include changing passwords, enabling MFA, and monitoring account activity.",
+      "tags": [],
+      "title": "What to do if your email is hacked"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "259df4aa0e7287fcc8a4e0cbd7dcebda81a51583",
+      "link": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+      "published": 1797447090.0,
+      "source": "EsetBlog",
+      "summary": "ESET blocked millions of attempts to exploit a critical .NET Framework flaw used by cybercriminals and state actors. Vulnerable IIS servers remain at high risk until patches are applied.",
+      "tags": [],
+      "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "1766dcde1cbe272b43bb6a62b30ec568da1a6365",
+      "link": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
+      "published": 1797404100.0,
+      "source": "EsetBlog",
+      "summary": "ESET Research identified RandReaper, a Rust-based UEFI wiper that destroyed firmware on an Israeli company’s systems. The attack demonstrates the threat of firmware-targeted malware.",
+      "tags": [],
+      "title": "RandReaper: UEFI wiper targets an Israeli company"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "2eef57c874f85381e600384882a7897513f33205",
+      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/",
+      "published": 1797242400.0,
+      "source": "EsetBlog",
+      "summary": "AI can inadvertently leak or ingest sensitive data. Implementing habits such as data minimization, monitoring outputs, and using secure prompts helps safeguard corporate information.",
+      "tags": [],
+      "title": "How to protect company data when interacting with AI"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "8216b51dccffa2e2f5a6ce5cd32c1a1a8d42f0ed",
+      "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/",
+      "published": 1796989821.0,
+      "source": "EsetBlog",
+      "summary": "ESET MDR data shows widespread exploitation of the .NET Framework flaw, with attackers targeting IIS servers. Organizations should enforce patching and monitoring to mitigate the risk.",
+      "tags": [],
+      "title": "NemesIIS exploitation: A view from ESET MDR"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "952246f1686a45d3aa05388854b07accb3e31bb6",
+      "link": "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/",
+      "published": 1796983500.0,
+      "source": "EsetBlog",
+      "summary": "Small and medium businesses seek external expertise while maintaining internal oversight. Security providers should integrate as extensions of the in-house team to meet this need.",
+      "tags": [],
+      "title": "SMBs want expert cybersecurity support without giving up control"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "42648819e3933ddcc817e75dcbb4cfb94ceb3137",
+      "link": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/",
+      "published": 1796983200.0,
+      "source": "EsetBlog",
+      "summary": "Data security protects sensitive information from unauthorized access, alteration, loss, and disruption. Core principles include confidentiality, integrity, and availability, supported by best practices such as encryption and access controls.",
+      "tags": [],
+      "title": "What is data security? Definition, principles and best practices"
+    },
+    {
+      "added_at": 1798508131.352264,
+      "ai": true,
+      "id": "00f02abc8d6cd6e1aba33fb3debb7778b1739d90",
+      "link": "https://portswigger.net/research/saml-roulette-the-hacker-always-wins",
+      "published": 1742309743.0,
+      "source": "PortSwigger Research",
+      "summary": "A chain of round-trip and namespace confusion attacks on the ruby-saml library can grant unauthenticated admin access to GitLab Enterprise. The vulnerability underscores the importance of secure SAML implementation.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "SAML roulette: the hacker always wins"
     }
   ],
   "posted": []
