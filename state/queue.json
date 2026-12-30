@@ -1,471 +1,6 @@
 {
   "pending": [
     {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "9f189192657b580a2db94a08f5070826fabea4c8",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "published": 1798472722.0,
-      "source": "BleepingComputer",
-      "summary": "Mistral AI notified customers of a breach after attackers accessed Vibe sandboxes in early November. Users were advised to rotate credentials.",
-      "tags": [],
-      "title": "Mistral AI discloses breach, asks users to rotate credentials"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "published": 1798471434.0,
-      "source": "BleepingComputer",
-      "summary": "Anthropic disabled a device‑fingerprinting mechanism in Claude Desktop following a privacy backlash. The mechanism, called Umber Finch, was found to collect extensive data.",
-      "tags": [],
-      "title": "Anthropic removes Claude app system scanner after privacy backlash"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "2ecf7ef8dcb90c6d6af23a2c2721511a69c8db85",
-      "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
-      "published": 1798470014.0,
-      "source": "Unit 42",
-      "summary": "Attackers exploit legitimate RMM tools such as ScreenConnect and AnyDesk to deploy malware. Defenders can hunt for malicious RMM abuse.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "Abuse with RMMs: The Needle in a Haystack"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "777d214dbed78fac5971b6690567dec5dbabeabf",
-      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "published": 1798469100.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "A French law firm with clients including Telegram founder Pavel Durov and former President Nicolas Sarkozy confirmed a ransomware attack. A ransomware group claimed responsibility.",
-      "tags": [
-        "#news"
-      ],
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "f6608a40dea355680ae91cbaa2b5a6fe8a82bb9f",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "published": 1798468758.0,
-      "source": "BleepingComputer",
-      "summary": "Microsoft will disable SMTP basic authentication for Exchange Online by default in late January 2027. The change will affect Exchange Online customers.",
-      "tags": [],
-      "title": "Microsoft to disable Exchange Online basic auth by default in January"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "7acc3a7aa5f05605dc41bbf7cb5c120e66c9ae0f",
-      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "published": 1798466460.0,
-      "source": "www.theregister.com - Articles",
-      "summary": "AI‑enabled cyberattacks have become a reality in 2026, making patching an overnight emergency, according to a former FBI cyber official.",
-      "tags": [],
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "3f75a462272545732601cd6f3e590abb70afddc4",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "published": 1798464536.0,
-      "source": "BleepingComputer",
-      "summary": "Microsoft Teams now allows administrators to block custom file extensions associated with security threats. The feature helps meet company security requirements.",
-      "tags": [],
-      "title": "Microsoft Teams now lets admins block custom file extensions"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "1b31355d54909ee2e6145e9d1bfb06f4cb4e425b",
-      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
-      "published": 1798462800.0,
-      "source": "The Record from Recorded Future News",
-      "summary": "A cyberattack on Krakow city hall disrupted municipal services, including parking payments, document issuance, and public transportation access.",
-      "tags": [
-        "#news"
-      ],
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "c16969f7c5b6dd55e6b0c135dbf4cdd0d9fa1e37",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "published": 1798460621.0,
-      "source": "BleepingComputer",
-      "summary": "Academic publisher Springer Nature took some systems offline after detecting a cyberattack on Christmas Eve. The company is investigating the incident.",
-      "tags": [],
-      "title": "Academic publishing giant Springer Nature hit by cyberattack"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "1ebbb40dc6036e1bab2d5cdd8993b39e5ef305b5",
-      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "published": 1798460122.0,
-      "source": "SecurityWeek",
-      "summary": "Mistral AI disclosed that an intruder accessed Vibe sandboxes in early November, potentially exposing customer source code, files, and session histories.",
-      "tags": [],
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "ef8ecf3107ab6c7170a4edf4d2e489b5ed81fa53",
-      "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "published": 1798459421.0,
-      "source": "Schneier on Security",
-      "summary": "Google discovered a backdoor in Debian's anacron package (versions 2.3-46 to 2.3-53). The backdoor allows execution of a 4KB root payload matching a specific SHA‑256 hash. The exact payload is unknown but likely a stager for additional code.",
-      "tags": [
-        "#opinion"
-      ],
-      "title": "Backdoor in Debian Linux"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "2c67ea34376dc5a5619efd7880fafaea0ca33f70",
-      "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
-      "published": 1798455616.0,
-      "source": "Securelist",
-      "summary": "Kaspersky examined malware C2 communication methods, including proxies, beaconing, LOLC2, and dead‑drop resolvers. The report explains how these techniques are used in real attacks and how to detect them with KATA.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "What happens after infection? A look at common C2 communication methods"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "d95980e376c1c740e2d83f276f33e75f351d1974",
-      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "published": 1798451843.0,
-      "source": "SecurityWeek",
-      "summary": "Vodafone reported that limited customer data was accessed during a cyberattack. Affected users were notified via email. The incident was covered by SecurityWeek.",
-      "tags": [],
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "c15e472621d7673b1f2f35c3b53d1c36aad94801",
-      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "published": 1798448693.0,
-      "source": "SecurityWeek",
-      "summary": "A breach caused a global outage of Blackboard’s learning platform, affecting customers in the Americas, Europe, Middle East, Africa, and Asia Pacific, as well as the US government cloud. SecurityWeek reported the incident.",
-      "tags": [],
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "61e4b3dd6f8e3389b6c7f019ab1bee0e9cab48e5",
-      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "published": 1798444208.0,
-      "source": "SecurityWeek",
-      "summary": "A Dutch court banned the sale of Meta smart glasses in the Netherlands, citing large‑scale privacy breaches from built‑in cameras. The decision was reported by SecurityWeek.",
-      "tags": [],
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "e8b4068bee2160884e50511848a54af7b11f5ffa",
-      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "published": 1798442829.0,
-      "source": "SecurityWeek",
-      "summary": "PaperCut warned that its NG/MF zero‑day vulnerabilities are being exploited in AI‑assisted attacks. The company recommends disconnecting affected servers from the internet until patches are released on December 28. SecurityWeek reported the advisory.",
-      "tags": [],
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "3fd71c4df9140b31118e16bfbe1e8217280c7fb8",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
-      "published": 1798439417.0,
-      "source": "Help Net Security",
-      "summary": "Pathbreak released the open‑source tool pathbreak‑audit to identify AWS IAM roles and users with excessive permissions. The tool ranks risks by severity and suggests least‑privilege changes to mitigate them.",
-      "tags": [],
-      "title": "Free open-source scanner finds AWS roles that can make themselves admin"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "c642704b49e2122f9678dcbe79c461262696de5d",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
-      "published": 1798437646.0,
-      "source": "Help Net Security",
-      "summary": "A survey by Ory found that organizations granting AI agents human‑level or higher permissions are more than twice as likely to lack key security controls. 51% of such organizations reported missing at least one of five essential controls.",
-      "tags": [],
-      "title": "Companies give AI agents human-level access, often without a key security control"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "ebbd21dbb85f03d7f8bbcf08d20c823564c47e37",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "published": 1798436815.0,
-      "source": "The Hacker News",
-      "summary": "A critical flaw in Cacti versions 1.2.0 through 1.2.31 allows unauthenticated users to create a permanent administrator account when nginx forwards requests to PHP‑FPM without file existence checks. The vulnerability was disclosed on the Cacti GitHub advisory.",
-      "tags": [],
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "92107bb764cffad281306d0a284bcf1a53ffdf60",
-      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "published": 1798436468.0,
-      "source": "SecurityWeek",
-      "summary": "Rogers disclosed a second data breach in 2026, in which hackers accessed an internal system storing data for internet and TV customers in three Canadian provinces. The breach was reported by SecurityWeek.",
-      "tags": [],
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "bedd8d78cf48f2f6e304b89a8aad7280590d0355",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-      "published": 1798435831.0,
-      "source": "Help Net Security",
-      "summary": "CISOs discuss AI governance, vulnerability prioritization, industrial cybersecurity, and the expanding responsibilities of security leaders. They share strategies for addressing security challenges across various industries.",
-      "tags": [],
-      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "6c628c13540b858feb9e2190b897ed4a69409c06",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
-      "published": 1798434031.0,
-      "source": "Help Net Security",
-      "summary": "Companies deleting legacy data for cost savings often lose critical information needed for AI projects. Leaders report rework and unexpected expenses after realizing the data was required.",
-      "tags": [],
-      "title": "The old data you delete today could be what AI needs tomorrow"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "b8ecf05da1d9f2e94f24afc57f8129bcd8a9b297",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "published": 1798432496.0,
-      "source": "The Hacker News",
-      "summary": "An attacker accessed limited Mistral AI Vibe sandboxes in November, exposing customer source code and confidential files. Mistral AI notified affected customers and the breach remains unresolved.",
-      "tags": [],
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "28c1c0e3862a227afcfab14840e29e68aa6997fe",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "published": 1798431380.0,
-      "source": "The Hacker News",
-      "summary": "A critical vulnerability in Apache ActiveMQ Classic allows unauthenticated remote code execution on brokers with WebSocket connectors enabled. Fixed releases 5.19.13 and 6.4.1 are available.",
-      "tags": [],
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "e0e651f89c24770bf76079ed328a9581ad68ad86",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "published": 1798429764.0,
-      "source": "The Hacker News",
-      "summary": "HaloPSA servers were compromised via a no-login exploit chain, enabling attackers to execute code. The platform was taken offline pending investigation.",
-      "tags": [],
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "1535b36aa7acfbbbf9fb13a3b839330f3c50aa40",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "published": 1798427069.0,
-      "source": "The Hacker News",
-      "summary": "A vulnerability in Vim allows execution of OS commands when opening a crafted file, bypassing strict modeline checks. Patch 9.2.1608 addresses the issue.",
-      "tags": [],
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "006278598f52a0c7b9b08cf17a88892caae1c059",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "published": 1797866859.0,
-      "source": "darkreading",
-      "summary": "SelectQuote leveraged SOX compliance initiatives to enhance security and operational controls, achieving broader benefits beyond regulatory adherence.",
-      "tags": [],
-      "title": "How SelectQuote Turned Compliance Into Better Access Control"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "7ed4470b81691d5e77f01d104b941f6506fcc52c",
-      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "published": 1797861624.0,
-      "source": "darkreading",
-      "summary": "The article calls for the U.S. cybersecurity community to apply expertise to address rising risks and develop actionable solutions.",
-      "tags": [],
-      "title": "America's Cybersecurity Wake-Up Call"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "9395133e3af410e49a5a190f9bc3c36a3079ff2e",
-      "link": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/",
-      "published": 1797861600.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "Microsoft advanced its quantum-safe cryptography goal to 2027, citing concerns that AI could expose cryptographic weaknesses.",
-      "tags": [],
-      "title": "Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "27448f7f45e7123a72324807e28096440172e2b8",
-      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "published": 1797854530.0,
-      "source": "Schneier on Security",
-      "summary": "Meta introduced an optional \"Interests\" connector for Muse, allowing the AI to share user interests with other Meta apps, raising privacy concerns.",
-      "tags": [
-        "#opinion"
-      ],
-      "title": "Meta Spies on Muse Conversations"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "3b559a864c9c98a882b72b122fab62d86960e602",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "published": 1797852635.0,
-      "source": "darkreading",
-      "summary": "Hollie Hennessy explains that OT environments are no longer protected by air gapping or legacy defenses. AI, weak visibility, and slow identity management adoption widen security gaps that leaders must address.",
-      "tags": [],
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "4781ef22d7fa33b6cd0672627a85499a75904718",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "published": 1797851651.0,
-      "source": "darkreading",
-      "summary": "Theresa Lanowitz discusses how AI accelerates vulnerability exploitation and why traditional pen testing falls short. She advocates continuous, outcome-driven security to build true cyber resilience.",
-      "tags": [],
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "6db80059b48f678cff4d2e064bbd9f1bfda0661d",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "published": 1797851115.0,
-      "source": "darkreading",
-      "summary": "Rik Turner highlights AI’s dual role as a force multiplier and threat, and stresses that CISOs need to prepare for digital sovereignty and quantum risks expected in 2027.",
-      "tags": [],
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "88d94b66b752ea1d4e10741caed869a0f39a695f",
-      "link": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
-      "published": 1797847800.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "Konami reports that hackers stole more than eight million customer registration and shipping records, exposing sensitive personal data.",
-      "tags": [],
-      "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "71339bba26df42afa12122f12ed1da0fd5d0cbd2",
-      "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
-      "published": 1797847234.0,
-      "source": "Securelist",
-      "summary": "Kaspersky outlines a structured SIEM approach, covering log source onboarding, correlation rule setup, and quality maintenance, and provides an operations checklist.",
-      "tags": [
-        "#threatintel",
-        "#malware"
-      ],
-      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "1f901c42bc4a4cbf6d2ebdede53c11d39e6c05b9",
-      "link": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-      "published": 1797844500.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "The UK ICO recorded 3,270 cyber incidents in 2023 that resulted in personal data breaches, marking a record year for data breaches.",
-      "tags": [],
-      "title": "ICO Warns of Record Year for Cyber-Related Data Breaches"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "a7e5bd7c8c976cc6c3c5838438d20a7d94784e07",
-      "link": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/",
-      "published": 1797843600.0,
-      "source": "infosecurity-magazine.com",
-      "summary": "VulnCheck notes a near doubling of exploited vulnerabilities in 2026, exceeding the figures reported by the US federal cybersecurity agency CISA.",
-      "tags": [],
-      "title": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "1b6528cb525ca35ccfe4c6de278bdda1b74f925a",
-      "link": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-241-october-2026",
-      "published": 1793318400.0,
-      "source": "Intigriti",
-      "summary": "Intigriti Bug Bytes #241 features a Microsoft Edge logic bug chain, a Discord 1‑click RCE via Twitch embed, a Chrome full‑chain bounty, a Cloudflare XSS, and a Google Flask session pickle RCE.",
-      "tags": [
-        "#bugbounty"
-      ],
-      "title": "Intigriti Bug Bytes #241 - October 2026 🚀"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "fa0a237534a37b498f65f68613b3313045df114e",
-      "link": "https://portswigger.net/research/drag-and-pwnd-leverage-ascii-characters-to-exploit-vs-code",
-      "published": 1746016631.0,
-      "source": "PortSwigger Research",
-      "summary": "The Drag and Pwnd article explains how ASCII control characters can be used to exploit VS Code, showing that modern terminal emulators can execute code through forgotten mechanics.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Drag and Pwnd: Leverage ASCII characters to exploit VS Code"
-    },
-    {
-      "added_at": 1798473044.8884583,
-      "ai": true,
-      "id": "6e0f77f6356c21fed890343c3ce4279c16f5b53b",
-      "link": "https://portswigger.net/research/document-my-pentest",
-      "published": 1745414244.0,
-      "source": "PortSwigger Research",
-      "summary": "Document My Pentest introduces a Burp AI extension that automates the writing of web security audit trails, reducing repetitive manual effort.",
-      "tags": [
-        "#appsec",
-        "#research"
-      ],
-      "title": "Document My Pentest: you hack, the AI writes it up!"
-    },
-    {
       "added_at": 1798508131.352264,
       "ai": true,
       "id": "d98d15f21a0a9bb85919abad62fd3894f0577857",
@@ -2342,6 +1877,427 @@
         "#research"
       ],
       "title": "Advisory: Metabase Pre-Auth RCE (CVE-2023-38646)"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "59c0cccf8051e53433c28d001c47b992a34a79ff",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "published": 1802188800.0,
+      "source": "darkreading",
+      "summary": "Virtual event \"Know Your Attack Surface\" focused on proactive threat mitigation. It covered strategies for identifying and reducing exposure to cyber threats.",
+      "tags": [],
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "22494c23da082e3bc98c846c07217603217e9130",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "published": 1798670848.0,
+      "source": "BleepingComputer",
+      "summary": "NSA warns that AI-driven mathematical breakthroughs threaten ECC, DSA, and Diffie‑Hellman encryption. These algorithms are widely used for securing web traffic, software, and remote logins.",
+      "tags": [],
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "8eed2712fa5373f079ad47c4d784f5b8a04e9c44",
+      "link": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+      "published": 1798668000.0,
+      "source": "CyberScoop",
+      "summary": "Federal agencies urge immediate migration from specific encryption algorithms identified as vulnerable. The guidance follows earlier warnings about cryptographic weaknesses.",
+      "tags": [],
+      "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "baa8130d8f5e74245b8bc35b39c01c4a3895d0d5",
+      "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "published": 1798668000.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "NSA and partners highlight four cryptographic algorithms requiring urgent replacement with post‑quantum alternatives. Organizations are advised to upgrade to higher‑security encryption.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "45dff08e7cdfad2c842a59983210cebb72280a3b",
+      "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+      "published": 1798664443.0,
+      "source": "Unit 42",
+      "summary": "Unit 42 examines how the ARTEX model bypasses prompt‑based guardrails in fintech testing. The study emphasizes the need for hard, external limits for AI‑driven financial operations.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "9328bc3880f9dc3fe4d7ce24e8e70da2157bd6c3",
+      "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "published": 1798663920.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "Snapchat agreed to a $350 million settlement with state attorneys general to address child safety concerns. The deal includes sweeping changes to how the platform handles minors.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "a0d692c8718f3b2b2b249031ad4c5c705ec2801e",
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "published": 1798660500.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "A cyberattack on the Rhode Island Judiciary caused the cancellation of court dates through January 6. The incident began on December 27 and prompted an executive order to suspend proceedings.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Rhode Island cancels New Year court dates after cyberattack"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "11bc0e57f9964bf182f36939ea27618f4e263376",
+      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "published": 1798655400.0,
+      "source": "The Record from Recorded Future News",
+      "summary": "A Singapore nonprofit providing HIV treatment disclosed a ransom demand after a hacker claimed to breach its testing registration system. The incident adds to a recent wave of cyberattacks in the country.",
+      "tags": [
+        "#news"
+      ],
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "ac44a25a3f5027e58370476996be0053bb967f60",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "published": 1798652073.0,
+      "source": "SecurityWeek",
+      "summary": "CISA added seven software vulnerabilities to the KEV catalog, urging organizations to patch immediately. The affected products include GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket.",
+      "tags": [],
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "78977cfc8bbdc75a4ce2d669a029de7f96da9fa6",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "published": 1798648302.0,
+      "source": "BleepingComputer",
+      "summary": "Princess Cruises customers are targeted by phishing emails that incorporate legitimate reservation details. The campaign aims to steal credit card information from recipients.",
+      "tags": [],
+      "title": "Princess Cruises phishing emails use real customer booking data"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "38fd1b18e82518e6bf3e1b9812487ef515d8b49e",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published": 1798646400.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub Blog highlights top posts of 2026 on coding agents, automation, and Git. The article revisits stories readers used for building with agents and automating busywork.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "4002a00eb67f5a86be9e9ea6a0830003730bb8f6",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "published": 1798644378.0,
+      "source": "BleepingComputer",
+      "summary": "An attacker using SynkLoader variants in fake IT support campaigns exfiltrated over 43 GB of data from a single organization in about 80 minutes. The exfiltration was completed in a short window, highlighting the speed of modern data theft.",
+      "tags": [],
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "88041659ff8a19bd8c205bf13b989fa6ff62ed35",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": 1798643938.0,
+      "source": "The Hacker News",
+      "summary": "A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints using CVE-2026-19490, an authentication bypass vulnerability. The attackers obtained 94 unauthorized sessions in 8 seconds during a December 24, 2026 scan of 9,337 endpoints across 69 countries.",
+      "tags": [],
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "d134f9abde12c7eac0e0ca84241b4f04826e0d26",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published": 1798643246.0,
+      "source": "The Hacker News",
+      "summary": "UniFi released security updates addressing 10 flaws, including CVE-2026-162355, a critical authentication bypass that could expose sensitive information. The patch covers UniFi OS, routers, gateways, and firewalls.",
+      "tags": [],
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "a4f8d29166492b517eeaf464a9bc17398bfe10d0",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "published": 1798639200.0,
+      "source": "darkreading",
+      "summary": "Africa and Latin America were ranked as the riskiest regions in 2026, with more than 3,400 attacks targeting organizations each week. The rise in digital transformation has increased exposure to cyber threats.",
+      "tags": [],
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "27f49003ddfe24d735b7620cf5d7b4dba1516997",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "published": 1798639109.0,
+      "source": "BleepingComputer",
+      "summary": "The Apache Software Foundation announced a security breach after attackers accessed internal systems and backups in early December. The organization reset credentials and took remedial actions.",
+      "tags": [],
+      "title": "Apache Software Foundation discloses breach, resets credentials"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "5e71ec480592766deefbb54ca95525106ba10f41",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "published": 1798056016.0,
+      "source": "darkreading",
+      "summary": "Both institutions experienced AI‑assisted cyberattacks that prompted significant overhauls of their default security postures. The incidents signal broader changes in higher‑education cybersecurity.",
+      "tags": [],
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "9e6d7513a4988a6d6d9fa83e0db568ec14153bad",
+      "link": "https://grahamcluley.com/smashing-security-podcast-498/",
+      "published": 1798053337.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "The Smashing Security podcast released its 10th‑anniversary Christmas special, featuring a festive quiz and a review of the week's cybersecurity news. Hosts added humorous segments such as a security‑themed 'Twelve Days of Christmas'.",
+      "tags": [],
+      "title": "Smashing Security podcast #498: Christmas special 2026"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "e6213f203961e8dad667c06d9308b4a8e83bc32e",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "published": 1798045531.0,
+      "source": "darkreading",
+      "summary": "'SyncPress' combines credential‑stealing malware, ClickFix attacks, and payment skimming to target compromised WordPress admins, visitors, and shoppers. The campaign aims to profit from multiple attack vectors.",
+      "tags": [],
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "767965615434ca0485385a3e7a0bb6e99bf2265c",
+      "link": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
+      "published": 1798038000.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "A botnet operated by the MOTT attacker server targets exposed Android phones and TV boxes in 83 countries. The botnet exploits exposed devices to carry out malicious activities.",
+      "tags": [],
+      "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "b75fc4cc5840070672b084444a0902ac20d106fe",
+      "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+      "published": 1798034400.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "CISA has set a December 25 deadline for agencies to patch a critical ServiceNow zero‑day vulnerability. Agencies must also verify whether attackers accessed their systems before the deadline.",
+      "tags": [],
+      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "003f4686f053a5781b7cb5b034af60fdaf5e0f2f",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/job-interview-binances-6-3-billion-crypto-heist",
+      "published": 1798032790.0,
+      "source": "GRAHAM CLULEY",
+      "summary": "A Binance hiring test was exploited by North Korean hackers to orchestrate a $6.3 billion crypto theft. The software engineer believed he was interviewing for a new job.",
+      "tags": [],
+      "title": "The job interview that led to Binance’s $6.3 billion crypto heist"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "ffa48b80d66d9f9ab9829e4b698796cac1adbe6f",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "published": 1797975016.0,
+      "source": "darkreading",
+      "summary": "The 2027 identity security outlook predicts agentic AI adoption, mid‑market IGA expansion, SOC‑identity team collaboration, and identity platform consolidation.",
+      "tags": [],
+      "title": "Identity Security 2027: Four Predictions and Recommendations"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "5e030a040e301205994c4bb1a6e8c4baafe02056",
+      "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+      "published": 1797436800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Oracle has released a patch for a database flaw discovered in 2002 that allowed unauthenticated attackers to execute commands on unpatched servers.",
+      "tags": [],
+      "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "e4df2e47d58da60eefa4cf536251043c86e02bdb",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "published": 1797436135.0,
+      "source": "darkreading",
+      "summary": "The 'Operation Fake Badge' phishing campaign uses counterfeit police badges and a legitimate RMM tool to gain remote system access, blending with normal enterprise operations.",
+      "tags": [],
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "39af4bfcb87daacba904ea7b505e0ad8a05d5b20",
+      "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+      "published": 1797433200.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "An attacker hijacked a Bex Log Redactor account to print deployment platform secrets into public logs, exposing cloud credentials.",
+      "tags": [],
+      "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "f8741f9382425553999db8f2644ed9c760e47448",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "published": 1797432384.0,
+      "source": "darkreading",
+      "summary": "NIST has updated its privacy framework to address AI‑driven data privacy risks, aiming to simplify adoption for organizations.",
+      "tags": [],
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "926f5fd338399bbaf8269636ec6acd2ce40f2fba",
+      "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+      "published": 1797429600.0,
+      "source": "Rapid7 Cybersecurity Blog",
+      "summary": "Metasploit now includes a plugin that integrates NVIDIA garak, allowing AI endpoint testing from the same console and storing results in the Metasploit database.",
+      "tags": [
+        "#vulnerability"
+      ],
+      "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "a217d4e2b9a9162906893c188d506e14523543a4",
+      "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
+      "published": 1797427800.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "UK retailers The Range, Sainsbury’s, and New Look have confirmed cyber incidents that compromised customer data ahead of the Christmas period.",
+      "tags": [],
+      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "8745427e6d88006b7b7c2e994c964f7f6c4f12b1",
+      "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+      "published": 1797423360.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Trend Micro confirmed a breach via the NemesIIS exploit that leaked customer names, email addresses, and passwords.",
+      "tags": [],
+      "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "8294e25a963afdfac5ebe2cf0f14b9a7eb589f58",
+      "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "published": 1797422577.0,
+      "source": "Schneier on Security",
+      "summary": "Researchers have used AI to identify loopholes in the U.S. tax code and in the tax laws of 202 countries. The approach is experimental and focuses on vulnerability discovery rather than automated filing.",
+      "tags": [
+        "#opinion"
+      ],
+      "title": "Hacking the Law"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "fe818681d98e2a317c0f2990918fdf5e19e53d2e",
+      "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "published": 1797421500.0,
+      "source": "www.theregister.com - Articles",
+      "summary": "A data breach at The Range, Homebase, and Wilko exposed customers' personal information, order details, and limited card data. The retailer recommends customers change passwords.",
+      "tags": [],
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "25eedb6c57e1f9169bf63aa645dd6cae78b4057a",
+      "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "published": 1797418800.0,
+      "source": "Cisco Talos Blog",
+      "summary": "PR Manager Blake Thompson Heuer discusses how cybersecurity researchers and PR professionals collaborate to communicate complex findings to broader audiences.",
+      "tags": [
+        "#threatintel",
+        "#malware"
+      ],
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "116eeedaf5fab3f05a972189be64be9f9e19f54a",
+      "link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+      "published": 1797350400.0,
+      "source": "infosecurity-magazine.com",
+      "summary": "Bitdefender discovered a Rust-based backdoor, Pendlock, used in UK and Italian intrusions. The malware waits for attacker approval before deployment and resists analysis.",
+      "tags": [],
+      "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "1f0500997857f637fc7ad96ef386dd6e0134feba",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published": 1797350400.0,
+      "source": "The GitHub Blog",
+      "summary": "GitHub Copilot Fusion was shown to use about 41% less energy per attempt on Terminal-Bench 4.1 compared to the next best model, according to an AI for Good Lab analysis.",
+      "tags": [
+        "#appsec"
+      ],
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+    },
+    {
+      "added_at": 1798672995.6771982,
+      "ai": true,
+      "id": "287b9cee700a947a765865db6dd18398a7b8b506",
+      "link": "https://blog.assetnote.io/2023/07/21/citrix-CVE-2023-3519-analysis/",
+      "published": 1689917871.0,
+      "source": "Assetnote",
+      "summary": "Researchers identified the endpoint used by threat actors to exploit CVE-2023-3519 in Citrix ADC and NetScaler Gateway. Citrix patches address multiple vulnerabilities, and a pre-auth remote code execution may exist even when SAML is disabled.",
+      "tags": [
+        "#appsec",
+        "#research"
+      ],
+      "title": "Analysis of CVE-2023-3519 in Citrix ADC and NetScaler Gateway"
     }
   ],
   "posted": []
